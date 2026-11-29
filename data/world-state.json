@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T20:00:04.992Z",
+  "generatedAt": "2026-11-29T07:25:27.383Z",
   "level": 29,
   "xp": 22085,
   "stars": 20,
@@ -13,7 +13,7 @@
   "topLanguage": "TypeScript",
   "weather": "aurora",
   "weatherReason": "A release or milestone is being celebrated",
-  "timeOfDay": "night",
+  "timeOfDay": "day",
   "season": "autumn",
   "meta": {
     "demo": false,
@@ -31,10 +31,10 @@
     "kingdomDay": 1226
   },
   "time": {
-    "iso": "2026-11-28T20:00:04.992Z",
+    "iso": "2026-11-29T07:25:27.383Z",
     "tz": "Asia/Dhaka",
-    "hour": 2,
-    "phase": "night",
+    "hour": 13.42,
+    "phase": "day",
     "season": "autumn",
     "date": "2026-11-29"
   },
@@ -53,7 +53,7 @@
     "position": "farm",
     "sleeping": false,
     "stats": {
-      "codePower": 96,
+      "codePower": 95,
       "reliability": 99,
       "streak": 1,
       "reputation": 20
@@ -61,9 +61,9 @@
     "streak": {
       "current": 1,
       "longest": 22,
-      "idleDays": 0,
-      "today": 7,
-      "yesterday": 0
+      "idleDays": 1,
+      "today": 0,
+      "yesterday": 7
     },
     "title": "ARCHITECT",
     "roles": [
@@ -108,7 +108,7 @@
       "VELVET"
     ],
     "openPRs": 0,
-    "codeKb": 347696
+    "codeKb": 349412
   },
   "xpBreakdown": {
     "base": 4816,
@@ -351,12 +351,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-28T17:31:50Z",
+      "pushedAt": "2026-11-29T06:59:26Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
-      "importance": 812.5,
-      "commits": 529,
-      "commits90": 529,
+      "importance": 815.5,
+      "commits": 531,
+      "commits90": 531,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 72,
@@ -394,9 +394,9 @@
       "pushedAt": "2026-11-28T17:35:39Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 563.5,
+      "importance": 562,
       "commits": 426,
-      "commits90": 363,
+      "commits90": 362,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 92,
@@ -431,12 +431,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-28T19:04:07Z",
+      "pushedAt": "2026-11-29T00:46:19Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T17:29:46Z",
-      "importance": 519,
-      "commits": 384,
-      "commits90": 334,
+      "importance": 520.5,
+      "commits": 385,
+      "commits90": 335,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 91,
@@ -471,12 +471,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-28T08:24:13Z",
+      "pushedAt": "2026-11-28T20:00:19Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 515.5,
-      "commits": 331,
-      "commits90": 331,
+      "importance": 517,
+      "commits": 332,
+      "commits90": 332,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 58,
@@ -490,46 +490,6 @@
           "activity": 30,
           "recency": 20,
           "maturity": 3,
-          "depth": 15,
-          "release": 0,
-          "reputation": 2
-        }
-      }
-    },
-    {
-      "name": "TheTechNewsroomBot",
-      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
-      "description": "Tech News 🗞️",
-      "stars": 1,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-11-28T17:30:44Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 511,
-      "commits": 361,
-      "commits90": 328,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 92,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 72,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 5,
           "depth": 15,
           "release": 0,
           "reputation": 2
@@ -554,9 +514,9 @@
       "pushedAt": "2026-11-28T17:37:03Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 502,
+      "importance": 500.5,
       "commits": 374,
-      "commits90": 322,
+      "commits90": 321,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 93,
@@ -594,12 +554,52 @@
       "pushedAt": "2026-11-28T17:32:28Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 499,
+      "importance": 497.5,
       "commits": 373,
-      "commits90": 320,
+      "commits90": 319,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 91,
+      "ageDays": 92,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 72,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 5,
+          "depth": 15,
+          "release": 0,
+          "reputation": 2
+        }
+      }
+    },
+    {
+      "name": "TheTechNewsroomBot",
+      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
+      "description": "Tech News 🗞️",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-11-28T17:30:44Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-28T19:08:24Z",
+      "importance": 482.5,
+      "commits": 361,
+      "commits90": 309,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 92,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -634,9 +634,9 @@
       "pushedAt": "2026-11-28T17:25:21Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 481,
+      "importance": 479.5,
       "commits": 323,
-      "commits90": 308,
+      "commits90": 307,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 91,
@@ -671,12 +671,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-28T19:37:31Z",
+      "pushedAt": "2026-11-29T01:57:08Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T10:49:10Z",
-      "importance": 467.5,
-      "commits": 299,
-      "commits90": 299,
+      "importance": 469,
+      "commits": 300,
+      "commits90": 300,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 69,
@@ -711,12 +711,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-28T10:20:01Z",
+      "pushedAt": "2026-11-28T21:52:00Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T16:56:23Z",
-      "importance": 449.5,
-      "commits": 288,
-      "commits90": 288,
+      "importance": 451.4,
+      "commits": 289,
+      "commits90": 289,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 69,
@@ -792,7 +792,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-11-28T05:46:21Z",
-      "pushedDays": 0,
+      "pushedDays": 1,
       "createdAt": "2026-11-10T09:12:34Z",
       "importance": 196.7,
       "commits": 127,
@@ -919,7 +919,7 @@
       "commits90": 73,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 56,
+      "ageDays": 57,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -992,14 +992,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-02T05:34:12Z",
-      "pushedDays": 57,
+      "pushedDays": 58,
       "createdAt": "2026-09-28T22:15:20Z",
       "importance": 62.9,
       "commits": 38,
       "commits90": 38,
       "releases": 2,
       "recoveredAt": null,
-      "ageDays": 60,
+      "ageDays": 61,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1032,7 +1032,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-08T04:03:23Z",
-      "pushedDays": 51,
+      "pushedDays": 52,
       "createdAt": "2026-10-01T13:12:44Z",
       "importance": 50.2,
       "commits": 33,
@@ -1079,7 +1079,7 @@
       "commits90": 16,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 60,
+      "ageDays": 61,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1112,7 +1112,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-04T21:07:31Z",
-      "pushedDays": 54,
+      "pushedDays": 55,
       "createdAt": "2026-10-04T19:12:38Z",
       "importance": 27.2,
       "commits": 18,
@@ -1159,7 +1159,7 @@
       "commits90": 11,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 60,
+      "ageDays": 61,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1192,14 +1192,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-09-30T06:49:50Z",
-      "pushedDays": 59,
+      "pushedDays": 60,
       "createdAt": "2026-09-28T22:07:51Z",
       "importance": 16.5,
       "commits": 6,
       "commits90": 6,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 60,
+      "ageDays": 61,
       "evolution": {
         "level": 2,
         "name": "FRAME",
@@ -1239,13 +1239,13 @@
       "commits90": 5,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 0,
+      "ageDays": 1,
       "evolution": {
-        "level": 1,
-        "name": "FOUNDATION",
+        "level": 2,
+        "name": "FRAME",
         "score": 18,
-        "toNext": 0,
-        "capped": "age",
+        "toNext": 10,
+        "capped": null,
         "parts": {
           "activity": 8,
           "recency": 20,
@@ -1272,14 +1272,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-09-28T22:13:31Z",
-      "pushedDays": 60,
+      "pushedDays": 61,
       "createdAt": "2026-09-28T22:11:39Z",
       "importance": 10.6,
       "commits": 4,
       "commits90": 4,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 60,
+      "ageDays": 61,
       "evolution": {
         "level": 2,
         "name": "FRAME",
@@ -1298,10 +1298,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2026-05-24",
-      "count": 0
-    },
     {
       "date": "2026-05-25",
       "count": 0
@@ -2100,6 +2096,10 @@
     {
       "date": "2026-11-28",
       "count": 7
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
     }
   ],
   "achievements": {
@@ -2298,7 +2298,7 @@
         "icon": "flame",
         "detail": "VELVET",
         "at": "2026-11-28T12:23:13Z",
-        "until": "2026-11-28T21:00:04.992Z"
+        "until": "2026-11-29T08:25:27.383Z"
       },
       {
         "id": "quest:recover:2026-11-27",
@@ -2317,27 +2317,9 @@
         "detail": "VELVET",
         "at": "2026-11-28T05:46:04Z",
         "until": "2026-12-05T05:46:04.000Z"
-      },
-      {
-        "id": "nightstars:2026-11-29",
-        "type": "nightstars",
-        "title": "NIGHT OF THE STARS",
-        "icon": "star",
-        "detail": "THE SKY IS FULL OF STARS",
-        "at": "2026-11-28T20:00:04.992Z",
-        "until": "2026-11-28T21:00:04.992Z"
       }
     ],
     "recent": [
-      {
-        "id": "nightstars:2026-11-29",
-        "type": "nightstars",
-        "title": "NIGHT OF THE STARS",
-        "icon": "star",
-        "detail": "THE SKY IS FULL OF STARS",
-        "at": "2026-11-28T20:00:04.992Z",
-        "until": "2026-11-28T21:00:04.992Z"
-      },
       {
         "id": "emergency:VELVET",
         "type": "emergency",
@@ -2345,7 +2327,7 @@
         "icon": "flame",
         "detail": "VELVET",
         "at": "2026-11-28T12:23:13Z",
-        "until": "2026-11-28T21:00:04.992Z"
+        "until": "2026-11-29T08:25:27.383Z"
       },
       {
         "id": "expansion:VELVET",
@@ -2380,6 +2362,15 @@
         "title": "QUEST COMPLETE",
         "icon": "trophy",
         "detail": "HOLD A 14 DAY STREAK",
+        "at": "2026-11-19T07:23:57.234Z",
+        "until": "2026-11-21T07:23:57.234Z"
+      },
+      {
+        "id": "quest:recover:2026-11-19",
+        "type": "milestone",
+        "title": "QUEST COMPLETE",
+        "icon": "trophy",
+        "detail": "THE CI IS FIXED",
         "at": "2026-11-19T07:23:57.234Z",
         "until": "2026-11-21T07:23:57.234Z"
       }
@@ -2935,13 +2926,13 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-11-28T20:00:04.992Z"
+    "checkedAt": "2026-11-29T07:25:27.383Z"
   },
   "v": 2,
   "featured": [
     "GamingNewsroomBot",
     "TelegramForwarder",
-    "TheTechNewsroomBot",
+    "BusinessNewsBot",
     "DailyFacts",
     "ScreenPeek"
   ],
@@ -2961,11 +2952,10 @@
     "modes": [
       "DANGER",
       "CELEBRATION",
-      "NIGHT",
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 5,
+    "frame": 1,
     "hero": {
       "state": "working",
       "spot": "ci",
@@ -2985,10 +2975,10 @@
       "villager": 6
     },
     "light": {
-      "phase": "night",
-      "windows": true,
-      "torches": true,
-      "moon": true,
+      "phase": "day",
+      "windows": false,
+      "torches": false,
+      "moon": false,
       "accent": "danger",
       "danger": [
         "VELVET"
@@ -3002,26 +2992,26 @@
       "rain": 0,
       "lightning": false,
       "snow": false,
-      "aurora": 1,
+      "aurora": 0,
       "sunrise": false,
       "wet": false,
       "frozen": false,
       "season": "autumn"
     },
     "behavior": {
-      "home": true,
+      "home": false,
       "returning": false,
       "shelter": false,
-      "patrol": true,
-      "farmersIn": true
+      "patrol": false,
+      "farmersIn": false
     },
     "stages": {
       "fail": {
-        "VELVET": "alarm"
+        "VELVET": "smoke"
       },
       "repair": {},
       "build": {
-        "VELVET": "foundation"
+        "VELVET": "builders"
       },
       "release": null,
       "visitor": null,
@@ -3032,8 +3022,8 @@
         "id": "emergency:VELVET",
         "type": "emergency",
         "phase": "peak",
-        "ageMinutes": 457,
-        "stage": "alarm",
+        "ageMinutes": 1142,
+        "stage": "smoke",
         "where": {
           "repo": "VELVET",
           "anchor": "ci"
@@ -3043,7 +3033,7 @@
         "id": "quest:recover:2026-11-27",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2130,
+        "ageMinutes": 2816,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3052,20 +3042,12 @@
       {
         "id": "expansion:VELVET",
         "type": "expansion",
-        "phase": "start",
-        "ageMinutes": 854,
-        "stage": "foundation",
+        "phase": "peak",
+        "ageMinutes": 1539,
+        "stage": "builders",
         "where": {
           "repo": "VELVET"
         }
-      },
-      {
-        "id": "nightstars:2026-11-29",
-        "type": "nightstars",
-        "phase": "start",
-        "ageMinutes": 0,
-        "stage": null,
-        "where": null
       }
     ],
     "fx": [
@@ -3074,8 +3056,7 @@
       "fire",
       "shrineGlow",
       "confetti",
-      "construction",
-      "shootingStars"
+      "construction"
     ],
     "labels": {
       "ci": true,
@@ -3104,5 +3085,5 @@
       }
     ]
   },
-  "contentHash": "d7eeaf07bcdc87dc"
+  "contentHash": "2204ccd38bfe8b42"
 }
