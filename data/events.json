@@ -135,15 +135,6 @@
       "detail": "LEVEL 26",
       "at": "2026-10-30T22:19:06.445Z",
       "until": "2026-11-01T22:19:06.445Z"
-    },
-    {
-      "id": "quest:recover:2026-10-30",
-      "type": "milestone",
-      "title": "QUEST COMPLETE",
-      "icon": "trophy",
-      "detail": "THE CI IS FIXED",
-      "at": "2026-10-30T12:54:54.148Z",
-      "until": "2026-11-01T12:54:54.148Z"
     }
   ],
   "raids": [
