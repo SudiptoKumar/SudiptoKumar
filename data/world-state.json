@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T08:19:34.600Z",
+  "generatedAt": "2026-11-30T08:57:39.715Z",
   "level": 29,
   "xp": 22085,
   "stars": 20,
@@ -31,9 +31,9 @@
     "kingdomDay": 1227
   },
   "time": {
-    "iso": "2026-11-30T08:19:34.600Z",
+    "iso": "2026-11-30T08:57:39.715Z",
     "tz": "Asia/Dhaka",
-    "hour": 14.32,
+    "hour": 14.95,
     "phase": "day",
     "season": "autumn",
     "date": "2026-11-30"
@@ -108,7 +108,7 @@
       "VELVET"
     ],
     "openPRs": 0,
-    "codeKb": 319039
+    "codeKb": 319109
   },
   "xpBreakdown": {
     "base": 4816,
@@ -459,12 +459,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-29T20:30:31Z",
+      "pushedAt": "2026-11-30T08:19:47Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 521.5,
-      "commits": 335,
-      "commits90": 335,
+      "importance": 523,
+      "commits": 336,
+      "commits90": 336,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 59,
@@ -2286,7 +2286,7 @@
         "icon": "flame",
         "detail": "VELVET",
         "at": "2026-11-28T12:23:13Z",
-        "until": "2026-11-30T09:19:34.600Z"
+        "until": "2026-11-30T09:57:39.715Z"
       },
       {
         "id": "expansion:VELVET",
@@ -2306,7 +2306,7 @@
         "icon": "flame",
         "detail": "VELVET",
         "at": "2026-11-28T12:23:13Z",
-        "until": "2026-11-30T09:19:34.600Z"
+        "until": "2026-11-30T09:57:39.715Z"
       },
       {
         "id": "expansion:VELVET",
@@ -2913,7 +2913,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-11-30T08:19:34.600Z"
+    "checkedAt": "2026-11-30T08:57:39.715Z"
   },
   "v": 2,
   "featured": [
@@ -3008,7 +3008,7 @@
         "id": "emergency:VELVET",
         "type": "emergency",
         "phase": "peak",
-        "ageMinutes": 2636,
+        "ageMinutes": 2674,
         "stage": "fire",
         "where": {
           "repo": "VELVET",
@@ -3019,7 +3019,7 @@
         "id": "expansion:VELVET",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3034,
+        "ageMinutes": 3072,
         "stage": "builders",
         "where": {
           "repo": "VELVET"
@@ -3053,5 +3053,5 @@
       }
     ]
   },
-  "contentHash": "ca8d6ed6a381c438"
+  "contentHash": "1c8def609d060cf3"
 }
