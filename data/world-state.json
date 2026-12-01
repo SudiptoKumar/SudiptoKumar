@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T08:57:39.715Z",
+  "generatedAt": "2026-12-01T02:00:35.989Z",
   "level": 29,
   "xp": 22085,
   "stars": 20,
@@ -11,10 +11,10 @@
   "streak": 0,
   "activeRepositories": 24,
   "topLanguage": "TypeScript",
-  "weather": "clear",
-  "weatherReason": "Healthy activity",
+  "weather": "storm",
+  "weatherReason": "More than one workflow is failing",
   "timeOfDay": "day",
-  "season": "autumn",
+  "season": "winter",
   "meta": {
     "demo": false,
     "source": "github",
@@ -28,15 +28,15 @@
     "createdAt": "2023-07-22T03:36:18Z",
     "followers": 1,
     "following": 0,
-    "kingdomDay": 1227
+    "kingdomDay": 1228
   },
   "time": {
-    "iso": "2026-11-30T08:57:39.715Z",
+    "iso": "2026-12-01T02:00:35.989Z",
     "tz": "Asia/Dhaka",
-    "hour": 14.95,
+    "hour": 8,
     "phase": "day",
-    "season": "autumn",
-    "date": "2026-11-30"
+    "season": "winter",
+    "date": "2026-12-01"
   },
   "hero": {
     "class": {
@@ -51,7 +51,7 @@
     "xpNext": 23200,
     "activity": "low",
     "position": "home",
-    "sleeping": false,
+    "sleeping": true,
     "stats": {
       "codePower": 94,
       "reliability": 99,
@@ -61,7 +61,7 @@
     "streak": {
       "current": 0,
       "longest": 22,
-      "idleDays": 2,
+      "idleDays": 3,
       "today": 0,
       "yesterday": 0
     },
@@ -105,10 +105,11 @@
     "yearContrib": 1356,
     "workflowHealth": 99,
     "failingRepos": [
+      "CareerNewsroomBot",
       "VELVET"
     ],
     "openPRs": 0,
-    "codeKb": 319109
+    "codeKb": 323673
   },
   "xpBreakdown": {
     "base": 4816,
@@ -335,10 +336,10 @@
       "language": "Python",
       "color": "#3572A5",
       "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
+      "state": "failing",
+      "workflow": "failing",
       "recovered": false,
-      "lastFailAt": null,
+      "lastFailAt": "2026-11-30T22:18:50Z",
       "pushedAt": "2026-11-30T07:46:20Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
@@ -347,12 +348,12 @@
       "commits90": 534,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 73,
+      "ageDays": 74,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
-        "score": 71,
-        "toNext": 1,
+        "score": 56,
+        "toNext": 16,
         "capped": null,
         "parts": {
           "activity": 30,
@@ -379,15 +380,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-29T17:34:53Z",
+      "pushedAt": "2026-11-30T23:25:08Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
       "importance": 560.5,
-      "commits": 428,
+      "commits": 430,
       "commits90": 361,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 93,
+      "ageDays": 94,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -419,15 +420,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-30T01:36:01Z",
+      "pushedAt": "2026-11-30T12:06:24Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T17:29:46Z",
-      "importance": 525.1,
-      "commits": 388,
-      "commits90": 338,
+      "importance": 526.6,
+      "commits": 389,
+      "commits90": 339,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 92,
+      "ageDays": 93,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -459,15 +460,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-30T08:19:47Z",
+      "pushedAt": "2026-11-30T08:57:52Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 523,
-      "commits": 336,
-      "commits90": 336,
+      "importance": 524.5,
+      "commits": 337,
+      "commits90": 337,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 59,
+      "ageDays": 60,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -499,15 +500,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-29T17:39:56Z",
+      "pushedAt": "2026-11-30T23:30:59Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
       "importance": 499,
-      "commits": 376,
+      "commits": 378,
       "commits90": 320,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 94,
+      "ageDays": 95,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -539,11 +540,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-29T17:32:20Z",
+      "pushedAt": "2026-11-30T23:28:19Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
       "importance": 496,
-      "commits": 375,
+      "commits": 377,
       "commits90": 318,
       "releases": 0,
       "recoveredAt": null,
@@ -579,15 +580,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-29T17:30:18Z",
+      "pushedAt": "2026-11-30T23:24:27Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 481,
-      "commits": 363,
-      "commits90": 308,
+      "importance": 479.5,
+      "commits": 365,
+      "commits90": 307,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 93,
+      "ageDays": 94,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -619,15 +620,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-29T17:31:17Z",
+      "pushedAt": "2026-11-30T23:27:14Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 478,
-      "commits": 325,
-      "commits90": 306,
+      "importance": 476.5,
+      "commits": 327,
+      "commits90": 305,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 92,
+      "ageDays": 93,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -659,15 +660,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-30T02:31:43Z",
+      "pushedAt": "2026-11-30T13:00:39Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T10:49:10Z",
-      "importance": 473.5,
-      "commits": 303,
-      "commits90": 303,
+      "importance": 475,
+      "commits": 304,
+      "commits90": 304,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 70,
+      "ageDays": 71,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -699,15 +700,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-29T21:44:59Z",
+      "pushedAt": "2026-11-30T11:31:43Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T16:56:23Z",
-      "importance": 454.7,
-      "commits": 291,
-      "commits90": 291,
+      "importance": 456.2,
+      "commits": 292,
+      "commits90": 292,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 70,
+      "ageDays": 71,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -739,25 +740,25 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-29T19:01:48Z",
+      "pushedAt": "2026-11-30T23:58:19Z",
       "pushedDays": 0,
       "createdAt": "2026-09-21T10:44:06Z",
-      "importance": 313.2,
-      "commits": 201,
-      "commits90": 201,
+      "importance": 316.2,
+      "commits": 203,
+      "commits90": 203,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 69,
+      "ageDays": 70,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
-        "score": 70,
-        "toNext": 2,
+        "score": 71,
+        "toNext": 1,
         "capped": null,
         "parts": {
           "activity": 30,
           "recency": 20,
-          "maturity": 3,
+          "maturity": 4,
           "depth": 15,
           "release": 0,
           "reputation": 2
@@ -787,7 +788,7 @@
       "commits90": 127,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 19,
+      "ageDays": 20,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -819,7 +820,7 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-29T19:06:39Z",
+      "pushedAt": "2026-12-01T00:00:42Z",
       "pushedDays": 0,
       "createdAt": "2026-09-22T15:26:48Z",
       "importance": 150.7,
@@ -827,7 +828,7 @@
       "commits90": 92,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 68,
+      "ageDays": 69,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -860,14 +861,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-11-03T13:46:44Z",
-      "pushedDays": 26,
+      "pushedDays": 27,
       "createdAt": "2026-09-28T15:28:45Z",
       "importance": 146.2,
       "commits": 87,
       "commits90": 87,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 62,
+      "ageDays": 63,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -900,14 +901,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-14T12:08:44Z",
-      "pushedDays": 46,
+      "pushedDays": 47,
       "createdAt": "2026-10-02T21:18:15Z",
       "importance": 114.1,
       "commits": 73,
       "commits90": 73,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 58,
+      "ageDays": 59,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -939,7 +940,7 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-11-29T09:54:36Z",
+      "pushedAt": "2026-11-30T11:09:19Z",
       "pushedDays": 0,
       "createdAt": "2026-09-25T11:07:52Z",
       "importance": 93,
@@ -947,7 +948,7 @@
       "commits90": 54,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 65,
+      "ageDays": 66,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -987,7 +988,7 @@
       "commits90": 38,
       "releases": 2,
       "recoveredAt": null,
-      "ageDays": 62,
+      "ageDays": 63,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1027,7 +1028,7 @@
       "commits90": 33,
       "releases": 1,
       "recoveredAt": null,
-      "ageDays": 59,
+      "ageDays": 60,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1060,14 +1061,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-09-30T12:21:58Z",
-      "pushedDays": 60,
+      "pushedDays": 61,
       "createdAt": "2026-09-28T22:18:56Z",
       "importance": 29.5,
       "commits": 16,
       "commits90": 16,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 62,
+      "ageDays": 63,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1100,14 +1101,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-04T21:07:31Z",
-      "pushedDays": 56,
+      "pushedDays": 57,
       "createdAt": "2026-10-04T19:12:38Z",
       "importance": 27.2,
       "commits": 18,
       "commits90": 18,
       "releases": 3,
       "recoveredAt": null,
-      "ageDays": 56,
+      "ageDays": 57,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1147,7 +1148,7 @@
       "commits90": 11,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 62,
+      "ageDays": 63,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1187,7 +1188,7 @@
       "commits90": 6,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 62,
+      "ageDays": 63,
       "evolution": {
         "level": 2,
         "name": "FRAME",
@@ -1220,7 +1221,7 @@
       "recovered": false,
       "lastFailAt": "2026-11-28T12:23:13Z",
       "pushedAt": "2026-11-28T12:23:05Z",
-      "pushedDays": 1,
+      "pushedDays": 2,
       "createdAt": "2026-11-28T05:46:04Z",
       "importance": 12.6,
       "commits": 5,
@@ -1260,14 +1261,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-09-28T22:13:31Z",
-      "pushedDays": 62,
+      "pushedDays": 63,
       "createdAt": "2026-09-28T22:11:39Z",
       "importance": 10.6,
       "commits": 4,
       "commits90": 4,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 62,
+      "ageDays": 63,
       "evolution": {
         "level": 2,
         "name": "FRAME",
@@ -1286,10 +1287,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2026-05-26",
-      "count": 0
-    },
     {
       "date": "2026-05-27",
       "count": 0
@@ -2088,6 +2085,10 @@
     {
       "date": "2026-11-30",
       "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
     }
   ],
   "achievements": {
@@ -2280,13 +2281,22 @@
   "events": {
     "active": [
       {
+        "id": "emergency:CareerNewsroomBot",
+        "type": "emergency",
+        "title": "WORKFLOW EMERGENCY",
+        "icon": "flame",
+        "detail": "CareerNewsroomBot",
+        "at": "2026-11-30T22:18:50Z",
+        "until": "2026-12-01T03:00:35.989Z"
+      },
+      {
         "id": "emergency:VELVET",
         "type": "emergency",
         "title": "WORKFLOW EMERGENCY",
         "icon": "flame",
         "detail": "VELVET",
         "at": "2026-11-28T12:23:13Z",
-        "until": "2026-11-30T09:57:39.715Z"
+        "until": "2026-12-01T03:00:35.989Z"
       },
       {
         "id": "expansion:VELVET",
@@ -2300,13 +2310,22 @@
     ],
     "recent": [
       {
+        "id": "emergency:CareerNewsroomBot",
+        "type": "emergency",
+        "title": "WORKFLOW EMERGENCY",
+        "icon": "flame",
+        "detail": "CareerNewsroomBot",
+        "at": "2026-11-30T22:18:50Z",
+        "until": "2026-12-01T03:00:35.989Z"
+      },
+      {
         "id": "emergency:VELVET",
         "type": "emergency",
         "title": "WORKFLOW EMERGENCY",
         "icon": "flame",
         "detail": "VELVET",
         "at": "2026-11-28T12:23:13Z",
-        "until": "2026-11-30T09:57:39.715Z"
+        "until": "2026-12-01T03:00:35.989Z"
       },
       {
         "id": "expansion:VELVET",
@@ -2341,15 +2360,6 @@
         "title": "QUEST COMPLETE",
         "icon": "trophy",
         "detail": "HOLD A 14 DAY STREAK",
-        "at": "2026-11-19T07:23:57.234Z",
-        "until": "2026-11-21T07:23:57.234Z"
-      },
-      {
-        "id": "quest:recover:2026-11-19",
-        "type": "milestone",
-        "title": "QUEST COMPLETE",
-        "icon": "trophy",
-        "detail": "THE CI IS FIXED",
         "at": "2026-11-19T07:23:57.234Z",
         "until": "2026-11-21T07:23:57.234Z"
       }
@@ -2897,6 +2907,14 @@
         "s": 20,
         "c": 1189,
         "p": 1403
+      },
+      {
+        "d": "2026-12-01",
+        "l": 29,
+        "x": 22085,
+        "s": 20,
+        "c": 1189,
+        "p": 1403
       }
     ]
   },
@@ -2913,7 +2931,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-11-30T08:57:39.715Z"
+    "checkedAt": "2026-12-01T02:00:35.989Z"
   },
   "v": 2,
   "featured": [
@@ -2938,20 +2956,22 @@
     "mode": "DANGER",
     "modes": [
       "DANGER",
+      "STORM",
+      "SLEEP",
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 0,
+    "frame": 5,
     "hero": {
       "state": "working",
       "spot": "ci",
       "why": "emergency",
       "label": "FIXING THE CI",
-      "umbrella": false
+      "umbrella": true
     },
     "npcs": {
       "builder": 6,
-      "farmer": 1,
+      "farmer": 0,
       "miner": 1,
       "guard": 2,
       "merchant": 3,
@@ -2962,11 +2982,12 @@
     },
     "light": {
       "phase": "day",
-      "windows": false,
-      "torches": false,
+      "windows": true,
+      "torches": true,
       "moon": false,
       "accent": "danger",
       "danger": [
+        "CareerNewsroomBot",
         "VELVET"
       ],
       "gate": false,
@@ -2974,25 +2995,26 @@
       "gold": false
     },
     "weather": {
-      "kind": "clear",
-      "rain": 0,
+      "kind": "storm",
+      "rain": 2,
       "lightning": false,
       "snow": false,
       "aurora": 0,
       "sunrise": false,
-      "wet": false,
-      "frozen": false,
-      "season": "autumn"
+      "wet": true,
+      "frozen": true,
+      "season": "winter"
     },
     "behavior": {
-      "home": false,
+      "home": true,
       "returning": false,
-      "shelter": false,
+      "shelter": true,
       "patrol": false,
-      "farmersIn": false
+      "farmersIn": true
     },
     "stages": {
       "fail": {
+        "CareerNewsroomBot": "alarm",
         "VELVET": "fire"
       },
       "repair": {},
@@ -3005,10 +3027,21 @@
     },
     "phases": [
       {
+        "id": "emergency:CareerNewsroomBot",
+        "type": "emergency",
+        "phase": "peak",
+        "ageMinutes": 222,
+        "stage": "alarm",
+        "where": {
+          "repo": "CareerNewsroomBot",
+          "anchor": "ci"
+        }
+      },
+      {
         "id": "emergency:VELVET",
         "type": "emergency",
         "phase": "peak",
-        "ageMinutes": 2674,
+        "ageMinutes": 3697,
         "stage": "fire",
         "where": {
           "repo": "VELVET",
@@ -3019,7 +3052,7 @@
         "id": "expansion:VELVET",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3072,
+        "ageMinutes": 4095,
         "stage": "builders",
         "where": {
           "repo": "VELVET"
@@ -3041,7 +3074,7 @@
     "hud": [
       {
         "kind": "ALERT",
-        "text": "VELVET CI DOWN",
+        "text": "CAREERNEWSR~ CI DOWN",
         "icon": "flame",
         "tone": "danger"
       },
@@ -3053,5 +3086,5 @@
       }
     ]
   },
-  "contentHash": "1c8def609d060cf3"
+  "contentHash": "68eed707b7ce4396"
 }
