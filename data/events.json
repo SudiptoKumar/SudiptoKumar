@@ -2,6 +2,24 @@
   "version": 1,
   "events": [
     {
+      "id": "quest:stars:25",
+      "type": "milestone",
+      "title": "QUEST COMPLETE",
+      "icon": "trophy",
+      "detail": "EARN 25 STARS",
+      "at": "2026-12-03T10:17:55.449Z",
+      "until": "2026-12-05T10:17:55.449Z"
+    },
+    {
+      "id": "stars:25",
+      "type": "milestone",
+      "title": "MILESTONE UNLOCKED",
+      "icon": "trophy",
+      "detail": "25 STARS",
+      "at": "2026-12-03T10:17:55.449Z",
+      "until": "2026-12-05T10:17:55.449Z"
+    },
+    {
       "id": "quest:recover:2026-11-27",
       "type": "milestone",
       "title": "QUEST COMPLETE",
