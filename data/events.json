@@ -135,15 +135,6 @@
       "detail": "MASTER BUILDER",
       "at": "2026-11-06T06:42:45.514Z",
       "until": "2026-11-08T06:42:45.514Z"
-    },
-    {
-      "id": "levelup:27",
-      "type": "milestone",
-      "title": "MILESTONE UNLOCKED",
-      "icon": "trophy",
-      "detail": "LEVEL 27",
-      "at": "2026-11-03T23:22:24.299Z",
-      "until": "2026-11-05T23:22:24.299Z"
     }
   ],
   "raids": [
