@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T07:43:46.309Z",
+  "generatedAt": "2026-12-05T08:23:54.860Z",
   "level": 29,
   "xp": 22150,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1232
   },
   "time": {
-    "iso": "2026-12-05T07:43:46.309Z",
+    "iso": "2026-12-05T08:23:54.860Z",
     "tz": "Asia/Dhaka",
-    "hour": 13.72,
+    "hour": 14.38,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-05"
@@ -354,7 +354,7 @@
       "recovered": false,
       "lastFailAt": "2026-12-05T02:51:30Z",
       "pushedAt": "2026-11-30T07:46:20Z",
-      "pushedDays": 4,
+      "pushedDays": 5,
       "createdAt": "2026-09-17T18:58:59Z",
       "importance": 824,
       "commits": 534,
@@ -393,12 +393,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-04T20:49:52Z",
+      "pushedAt": "2026-12-05T07:43:59Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 542,
-      "commits": 346,
-      "commits90": 346,
+      "importance": 543.5,
+      "commits": 347,
+      "commits90": 347,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 64,
@@ -2260,7 +2260,7 @@
         "icon": "flame",
         "detail": "CareerNewsroomBot",
         "at": "2026-12-05T02:51:30Z",
-        "until": "2026-12-05T08:43:46.309Z"
+        "until": "2026-12-05T09:23:54.860Z"
       },
       {
         "id": "recovery:ScreenPeek",
@@ -2298,7 +2298,7 @@
         "icon": "flame",
         "detail": "CareerNewsroomBot",
         "at": "2026-12-05T02:51:30Z",
-        "until": "2026-12-05T08:43:46.309Z"
+        "until": "2026-12-05T09:23:54.860Z"
       },
       {
         "id": "recovery:ScreenPeek",
@@ -2945,7 +2945,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-05T07:43:46.309Z"
+    "checkedAt": "2026-12-05T08:23:54.860Z"
   },
   "v": 2,
   "featured": [
@@ -3041,7 +3041,7 @@
         "id": "emergency:CareerNewsroomBot",
         "type": "emergency",
         "phase": "peak",
-        "ageMinutes": 292,
+        "ageMinutes": 332,
         "stage": "alarm",
         "where": {
           "repo": "CareerNewsroomBot",
@@ -3052,7 +3052,7 @@
         "id": "quest:stars:25",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2726,
+        "ageMinutes": 2766,
         "stage": null,
         "where": {
           "anchor": "vault"
@@ -3062,7 +3062,7 @@
         "id": "stars:25",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2726,
+        "ageMinutes": 2766,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3106,5 +3106,5 @@
       }
     ]
   },
-  "contentHash": "b7cea4cc0f39e4bd"
+  "contentHash": "400518f7910011fa"
 }
