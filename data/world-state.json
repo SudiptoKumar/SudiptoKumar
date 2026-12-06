@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T08:07:27.168Z",
+  "generatedAt": "2026-12-06T20:29:35.911Z",
   "level": 29,
   "xp": 22210,
   "stars": 40,
@@ -13,7 +13,7 @@
   "topLanguage": "TypeScript",
   "weather": "aurora",
   "weatherReason": "A release or milestone is being celebrated",
-  "timeOfDay": "day",
+  "timeOfDay": "night",
   "season": "winter",
   "meta": {
     "demo": false,
@@ -28,15 +28,15 @@
     "createdAt": "2023-07-22T03:36:18Z",
     "followers": 1,
     "following": 0,
-    "kingdomDay": 1233
+    "kingdomDay": 1234
   },
   "time": {
-    "iso": "2026-12-06T08:07:27.168Z",
+    "iso": "2026-12-06T20:29:35.911Z",
     "tz": "Asia/Dhaka",
-    "hour": 14.12,
-    "phase": "day",
+    "hour": 2.48,
+    "phase": "night",
     "season": "winter",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "hero": {
     "class": {
@@ -106,7 +106,7 @@
     "workflowHealth": 98,
     "failingRepos": [],
     "openPRs": 0,
-    "codeKb": 304785
+    "codeKb": 311968
   },
   "xpBreakdown": {
     "base": 4928,
@@ -337,15 +337,15 @@
       "workflow": "recovered",
       "recovered": true,
       "lastFailAt": null,
-      "pushedAt": "2026-12-06T02:16:36Z",
+      "pushedAt": "2026-12-06T20:19:24Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
-      "importance": 831.5,
-      "commits": 539,
-      "commits90": 539,
+      "importance": 834.5,
+      "commits": 541,
+      "commits90": 541,
       "releases": 0,
-      "recoveredAt": "2026-12-06T02:16:39Z",
-      "ageDays": 79,
+      "recoveredAt": "2026-12-06T20:19:29Z",
+      "ageDays": 80,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -377,15 +377,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-06T07:29:51Z",
+      "pushedAt": "2026-12-06T08:07:38Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 548,
-      "commits": 350,
-      "commits90": 350,
+      "importance": 549.5,
+      "commits": 351,
+      "commits90": 351,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 65,
+      "ageDays": 66,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -396,46 +396,6 @@
           "activity": 30,
           "recency": 20,
           "maturity": 3,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
-      "name": "TelegramForwarder",
-      "url": "https://github.com/SudiptoKumar/TelegramForwarder",
-      "description": "Post pass though the channel",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "house",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-06T01:09:20Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-29T17:29:46Z",
-      "importance": 544.3,
-      "commits": 398,
-      "commits90": 348,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 98,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 74,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 5,
           "depth": 15,
           "release": 0,
           "reputation": 4
@@ -457,15 +417,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-05T08:55:31Z",
+      "pushedAt": "2026-12-06T17:59:57Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
       "importance": 504.5,
-      "commits": 436,
+      "commits": 438,
       "commits90": 321,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 99,
+      "ageDays": 100,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -497,15 +457,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-06T05:49:29Z",
+      "pushedAt": "2026-12-06T15:18:15Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T10:49:10Z",
-      "importance": 494,
-      "commits": 314,
-      "commits90": 314,
+      "importance": 495.5,
+      "commits": 315,
+      "commits90": 315,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 76,
+      "ageDays": 77,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -516,6 +476,46 @@
           "activity": 30,
           "recency": 20,
           "maturity": 4,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
+      "name": "TelegramForwarder",
+      "url": "https://github.com/SudiptoKumar/TelegramForwarder",
+      "description": "Post pass though the channel",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "house",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-06T19:28:15Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-29T17:29:46Z",
+      "importance": 493.3,
+      "commits": 400,
+      "commits90": 314,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 99,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 74,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 5,
           "depth": 15,
           "release": 0,
           "reputation": 4
@@ -537,15 +537,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-05T21:55:34Z",
+      "pushedAt": "2026-12-06T10:18:32Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T16:56:23Z",
-      "importance": 471.5,
-      "commits": 299,
-      "commits90": 299,
+      "importance": 473,
+      "commits": 300,
+      "commits90": 300,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 76,
+      "ageDays": 77,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -577,12 +577,92 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-05T18:11:27Z",
+      "pushedAt": "2026-12-06T17:46:41Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 461,
-      "commits": 384,
-      "commits90": 292,
+      "importance": 458,
+      "commits": 386,
+      "commits90": 290,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 99,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 74,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 5,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
+      "name": "TheTechNewsroomBot",
+      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
+      "description": "Tech News 🗞️",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-06T18:02:16Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-28T19:08:24Z",
+      "importance": 456.5,
+      "commits": 374,
+      "commits90": 289,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 100,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 74,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 5,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
+      "name": "ScienceNewsroomBot",
+      "url": "https://github.com/SudiptoKumar/ScienceNewsroomBot",
+      "description": "Science News 🗞️",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-06T17:50:35Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-29T16:33:20Z",
+      "importance": 456.5,
+      "commits": 336,
+      "commits90": 289,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 99,
@@ -617,95 +697,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-05T18:16:26Z",
+      "pushedAt": "2026-12-06T17:58:23Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 458,
-      "commits": 385,
-      "commits90": 290,
+      "importance": 453.5,
+      "commits": 387,
+      "commits90": 287,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 100,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 74,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 5,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
-      "name": "TheTechNewsroomBot",
-      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
-      "description": "Tech News 🗞️",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-05T18:09:11Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 456.5,
-      "commits": 372,
-      "commits90": 289,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 99,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 74,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 5,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
-      "name": "ScienceNewsroomBot",
-      "url": "https://github.com/SudiptoKumar/ScienceNewsroomBot",
-      "description": "Science News 🗞️",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-05T18:08:08Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 456.5,
-      "commits": 334,
-      "commits90": 289,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 98,
+      "ageDays": 101,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -737,15 +737,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-05T19:07:49Z",
+      "pushedAt": "2026-12-06T19:04:50Z",
       "pushedDays": 0,
       "createdAt": "2026-09-21T10:44:06Z",
-      "importance": 332.2,
-      "commits": 211,
-      "commits90": 211,
+      "importance": 335.2,
+      "commits": 213,
+      "commits90": 213,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 75,
+      "ageDays": 76,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -773,19 +773,19 @@
       "language": "TypeScript",
       "color": "#3178c6",
       "archetype": "house",
-      "state": "building",
+      "state": "active",
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-03T12:56:17Z",
-      "pushedDays": 2,
+      "pushedDays": 3,
       "createdAt": "2026-11-10T09:12:34Z",
       "importance": 216.2,
       "commits": 140,
       "commits90": 140,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 25,
+      "ageDays": 26,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -817,7 +817,7 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-05T19:11:28Z",
+      "pushedAt": "2026-12-06T19:09:23Z",
       "pushedDays": 0,
       "createdAt": "2026-09-22T15:26:48Z",
       "importance": 154.7,
@@ -825,7 +825,7 @@
       "commits90": 92,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 74,
+      "ageDays": 75,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -858,14 +858,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-11-03T13:46:44Z",
-      "pushedDays": 32,
+      "pushedDays": 33,
       "createdAt": "2026-09-28T15:28:45Z",
       "importance": 145.2,
       "commits": 87,
       "commits90": 87,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 68,
+      "ageDays": 69,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -898,7 +898,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-14T12:08:44Z",
-      "pushedDays": 52,
+      "pushedDays": 53,
       "createdAt": "2026-10-02T21:18:15Z",
       "importance": 118.1,
       "commits": 73,
@@ -937,7 +937,7 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-05T10:17:00Z",
+      "pushedAt": "2026-12-06T09:57:21Z",
       "pushedDays": 0,
       "createdAt": "2026-09-25T11:07:52Z",
       "importance": 97,
@@ -945,7 +945,7 @@
       "commits90": 54,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 71,
+      "ageDays": 72,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -1025,7 +1025,7 @@
       "commits90": 33,
       "releases": 1,
       "recoveredAt": null,
-      "ageDays": 65,
+      "ageDays": 66,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1058,7 +1058,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-09-30T12:21:58Z",
-      "pushedDays": 66,
+      "pushedDays": 67,
       "createdAt": "2026-09-28T22:18:56Z",
       "importance": 33.5,
       "commits": 16,
@@ -1145,7 +1145,7 @@
       "commits90": 18,
       "releases": 3,
       "recoveredAt": null,
-      "ageDays": 62,
+      "ageDays": 63,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -2243,8 +2243,8 @@
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "CareerNewsroomBot",
-        "at": "2026-12-06T02:16:39Z",
-        "until": "2026-12-08T02:16:39.000Z"
+        "at": "2026-12-06T20:19:29Z",
+        "until": "2026-12-08T20:19:29.000Z"
       },
       {
         "id": "quest:recover:2026-12-06",
@@ -2254,17 +2254,35 @@
         "detail": "THE CI IS FIXED",
         "at": "2026-12-05T20:28:23.024Z",
         "until": "2026-12-07T20:28:23.024Z"
+      },
+      {
+        "id": "nightstars:2026-12-07",
+        "type": "nightstars",
+        "title": "NIGHT OF THE STARS",
+        "icon": "star",
+        "detail": "THE SKY IS FULL OF STARS",
+        "at": "2026-12-06T20:29:35.911Z",
+        "until": "2026-12-06T21:29:35.911Z"
       }
     ],
     "recent": [
+      {
+        "id": "nightstars:2026-12-07",
+        "type": "nightstars",
+        "title": "NIGHT OF THE STARS",
+        "icon": "star",
+        "detail": "THE SKY IS FULL OF STARS",
+        "at": "2026-12-06T20:29:35.911Z",
+        "until": "2026-12-06T21:29:35.911Z"
+      },
       {
         "id": "recovery:CareerNewsroomBot",
         "type": "recovery",
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "CareerNewsroomBot",
-        "at": "2026-12-06T02:16:39Z",
-        "until": "2026-12-08T02:16:39.000Z"
+        "at": "2026-12-06T20:19:29Z",
+        "until": "2026-12-08T20:19:29.000Z"
       },
       {
         "id": "quest:recover:2026-12-06",
@@ -2301,15 +2319,6 @@
         "detail": "THE CI IS FIXED",
         "at": "2026-11-27T08:29:51.769Z",
         "until": "2026-11-29T08:29:51.769Z"
-      },
-      {
-        "id": "quest:recover:2026-11-21",
-        "type": "milestone",
-        "title": "QUEST COMPLETE",
-        "icon": "trophy",
-        "detail": "THE CI IS FIXED",
-        "at": "2026-11-21T07:05:33.562Z",
-        "until": "2026-11-23T07:05:33.562Z"
       }
     ]
   },
@@ -2903,6 +2912,14 @@
         "s": 40,
         "c": 1199,
         "p": 1563
+      },
+      {
+        "d": "2026-12-07",
+        "l": 29,
+        "x": 22210,
+        "s": 40,
+        "c": 1199,
+        "p": 1563
       }
     ]
   },
@@ -2919,12 +2936,12 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-06T08:07:27.168Z"
+    "checkedAt": "2026-12-06T20:29:35.911Z"
   },
   "v": 2,
   "featured": [
-    "TelegramForwarder",
     "GamingNewsroomBot",
+    "TelegramForwarder",
     "EntertainmentNewsBot",
     "DailyFacts",
     "ScreenPeek"
@@ -2945,10 +2962,11 @@
     "modes": [
       "RECOVERY",
       "CELEBRATION",
+      "NIGHT",
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 5,
+    "frame": 3,
     "hero": {
       "state": "working",
       "spot": "ci",
@@ -2968,10 +2986,10 @@
       "villager": 7
     },
     "light": {
-      "phase": "day",
-      "windows": false,
-      "torches": false,
-      "moon": false,
+      "phase": "night",
+      "windows": true,
+      "torches": true,
+      "moon": true,
       "accent": "repair",
       "danger": [],
       "gate": false,
@@ -2985,18 +3003,18 @@
       "rain": 0,
       "lightning": false,
       "snow": true,
-      "aurora": 0,
+      "aurora": 1,
       "sunrise": false,
       "wet": false,
       "frozen": true,
       "season": "winter"
     },
     "behavior": {
-      "home": false,
+      "home": true,
       "returning": false,
       "shelter": false,
-      "patrol": false,
-      "farmersIn": false
+      "patrol": true,
+      "farmersIn": true
     },
     "stages": {
       "fail": {},
@@ -3013,7 +3031,7 @@
         "id": "recovery:CareerNewsroomBot",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 351,
+        "ageMinutes": 10,
         "stage": "firefighter",
         "where": {
           "repo": "CareerNewsroomBot",
@@ -3023,12 +3041,20 @@
       {
         "id": "quest:recover:2026-12-06",
         "type": "milestone",
-        "phase": "peak",
-        "ageMinutes": 699,
+        "phase": "aftermath",
+        "ageMinutes": 1441,
         "stage": null,
         "where": {
           "anchor": "ci"
         }
+      },
+      {
+        "id": "nightstars:2026-12-07",
+        "type": "nightstars",
+        "phase": "start",
+        "ageMinutes": 0,
+        "stage": null,
+        "where": null
       }
     ],
     "fx": [
@@ -3036,7 +3062,8 @@
       "repair",
       "sparkles",
       "shrineGlow",
-      "confetti"
+      "confetti",
+      "shootingStars"
     ],
     "labels": {
       "ci": false,
@@ -3056,8 +3083,14 @@
         "text": "THE CI IS FIXED",
         "icon": "trophy",
         "tone": "gold"
+      },
+      {
+        "kind": "NIGHT",
+        "text": "A SKY FULL OF STARS",
+        "icon": "star",
+        "tone": "info"
       }
     ]
   },
-  "contentHash": "ca9dfbc0d4dc7280"
+  "contentHash": "55b22e2428922b40"
 }
