@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T08:07:36.144Z",
+  "generatedAt": "2026-12-07T08:54:44.688Z",
   "level": 29,
   "xp": 22210,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1234
   },
   "time": {
-    "iso": "2026-12-07T08:07:36.144Z",
+    "iso": "2026-12-07T08:54:44.688Z",
     "tz": "Asia/Dhaka",
-    "hour": 14.12,
+    "hour": 14.9,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-07"
@@ -377,12 +377,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-06T20:29:49Z",
+      "pushedAt": "2026-12-07T08:07:50Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 551,
-      "commits": 352,
-      "commits90": 352,
+      "importance": 552.5,
+      "commits": 353,
+      "commits90": 353,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 66,
@@ -2927,7 +2927,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-07T08:07:36.144Z"
+    "checkedAt": "2026-12-07T08:54:44.688Z"
   },
   "v": 2,
   "featured": [
@@ -3009,7 +3009,7 @@
     "stages": {
       "fail": {},
       "repair": {
-        "CareerNewsroomBot": "firefighter"
+        "CareerNewsroomBot": "repair"
       },
       "build": {},
       "release": null,
@@ -3020,9 +3020,9 @@
       {
         "id": "recovery:CareerNewsroomBot",
         "type": "recovery",
-        "phase": "start",
-        "ageMinutes": 341,
-        "stage": "firefighter",
+        "phase": "peak",
+        "ageMinutes": 388,
+        "stage": "repair",
         "where": {
           "repo": "CareerNewsroomBot",
           "anchor": "ci"
@@ -3032,7 +3032,7 @@
         "id": "quest:recover:2026-12-06",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2139,
+        "ageMinutes": 2186,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3067,5 +3067,5 @@
       }
     ]
   },
-  "contentHash": "518c40a536a3e7d4"
+  "contentHash": "5ab72672b78b6443"
 }
