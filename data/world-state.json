@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T11:19:00.249Z",
+  "generatedAt": "2026-12-09T11:57:00.588Z",
   "level": 29,
   "xp": 22220,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1236
   },
   "time": {
-    "iso": "2026-12-09T11:19:00.249Z",
+    "iso": "2026-12-09T11:57:00.588Z",
     "tz": "Asia/Dhaka",
-    "hour": 17.32,
+    "hour": 17.95,
     "phase": "evening",
     "season": "winter",
     "date": "2026-12-09"
@@ -377,12 +377,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-08T18:22:58Z",
+      "pushedAt": "2026-12-09T11:19:14Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 558.5,
-      "commits": 357,
-      "commits90": 357,
+      "importance": 560,
+      "commits": 358,
+      "commits90": 358,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 68,
@@ -2952,7 +2952,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-09T11:19:00.249Z"
+    "checkedAt": "2026-12-09T11:57:00.588Z"
   },
   "v": 2,
   "featured": [
@@ -3035,7 +3035,7 @@
     "stages": {
       "fail": {},
       "repair": {
-        "CareerNewsroomBot": "firefighter",
+        "CareerNewsroomBot": "repair",
         "ScreenPeek": "repair"
       },
       "build": {},
@@ -3047,9 +3047,9 @@
       {
         "id": "recovery:CareerNewsroomBot",
         "type": "recovery",
-        "phase": "start",
-        "ageMinutes": 348,
-        "stage": "firefighter",
+        "phase": "peak",
+        "ageMinutes": 386,
+        "stage": "repair",
         "where": {
           "repo": "CareerNewsroomBot",
           "anchor": "ci"
@@ -3059,7 +3059,7 @@
         "id": "recovery:ScreenPeek",
         "type": "recovery",
         "phase": "peak",
-        "ageMinutes": 442,
+        "ageMinutes": 480,
         "stage": "repair",
         "where": {
           "repo": "ScreenPeek",
@@ -3069,8 +3069,8 @@
       {
         "id": "quest:recover:2026-12-09",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 38,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3105,5 +3105,5 @@
       }
     ]
   },
-  "contentHash": "fc25bdfef1df0311"
+  "contentHash": "900148e96107b282"
 }
