@@ -126,15 +126,6 @@
       "detail": "THE CI IS FIXED",
       "at": "2026-11-10T19:43:16.361Z",
       "until": "2026-11-12T19:43:16.361Z"
-    },
-    {
-      "id": "levelup:28",
-      "type": "milestone",
-      "title": "MILESTONE UNLOCKED",
-      "icon": "trophy",
-      "detail": "LEVEL 28",
-      "at": "2026-11-10T07:16:20.902Z",
-      "until": "2026-11-12T07:16:20.902Z"
     }
   ],
   "raids": [
