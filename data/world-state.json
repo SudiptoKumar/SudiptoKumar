@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T15:44:12.733Z",
+  "generatedAt": "2026-12-12T09:33:01.030Z",
   "level": 29,
   "xp": 22220,
   "stars": 40,
@@ -13,7 +13,7 @@
   "topLanguage": "TypeScript",
   "weather": "clear",
   "weatherReason": "Healthy activity",
-  "timeOfDay": "night",
+  "timeOfDay": "day",
   "season": "winter",
   "meta": {
     "demo": false,
@@ -28,15 +28,15 @@
     "createdAt": "2023-07-22T03:36:18Z",
     "followers": 1,
     "following": 0,
-    "kingdomDay": 1238
+    "kingdomDay": 1239
   },
   "time": {
-    "iso": "2026-12-11T15:44:12.733Z",
+    "iso": "2026-12-12T09:33:01.030Z",
     "tz": "Asia/Dhaka",
-    "hour": 21.73,
-    "phase": "night",
+    "hour": 15.55,
+    "phase": "day",
     "season": "winter",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "hero": {
     "class": {
@@ -53,7 +53,7 @@
     "position": "home",
     "sleeping": true,
     "stats": {
-      "codePower": 84,
+      "codePower": 80,
       "reliability": 98,
       "streak": 0,
       "reputation": 40
@@ -61,7 +61,7 @@
     "streak": {
       "current": 0,
       "longest": 22,
-      "idleDays": 4,
+      "idleDays": 5,
       "today": 0,
       "yesterday": 0
     },
@@ -106,7 +106,7 @@
     "workflowHealth": 98,
     "failingRepos": [],
     "openPRs": 0,
-    "codeKb": 296629
+    "codeKb": 302663
   },
   "xpBreakdown": {
     "base": 4938,
@@ -338,15 +338,15 @@
       "workflow": "recovered",
       "recovered": true,
       "lastFailAt": null,
-      "pushedAt": "2026-12-11T05:47:19Z",
+      "pushedAt": "2026-12-11T23:14:05Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
-      "importance": 846.5,
-      "commits": 549,
-      "commits90": 549,
+      "importance": 848,
+      "commits": 550,
+      "commits90": 550,
       "releases": 0,
-      "recoveredAt": "2026-12-11T05:47:22Z",
-      "ageDays": 84,
+      "recoveredAt": "2026-12-11T23:14:10Z",
+      "ageDays": 85,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -378,12 +378,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-11T15:04:07Z",
+      "pushedAt": "2026-12-11T15:44:25Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 567.5,
-      "commits": 363,
-      "commits90": 363,
+      "importance": 569,
+      "commits": 364,
+      "commits90": 364,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 71,
@@ -418,12 +418,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-11T08:58:58Z",
+      "pushedAt": "2026-12-12T02:14:23Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T10:49:10Z",
-      "importance": 509,
-      "commits": 324,
-      "commits90": 324,
+      "importance": 510.5,
+      "commits": 325,
+      "commits90": 325,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 82,
@@ -458,15 +458,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-10T16:49:02Z",
+      "pushedAt": "2026-12-11T18:08:42Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T16:56:23Z",
-      "importance": 482,
-      "commits": 306,
-      "commits90": 306,
+      "importance": 483.5,
+      "commits": 307,
+      "commits90": 307,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 81,
+      "ageDays": 82,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -498,15 +498,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-10T23:20:50Z",
+      "pushedAt": "2026-12-11T18:33:40Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T17:29:46Z",
-      "importance": 457.4,
-      "commits": 408,
-      "commits90": 290,
+      "importance": 451.4,
+      "commits": 409,
+      "commits90": 286,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 103,
+      "ageDays": 104,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -538,12 +538,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-10T19:40:33Z",
+      "pushedAt": "2026-12-12T08:46:08Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 443,
-      "commits": 445,
-      "commits90": 280,
+      "importance": 441.5,
+      "commits": 447,
+      "commits90": 279,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 105,
@@ -578,55 +578,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-10T19:43:58Z",
+      "pushedAt": "2026-12-12T08:49:56Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 441.5,
-      "commits": 393,
-      "commits90": 279,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 104,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 74,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 5,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
-      "name": "TheTechNewsroomBot",
-      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
-      "description": "Tech News 🗞️",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-10T19:25:29Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-28T19:08:24Z",
       "importance": 440,
-      "commits": 381,
+      "commits": 395,
       "commits90": 278,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 104,
+      "ageDays": 105,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -658,15 +618,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-10T19:19:06Z",
+      "pushedAt": "2026-12-12T08:53:01Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 438.5,
-      "commits": 342,
-      "commits90": 277,
+      "importance": 437,
+      "commits": 344,
+      "commits90": 276,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 103,
+      "ageDays": 104,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -698,15 +658,55 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-10T19:46:26Z",
+      "pushedAt": "2026-12-12T09:01:31Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 437,
-      "commits": 394,
-      "commits90": 276,
+      "importance": 435.5,
+      "commits": 396,
+      "commits90": 275,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 106,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 74,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 5,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
+      "name": "TheTechNewsroomBot",
+      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
+      "description": "Tech News 🗞️",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-12T08:50:33Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-28T19:08:24Z",
+      "importance": 435.5,
+      "commits": 383,
+      "commits90": 275,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 105,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -738,12 +738,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-11T04:11:08Z",
+      "pushedAt": "2026-12-12T03:59:36Z",
       "pushedDays": 0,
       "createdAt": "2026-09-21T10:44:06Z",
-      "importance": 347.2,
-      "commits": 221,
-      "commits90": 221,
+      "importance": 350.2,
+      "commits": 223,
+      "commits90": 223,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 81,
@@ -785,8 +785,8 @@
       "commits": 140,
       "commits90": 140,
       "releases": 0,
-      "recoveredAt": "2026-12-11T06:04:19Z",
-      "ageDays": 31,
+      "recoveredAt": "2026-12-11T23:19:36Z",
+      "ageDays": 32,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -818,7 +818,7 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-11T04:17:24Z",
+      "pushedAt": "2026-12-12T04:02:57Z",
       "pushedDays": 0,
       "createdAt": "2026-09-22T15:26:48Z",
       "importance": 154.8,
@@ -906,7 +906,7 @@
       "commits90": 73,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 69,
+      "ageDays": 70,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -916,7 +916,7 @@
         "parts": {
           "activity": 30,
           "recency": 5,
-          "maturity": 3,
+          "maturity": 4,
           "depth": 14,
           "release": 0,
           "reputation": 4
@@ -938,7 +938,7 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-10T16:26:11Z",
+      "pushedAt": "2026-12-11T17:42:56Z",
       "pushedDays": 0,
       "createdAt": "2026-09-25T11:07:52Z",
       "importance": 97,
@@ -979,14 +979,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-02T05:34:12Z",
-      "pushedDays": 70,
+      "pushedDays": 71,
       "createdAt": "2026-09-28T22:15:20Z",
       "importance": 66.9,
       "commits": 38,
       "commits90": 38,
       "releases": 2,
       "recoveredAt": null,
-      "ageDays": 73,
+      "ageDays": 74,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1019,7 +1019,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-08T04:03:23Z",
-      "pushedDays": 64,
+      "pushedDays": 65,
       "createdAt": "2026-10-01T13:12:44Z",
       "importance": 50.2,
       "commits": 33,
@@ -1066,7 +1066,7 @@
       "commits90": 16,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 73,
+      "ageDays": 74,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1099,14 +1099,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-09-30T07:31:35Z",
-      "pushedDays": 72,
+      "pushedDays": 73,
       "createdAt": "2026-09-28T22:00:39Z",
       "importance": 28.2,
       "commits": 11,
       "commits90": 11,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 73,
+      "ageDays": 74,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1139,14 +1139,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-04T21:07:31Z",
-      "pushedDays": 67,
+      "pushedDays": 68,
       "createdAt": "2026-10-04T19:12:38Z",
       "importance": 27.2,
       "commits": 18,
       "commits90": 18,
       "releases": 3,
       "recoveredAt": null,
-      "ageDays": 67,
+      "ageDays": 68,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1179,14 +1179,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-09-30T06:49:50Z",
-      "pushedDays": 72,
+      "pushedDays": 73,
       "createdAt": "2026-09-28T22:07:51Z",
       "importance": 20.5,
       "commits": 6,
       "commits90": 6,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 73,
+      "ageDays": 74,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1219,14 +1219,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-09-28T22:13:31Z",
-      "pushedDays": 73,
+      "pushedDays": 74,
       "createdAt": "2026-09-28T22:11:39Z",
       "importance": 14.6,
       "commits": 4,
       "commits90": 4,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 73,
+      "ageDays": 74,
       "evolution": {
         "level": 2,
         "name": "FRAME",
@@ -1245,10 +1245,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2026-06-06",
-      "count": 0
-    },
     {
       "date": "2026-06-07",
       "count": 0
@@ -2047,6 +2043,10 @@
     {
       "date": "2026-12-11",
       "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "count": 0
     }
   ],
   "achievements": {
@@ -2244,8 +2244,8 @@
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "ScreenPeek",
-        "at": "2026-12-11T06:04:19Z",
-        "until": "2026-12-13T06:04:19.000Z"
+        "at": "2026-12-11T23:19:36Z",
+        "until": "2026-12-13T23:19:36.000Z"
       },
       {
         "id": "recovery:CareerNewsroomBot",
@@ -2253,8 +2253,8 @@
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "CareerNewsroomBot",
-        "at": "2026-12-11T05:47:22Z",
-        "until": "2026-12-13T05:47:22.000Z"
+        "at": "2026-12-11T23:14:10Z",
+        "until": "2026-12-13T23:14:10.000Z"
       }
     ],
     "recent": [
@@ -2264,8 +2264,8 @@
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "ScreenPeek",
-        "at": "2026-12-11T06:04:19Z",
-        "until": "2026-12-13T06:04:19.000Z"
+        "at": "2026-12-11T23:19:36Z",
+        "until": "2026-12-13T23:19:36.000Z"
       },
       {
         "id": "recovery:CareerNewsroomBot",
@@ -2273,8 +2273,8 @@
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "CareerNewsroomBot",
-        "at": "2026-12-11T05:47:22Z",
-        "until": "2026-12-13T05:47:22.000Z"
+        "at": "2026-12-11T23:14:10Z",
+        "until": "2026-12-13T23:14:10.000Z"
       },
       {
         "id": "quest:recover:2026-12-09",
@@ -2944,6 +2944,14 @@
         "s": 40,
         "c": 1200,
         "p": 1563
+      },
+      {
+        "d": "2026-12-12",
+        "l": 29,
+        "x": 22220,
+        "s": 40,
+        "c": 1200,
+        "p": 1563
       }
     ]
   },
@@ -2960,7 +2968,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-11T15:44:12.733Z"
+    "checkedAt": "2026-12-12T09:33:01.030Z"
   },
   "v": 2,
   "featured": [
@@ -2986,11 +2994,10 @@
     "modes": [
       "RECOVERY",
       "SLEEP",
-      "NIGHT",
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 2,
+    "frame": 3,
     "hero": {
       "state": "working",
       "spot": "ci",
@@ -3010,10 +3017,10 @@
       "villager": 7
     },
     "light": {
-      "phase": "night",
-      "windows": true,
-      "torches": true,
-      "moon": true,
+      "phase": "day",
+      "windows": false,
+      "torches": false,
+      "moon": false,
       "accent": "repair",
       "danger": [],
       "gate": false,
@@ -3038,7 +3045,7 @@
       "home": true,
       "returning": false,
       "shelter": false,
-      "patrol": true,
+      "patrol": false,
       "farmersIn": true
     },
     "stages": {
@@ -3057,7 +3064,7 @@
         "id": "recovery:ScreenPeek",
         "type": "recovery",
         "phase": "peak",
-        "ageMinutes": 580,
+        "ageMinutes": 613,
         "stage": "repair",
         "where": {
           "repo": "ScreenPeek",
@@ -3068,7 +3075,7 @@
         "id": "recovery:CareerNewsroomBot",
         "type": "recovery",
         "phase": "peak",
-        "ageMinutes": 597,
+        "ageMinutes": 619,
         "stage": "repair",
         "where": {
           "repo": "CareerNewsroomBot",
@@ -3096,5 +3103,5 @@
       }
     ]
   },
-  "contentHash": "055c844738c095d5"
+  "contentHash": "6a251c68a9e52b9f"
 }

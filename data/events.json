@@ -99,24 +99,6 @@
       "detail": "THE CI IS FIXED",
       "at": "2026-11-15T06:29:54.342Z",
       "until": "2026-11-17T06:29:54.342Z"
-    },
-    {
-      "id": "quest:recover:2026-11-12",
-      "type": "milestone",
-      "title": "QUEST COMPLETE",
-      "icon": "trophy",
-      "detail": "THE CI IS FIXED",
-      "at": "2026-11-12T00:43:09.117Z",
-      "until": "2026-11-14T00:43:09.117Z"
-    },
-    {
-      "id": "quest:streak:7",
-      "type": "milestone",
-      "title": "QUEST COMPLETE",
-      "icon": "trophy",
-      "detail": "HOLD A 7 DAY STREAK",
-      "at": "2026-11-12T00:43:09.117Z",
-      "until": "2026-11-14T00:43:09.117Z"
     }
   ],
   "raids": [
