@@ -90,15 +90,6 @@
       "detail": "THE CI IS FIXED",
       "at": "2026-11-16T06:27:00.261Z",
       "until": "2026-11-18T06:27:00.261Z"
-    },
-    {
-      "id": "quest:recover:2026-11-15",
-      "type": "milestone",
-      "title": "QUEST COMPLETE",
-      "icon": "trophy",
-      "detail": "THE CI IS FIXED",
-      "at": "2026-11-15T06:29:54.342Z",
-      "until": "2026-11-17T06:29:54.342Z"
     }
   ],
   "raids": [
