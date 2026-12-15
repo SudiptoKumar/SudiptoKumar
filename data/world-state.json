@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T13:55:15.360Z",
+  "generatedAt": "2026-12-15T19:49:54.922Z",
   "level": 29,
   "xp": 22400,
   "stars": 40,
@@ -28,15 +28,15 @@
     "createdAt": "2023-07-22T03:36:18Z",
     "followers": 2,
     "following": 0,
-    "kingdomDay": 1242
+    "kingdomDay": 1243
   },
   "time": {
-    "iso": "2026-12-15T13:55:15.360Z",
+    "iso": "2026-12-15T19:49:54.922Z",
     "tz": "Asia/Dhaka",
-    "hour": 19.92,
+    "hour": 1.82,
     "phase": "night",
     "season": "winter",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   "hero": {
     "class": {
@@ -62,7 +62,7 @@
       "current": 2,
       "longest": 22,
       "idleDays": 0,
-      "today": 93,
+      "today": 95,
       "yesterday": 20
     },
     "title": "ARCHITECT",
@@ -102,13 +102,13 @@
     "activeRepos": 23,
     "archivedRepos": 0,
     "followers": 2,
-    "yearContrib": 1480,
+    "yearContrib": 1482,
     "workflowHealth": 96,
     "failingRepos": [
       "ScreenPeek"
     ],
     "openPRs": 0,
-    "codeKb": 311559
+    "codeKb": 311618
   },
   "xpBreakdown": {
     "base": 5118,
@@ -360,7 +360,7 @@
       "commits90": 555,
       "releases": 0,
       "recoveredAt": "2026-12-15T11:58:38Z",
-      "ageDays": 88,
+      "ageDays": 89,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -392,15 +392,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-14T14:52:01Z",
+      "pushedAt": "2026-12-15T13:55:30Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 579.5,
-      "commits": 371,
-      "commits90": 371,
+      "importance": 581,
+      "commits": 372,
+      "commits90": 372,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 74,
+      "ageDays": 75,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -432,12 +432,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-14T18:35:25Z",
+      "pushedAt": "2026-12-15T15:20:37Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T10:49:10Z",
-      "importance": 516.5,
-      "commits": 329,
-      "commits90": 329,
+      "importance": 518,
+      "commits": 330,
+      "commits90": 330,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 86,
@@ -473,14 +473,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-14T17:18:08Z",
-      "pushedDays": 0,
+      "pushedDays": 1,
       "createdAt": "2026-09-20T16:56:23Z",
       "importance": 482.5,
       "commits": 310,
       "commits90": 310,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 85,
+      "ageDays": 86,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -515,49 +515,9 @@
       "pushedAt": "2026-12-15T03:58:10Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T17:29:46Z",
-      "importance": 438,
+      "importance": 436.5,
       "commits": 414,
-      "commits90": 277,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 107,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 74,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 5,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
-      "name": "GamingNewsroomBot",
-      "url": "https://github.com/SudiptoKumar/GamingNewsroomBot",
-      "description": "Gaming News 🎮",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-15T00:37:48Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 429.5,
-      "commits": 451,
-      "commits90": 271,
+      "commits90": 276,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 108,
@@ -595,9 +555,9 @@
       "pushedAt": "2026-12-15T00:57:51Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 428,
+      "importance": 426.5,
       "commits": 399,
-      "commits90": 270,
+      "commits90": 269,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 108,
@@ -618,9 +578,9 @@
       }
     },
     {
-      "name": "ScienceNewsroomBot",
-      "url": "https://github.com/SudiptoKumar/ScienceNewsroomBot",
-      "description": "Science News 🗞️",
+      "name": "GamingNewsroomBot",
+      "url": "https://github.com/SudiptoKumar/GamingNewsroomBot",
+      "description": "Gaming News 🎮",
       "stars": 2,
       "forks": 0,
       "issues": 0,
@@ -632,15 +592,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-15T00:25:54Z",
+      "pushedAt": "2026-12-15T00:37:48Z",
       "pushedDays": 0,
-      "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 425,
-      "commits": 348,
-      "commits90": 268,
+      "createdAt": "2026-08-28T14:21:15Z",
+      "importance": 426.5,
+      "commits": 451,
+      "commits90": 269,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 107,
+      "ageDays": 109,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -675,9 +635,9 @@
       "pushedAt": "2026-12-15T03:32:12Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 423.5,
+      "importance": 422,
       "commits": 400,
-      "commits90": 267,
+      "commits90": 266,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 110,
@@ -691,6 +651,46 @@
           "activity": 30,
           "recency": 20,
           "maturity": 6,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
+      "name": "ScienceNewsroomBot",
+      "url": "https://github.com/SudiptoKumar/ScienceNewsroomBot",
+      "description": "Science News 🗞️",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-15T00:25:54Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-29T16:33:20Z",
+      "importance": 422,
+      "commits": 348,
+      "commits90": 266,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 108,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 74,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 5,
           "depth": 15,
           "release": 0,
           "reputation": 4
@@ -715,12 +715,12 @@
       "pushedAt": "2026-12-15T00:31:43Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 423.5,
+      "importance": 420.5,
       "commits": 387,
-      "commits90": 267,
+      "commits90": 265,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 108,
+      "ageDays": 109,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -840,7 +840,7 @@
       "commits90": 92,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 83,
+      "ageDays": 84,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -880,7 +880,7 @@
       "commits90": 87,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 77,
+      "ageDays": 78,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -953,7 +953,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-14T16:55:08Z",
-      "pushedDays": 0,
+      "pushedDays": 1,
       "createdAt": "2026-09-25T11:07:52Z",
       "importance": 97,
       "commits": 54,
@@ -1160,7 +1160,7 @@
       "commits90": 18,
       "releases": 3,
       "recoveredAt": null,
-      "ageDays": 71,
+      "ageDays": 72,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -2060,7 +2060,7 @@
     },
     {
       "date": "2026-12-15",
-      "count": 93
+      "count": 95
     }
   ],
   "achievements": {
@@ -2259,7 +2259,7 @@
         "icon": "flame",
         "detail": "ScreenPeek",
         "at": "2026-12-14T11:16:26Z",
-        "until": "2026-12-15T14:55:15.360Z"
+        "until": "2026-12-15T20:49:54.922Z"
       },
       {
         "id": "recovery:CareerNewsroomBot",
@@ -2275,36 +2275,36 @@
         "type": "harvest",
         "title": "HARVEST FESTIVAL",
         "icon": "wheat",
-        "detail": "93 CONTRIBUTIONS",
+        "detail": "95 CONTRIBUTIONS",
         "at": "2026-12-15T12:00:00.000Z",
         "until": "2026-12-17T04:00:00.000Z"
       },
       {
-        "id": "nightstars:2026-12-15",
+        "id": "nightstars:2026-12-16",
         "type": "nightstars",
         "title": "NIGHT OF THE STARS",
         "icon": "star",
         "detail": "THE SKY IS FULL OF STARS",
-        "at": "2026-12-15T13:55:15.360Z",
-        "until": "2026-12-15T14:55:15.360Z"
+        "at": "2026-12-15T19:49:54.922Z",
+        "until": "2026-12-15T20:49:54.922Z"
       }
     ],
     "recent": [
       {
-        "id": "nightstars:2026-12-15",
+        "id": "nightstars:2026-12-16",
         "type": "nightstars",
         "title": "NIGHT OF THE STARS",
         "icon": "star",
         "detail": "THE SKY IS FULL OF STARS",
-        "at": "2026-12-15T13:55:15.360Z",
-        "until": "2026-12-15T14:55:15.360Z"
+        "at": "2026-12-15T19:49:54.922Z",
+        "until": "2026-12-15T20:49:54.922Z"
       },
       {
         "id": "harvest:2026-12-15",
         "type": "harvest",
         "title": "HARVEST FESTIVAL",
         "icon": "wheat",
-        "detail": "93 CONTRIBUTIONS",
+        "detail": "95 CONTRIBUTIONS",
         "at": "2026-12-15T12:00:00.000Z",
         "until": "2026-12-17T04:00:00.000Z"
       },
@@ -2324,7 +2324,7 @@
         "icon": "flame",
         "detail": "ScreenPeek",
         "at": "2026-12-14T11:16:26Z",
-        "until": "2026-12-15T14:55:15.360Z"
+        "until": "2026-12-15T20:49:54.922Z"
       },
       {
         "id": "quest:recover:2026-12-09",
@@ -3008,6 +3008,14 @@
         "s": 40,
         "c": 1210,
         "p": 1598
+      },
+      {
+        "d": "2026-12-16",
+        "l": 29,
+        "x": 22400,
+        "s": 40,
+        "c": 1210,
+        "p": 1598
       }
     ]
   },
@@ -3024,13 +3032,13 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-15T13:55:15.360Z"
+    "checkedAt": "2026-12-15T19:49:54.922Z"
   },
   "v": 2,
   "featured": [
     "BusinessNewsBot",
     "TelegramForwarder",
-    "GamingNewsroomBot",
+    "EntertainmentNewsBot",
     "DailyFacts",
     "ScreenPeek"
   ],
@@ -3054,7 +3062,7 @@
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 6,
+    "frame": 4,
     "hero": {
       "state": "working",
       "spot": "ci",
@@ -3111,7 +3119,7 @@
         "ScreenPeek": "fire"
       },
       "repair": {
-        "CareerNewsroomBot": "firefighter"
+        "CareerNewsroomBot": "repair"
       },
       "build": {},
       "release": null,
@@ -3123,7 +3131,7 @@
         "id": "emergency:ScreenPeek",
         "type": "emergency",
         "phase": "peak",
-        "ageMinutes": 1599,
+        "ageMinutes": 1953,
         "stage": "fire",
         "where": {
           "repo": "ScreenPeek",
@@ -3133,9 +3141,9 @@
       {
         "id": "recovery:CareerNewsroomBot",
         "type": "recovery",
-        "phase": "start",
-        "ageMinutes": 117,
-        "stage": "firefighter",
+        "phase": "peak",
+        "ageMinutes": 471,
+        "stage": "repair",
         "where": {
           "repo": "CareerNewsroomBot",
           "anchor": "ci"
@@ -3145,14 +3153,14 @@
         "id": "harvest:2026-12-15",
         "type": "harvest",
         "phase": "peak",
-        "ageMinutes": 115,
+        "ageMinutes": 470,
         "stage": null,
         "where": {
           "anchor": "farm"
         }
       },
       {
-        "id": "nightstars:2026-12-15",
+        "id": "nightstars:2026-12-16",
         "type": "nightstars",
         "phase": "start",
         "ageMinutes": 0,
@@ -3191,11 +3199,11 @@
       },
       {
         "kind": "HARVEST",
-        "text": "93 CONTRIBUTIONS",
+        "text": "95 CONTRIBUTIONS",
         "icon": "wheat",
         "tone": "gold"
       }
     ]
   },
-  "contentHash": "008577453e036d04"
+  "contentHash": "7b9f5585434e4ae2"
 }
