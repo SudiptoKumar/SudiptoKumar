@@ -2,6 +2,24 @@
   "version": 1,
   "events": [
     {
+      "id": "ach:polyglot",
+      "type": "milestone",
+      "title": "MILESTONE UNLOCKED",
+      "icon": "trophy",
+      "detail": "POLYGLOT",
+      "at": "2026-12-16T08:32:13.238Z",
+      "until": "2026-12-18T08:32:13.238Z"
+    },
+    {
+      "id": "levelup:30",
+      "type": "milestone",
+      "title": "MILESTONE UNLOCKED",
+      "icon": "trophy",
+      "detail": "LEVEL 30",
+      "at": "2026-12-16T08:32:13.238Z",
+      "until": "2026-12-18T08:32:13.238Z"
+    },
+    {
       "id": "quest:recover:2026-12-09",
       "type": "milestone",
       "title": "QUEST COMPLETE",
@@ -81,15 +99,6 @@
       "detail": "HOLD A 14 DAY STREAK",
       "at": "2026-11-19T07:23:57.234Z",
       "until": "2026-11-21T07:23:57.234Z"
-    },
-    {
-      "id": "quest:recover:2026-11-16",
-      "type": "milestone",
-      "title": "QUEST COMPLETE",
-      "icon": "trophy",
-      "detail": "THE CI IS FIXED",
-      "at": "2026-11-16T06:27:00.261Z",
-      "until": "2026-11-18T06:27:00.261Z"
     }
   ],
   "raids": [
