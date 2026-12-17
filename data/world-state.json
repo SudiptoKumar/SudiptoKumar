@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T05:50:11.442Z",
+  "generatedAt": "2026-12-17T06:33:27.381Z",
   "level": 31,
   "xp": 24823,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1244
   },
   "time": {
-    "iso": "2026-12-17T05:50:11.442Z",
+    "iso": "2026-12-17T06:33:27.381Z",
     "tz": "Asia/Dhaka",
-    "hour": 11.83,
+    "hour": 12.55,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-17"
@@ -374,9 +374,9 @@
       "pushedAt": "2026-12-17T05:38:38Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
-      "importance": 804.5,
+      "importance": 803,
       "commits": 559,
-      "commits90": 521,
+      "commits90": 520,
       "releases": 0,
       "recoveredAt": "2026-12-17T05:38:40Z",
       "ageDays": 90,
@@ -411,12 +411,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-16T21:03:08Z",
+      "pushedAt": "2026-12-17T05:50:25Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 587,
-      "commits": 376,
-      "commits90": 376,
+      "importance": 588.5,
+      "commits": 377,
+      "commits90": 377,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 76,
@@ -557,46 +557,6 @@
       }
     },
     {
-      "name": "EntertainmentNewsBot",
-      "url": "https://github.com/SudiptoKumar/EntertainmentNewsBot",
-      "description": "Entertainment News 🗞️",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-16T21:51:25Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 422,
-      "commits": 402,
-      "commits90": 266,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 110,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 75,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 6,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
       "name": "GamingNewsroomBot",
       "url": "https://github.com/SudiptoKumar/GamingNewsroomBot",
       "description": "Gaming News 🎮",
@@ -637,6 +597,46 @@
       }
     },
     {
+      "name": "EntertainmentNewsBot",
+      "url": "https://github.com/SudiptoKumar/EntertainmentNewsBot",
+      "description": "Entertainment News 🗞️",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-16T21:51:25Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-29T04:24:35Z",
+      "importance": 420.5,
+      "commits": 402,
+      "commits90": 265,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 110,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 75,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 6,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
       "name": "ScienceNewsroomBot",
       "url": "https://github.com/SudiptoKumar/ScienceNewsroomBot",
       "description": "Science News 🗞️",
@@ -654,9 +654,9 @@
       "pushedAt": "2026-12-16T21:51:45Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 419,
+      "importance": 417.5,
       "commits": 351,
-      "commits90": 264,
+      "commits90": 263,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 109,
@@ -694,9 +694,9 @@
       "pushedAt": "2026-12-16T21:54:35Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 417.5,
+      "importance": 416,
       "commits": 403,
-      "commits90": 263,
+      "commits90": 262,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 111,
@@ -734,9 +734,9 @@
       "pushedAt": "2026-12-16T21:47:07Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 417.5,
+      "importance": 416,
       "commits": 390,
-      "commits90": 263,
+      "commits90": 262,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 110,
@@ -3229,12 +3229,12 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-17T05:50:11.442Z"
+    "checkedAt": "2026-12-17T06:33:27.381Z"
   },
   "v": 2,
   "featured": [
-    "EntertainmentNewsBot",
     "GamingNewsroomBot",
+    "EntertainmentNewsBot",
     "TelegramForwarder",
     "DailyFacts",
     "Sudipto-Portfolio"
@@ -3323,7 +3323,7 @@
         "read.me": "builders",
         "nexora-capture": "builders"
       },
-      "release": "peak",
+      "release": "afterglow",
       "visitor": null,
       "raid": "idle"
     },
@@ -3332,7 +3332,7 @@
         "id": "recovery:CareerNewsroomBot",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 12,
+        "ageMinutes": 55,
         "stage": "firefighter",
         "where": {
           "repo": "CareerNewsroomBot",
@@ -3343,7 +3343,7 @@
         "id": "recovery:ScreenPeek",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 110,
+        "ageMinutes": 153,
         "stage": "firefighter",
         "where": {
           "repo": "ScreenPeek",
@@ -3354,7 +3354,7 @@
         "id": "recovery:read.me",
         "type": "recovery",
         "phase": "peak",
-        "ageMinutes": 722,
+        "ageMinutes": 766,
         "stage": "repair",
         "where": {
           "repo": "read.me",
@@ -3364,9 +3364,9 @@
       {
         "id": "release:read.me:v1.0.3",
         "type": "release",
-        "phase": "peak",
-        "ageMinutes": 718,
-        "stage": "peak",
+        "phase": "aftermath",
+        "ageMinutes": 762,
+        "stage": "afterglow",
         "where": {
           "anchor": "castle"
         }
@@ -3375,8 +3375,8 @@
         "id": "release:function-keyboard:v1.2.5",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 742,
-        "stage": "peak",
+        "ageMinutes": 785,
+        "stage": "afterglow",
         "where": {
           "anchor": "castle"
         }
@@ -3385,8 +3385,8 @@
         "id": "release:nexora-capture:v1.0.0",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 1581,
-        "stage": "peak",
+        "ageMinutes": 1624,
+        "stage": "afterglow",
         "where": {
           "anchor": "castle"
         }
@@ -3394,8 +3394,8 @@
       {
         "id": "levelup:31",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 43,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3404,8 +3404,8 @@
       {
         "id": "quest:recover:2026-12-17",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 43,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3415,7 +3415,7 @@
         "id": "ach:polyglot",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1278,
+        "ageMinutes": 1321,
         "stage": null,
         "where": {
           "anchor": "hall"
@@ -3425,7 +3425,7 @@
         "id": "levelup:30",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1278,
+        "ageMinutes": 1321,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3435,7 +3435,7 @@
         "id": "expansion:nexora-capture",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 1584,
+        "ageMinutes": 1627,
         "stage": "builders",
         "where": {
           "repo": "nexora-capture"
@@ -3445,7 +3445,7 @@
         "id": "expansion:function-keyboard",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 1955,
+        "ageMinutes": 1998,
         "stage": "builders",
         "where": {
           "repo": "function-keyboard"
@@ -3455,7 +3455,7 @@
         "id": "expansion:read.me",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2038,
+        "ageMinutes": 2081,
         "stage": "builders",
         "where": {
           "repo": "read.me"
@@ -3479,10 +3479,10 @@
       "castleLights",
       "banner",
       "confetti",
-      "fireworks",
       "shrineGlow",
       "construction",
-      "harvestFestival"
+      "harvestFestival",
+      "confettiGround"
     ],
     "labels": {
       "ci": false,
@@ -3511,5 +3511,5 @@
       }
     ]
   },
-  "contentHash": "1630e047e6e47b0b"
+  "contentHash": "aaab80e75695c4a0"
 }
