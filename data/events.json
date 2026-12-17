@@ -2,6 +2,24 @@
   "version": 1,
   "events": [
     {
+      "id": "levelup:31",
+      "type": "milestone",
+      "title": "MILESTONE UNLOCKED",
+      "icon": "trophy",
+      "detail": "LEVEL 31",
+      "at": "2026-12-17T05:50:11.442Z",
+      "until": "2026-12-19T05:50:11.442Z"
+    },
+    {
+      "id": "quest:recover:2026-12-17",
+      "type": "milestone",
+      "title": "QUEST COMPLETE",
+      "icon": "trophy",
+      "detail": "THE CI IS FIXED",
+      "at": "2026-12-17T05:50:11.442Z",
+      "until": "2026-12-19T05:50:11.442Z"
+    },
+    {
       "id": "ach:polyglot",
       "type": "milestone",
       "title": "MILESTONE UNLOCKED",
