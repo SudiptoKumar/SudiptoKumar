@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T22:03:13.169Z",
+  "generatedAt": "2026-12-18T05:20:37.683Z",
   "level": 31,
-  "xp": 25039,
+  "xp": 25442,
   "stars": 40,
-  "commits": 1238,
+  "commits": 1294,
   "issues": 0,
   "pullRequests": 146,
-  "workflowHealth": 95,
-  "streak": 4,
-  "activeRepositories": 27,
+  "workflowHealth": 94,
+  "streak": 5,
+  "activeRepositories": 28,
   "topLanguage": "TypeScript",
   "weather": "aurora",
   "weatherReason": "A release or milestone is being celebrated",
-  "timeOfDay": "night",
+  "timeOfDay": "day",
   "season": "winter",
   "meta": {
     "demo": false,
     "source": "github",
     "dataStatus": "fresh",
     "errors": [],
-    "apiCalls": 34
+    "apiCalls": 35
   },
   "profile": {
     "login": "SudiptoKumar",
@@ -31,10 +31,10 @@
     "kingdomDay": 1245
   },
   "time": {
-    "iso": "2026-12-17T22:03:13.169Z",
+    "iso": "2026-12-18T05:20:37.683Z",
     "tz": "Asia/Dhaka",
-    "hour": 4.05,
-    "phase": "night",
+    "hour": 11.33,
+    "phase": "day",
     "season": "winter",
     "date": "2026-12-18"
   },
@@ -45,25 +45,25 @@
       "archetype": "paladin",
       "name": "PALADIN"
     },
-    "xpInto": 289,
+    "xpInto": 692,
     "xpNeed": 1600,
-    "xpPct": 18,
+    "xpPct": 43,
     "xpNext": 26350,
     "activity": "high",
     "position": "plaza",
     "sleeping": false,
     "stats": {
-      "codePower": 84,
-      "reliability": 95,
-      "streak": 4,
+      "codePower": 86,
+      "reliability": 94,
+      "streak": 5,
       "reputation": 40
     },
     "streak": {
-      "current": 4,
+      "current": 5,
       "longest": 22,
       "idleDays": 0,
-      "today": 13,
-      "yesterday": 59
+      "today": 73,
+      "yesterday": 15
     },
     "title": "ARCHITECT",
     "roles": [
@@ -91,34 +91,34 @@
   "totals": {
     "stars": 40,
     "forks": 0,
-    "commits": 1238,
+    "commits": 1294,
     "prs": 146,
     "mergedPrs": 139,
     "reviews": 0,
     "issuesOpen": 0,
     "issuesClosed": 4,
-    "releases": 16,
-    "repos": 27,
-    "activeRepos": 27,
+    "releases": 18,
+    "repos": 28,
+    "activeRepos": 28,
     "archivedRepos": 0,
     "followers": 2,
-    "yearContrib": 1545,
-    "workflowHealth": 95,
+    "yearContrib": 1620,
+    "workflowHealth": 94,
     "failingRepos": [
       "ScreenPeek"
     ],
     "openPRs": 0,
-    "codeKb": 359992
+    "codeKb": 361872
   },
   "xpBreakdown": {
-    "base": 5240,
-    "streakBonus": 459,
+    "base": 5338,
+    "streakBonus": 464,
     "bonus": {
       "pullRequests": 3460,
       "mergedPullRequests": 6780,
       "issuesClosed": 100,
-      "releases": 3100,
-      "repositories": 5700
+      "releases": 3300,
+      "repositories": 5800
     },
     "quests": 200
   },
@@ -126,9 +126,9 @@
     "list": [
       {
         "title": "FIX THE FAILING CI",
-        "progress": 95,
+        "progress": 94,
         "target": 100,
-        "pct": 95,
+        "pct": 94,
         "id": "recover:open",
         "track": "recover",
         "icon": "flame",
@@ -143,9 +143,9 @@
         "title": "HOLD A 30 DAY STREAK",
         "icon": "wheat",
         "state": "ACTIVE",
-        "progress": 4,
+        "progress": 5,
         "target": 30,
-        "pct": 13,
+        "pct": 17,
         "xp": 80,
         "unit": "DAYS",
         "at": null,
@@ -223,9 +223,9 @@
     "rows": [
       {
         "title": "FIX THE FAILING CI",
-        "progress": 95,
+        "progress": 94,
         "target": 100,
-        "pct": 95,
+        "pct": 94,
         "id": "recover:open",
         "track": "recover",
         "icon": "flame",
@@ -240,9 +240,9 @@
         "title": "HOLD A 30 DAY STREAK",
         "icon": "wheat",
         "state": "ACTIVE",
-        "progress": 4,
+        "progress": 5,
         "target": 30,
-        "pct": 13,
+        "pct": 17,
         "xp": 80,
         "unit": "DAYS",
         "at": null,
@@ -264,9 +264,9 @@
     ],
     "current": {
       "title": "FIX THE FAILING CI",
-      "progress": 95,
+      "progress": 94,
       "target": 100,
-      "pct": 95,
+      "pct": 94,
       "id": "recover:open",
       "track": "recover",
       "icon": "flame",
@@ -282,7 +282,7 @@
     "xp": 200
   },
   "population": {
-    "total": 1722,
+    "total": 1763,
     "npcs": 16,
     "houses": 12
   },
@@ -301,7 +301,7 @@
   "languages": [
     {
       "name": "TypeScript",
-      "pct": 30,
+      "pct": 29,
       "color": "#3178c6"
     },
     {
@@ -321,7 +321,7 @@
     },
     {
       "name": "Astro",
-      "pct": 3,
+      "pct": 2,
       "color": "#ff5a03"
     },
     {
@@ -350,6 +350,11 @@
       "color": "#dea584"
     },
     {
+      "name": "Standard ML",
+      "pct": 0,
+      "color": "#dc566d"
+    },
+    {
       "name": "C",
       "pct": 0,
       "color": "#555555"
@@ -371,14 +376,14 @@
       "workflow": "recovered",
       "recovered": true,
       "lastFailAt": null,
-      "pushedAt": "2026-12-17T19:43:01Z",
+      "pushedAt": "2026-12-18T00:24:35Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
-      "importance": 707,
-      "commits": 561,
-      "commits90": 456,
+      "importance": 689,
+      "commits": 562,
+      "commits90": 444,
       "releases": 0,
-      "recoveredAt": "2026-12-17T19:43:05Z",
+      "recoveredAt": "2026-12-18T00:24:37Z",
       "ageDays": 91,
       "evolution": {
         "level": 5,
@@ -411,12 +416,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-17T13:01:32Z",
+      "pushedAt": "2026-12-17T22:03:28Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 591.5,
-      "commits": 379,
-      "commits90": 379,
+      "importance": 593,
+      "commits": 380,
+      "commits90": 380,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 77,
@@ -451,12 +456,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-17T21:52:51Z",
+      "pushedAt": "2026-12-18T03:59:17Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T10:49:10Z",
-      "importance": 527,
-      "commits": 336,
-      "commits90": 336,
+      "importance": 528.5,
+      "commits": 337,
+      "commits90": 337,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 88,
@@ -619,7 +624,7 @@
       "commits90": 265,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 110,
+      "ageDays": 111,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -812,13 +817,13 @@
       "recovered": true,
       "lastFailAt": "2026-12-17T18:22:22Z",
       "pushedAt": "2026-12-17T03:52:41Z",
-      "pushedDays": 0,
+      "pushedDays": 1,
       "createdAt": "2026-11-10T09:12:34Z",
       "importance": 248,
       "commits": 161,
       "commits90": 161,
       "releases": 0,
-      "recoveredAt": "2026-12-17T04:00:20Z",
+      "recoveredAt": "2026-12-18T02:57:22Z",
       "ageDays": 37,
       "evolution": {
         "level": 4,
@@ -1019,7 +1024,7 @@
       "commits90": 38,
       "releases": 2,
       "recoveredAt": null,
-      "ageDays": 79,
+      "ageDays": 80,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1092,7 +1097,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-08T04:03:23Z",
-      "pushedDays": 70,
+      "pushedDays": 71,
       "createdAt": "2026-10-01T13:12:44Z",
       "importance": 50.2,
       "commits": 33,
@@ -1139,7 +1144,7 @@
       "commits90": 16,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 79,
+      "ageDays": 80,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1237,6 +1242,46 @@
       }
     },
     {
+      "name": "EmailLift",
+      "url": "https://github.com/SudiptoKumar/EmailLift",
+      "description": "Free email extractor. Paste text, extract clean email lists privately in your browser.",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "HTML",
+      "color": "#e34c26",
+      "archetype": "house",
+      "state": "building",
+      "workflow": "none",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-18T00:36:06Z",
+      "pushedDays": 0,
+      "createdAt": "2026-12-17T19:18:18Z",
+      "importance": 23.8,
+      "commits": 12,
+      "commits90": 12,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 0,
+      "evolution": {
+        "level": 1,
+        "name": "FOUNDATION",
+        "score": 46,
+        "toNext": 0,
+        "capped": "age",
+        "parts": {
+          "activity": 18,
+          "recency": 20,
+          "maturity": 0,
+          "depth": 8,
+          "release": 0,
+          "reputation": 0
+        }
+      }
+    },
+    {
       "name": "CampusDuty",
       "url": "https://github.com/SudiptoKumar/CampusDuty",
       "description": "Student productivity application.",
@@ -1259,7 +1304,7 @@
       "commits90": 6,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 79,
+      "ageDays": 80,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1273,6 +1318,46 @@
           "depth": 6,
           "release": 0,
           "reputation": 4
+        }
+      }
+    },
+    {
+      "name": "nexora-catalog-rehearsal",
+      "url": "https://github.com/SudiptoKumar/nexora-catalog-rehearsal",
+      "description": "NEXORA catalog removal-bearing rehearsal - TEST trust anchor only, not production",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "PowerShell",
+      "color": "#012456",
+      "archetype": "house",
+      "state": "building",
+      "workflow": "recovered",
+      "recovered": true,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-18T00:51:00Z",
+      "pushedDays": 0,
+      "createdAt": "2026-12-17T22:39:41Z",
+      "importance": 20.1,
+      "commits": 10,
+      "commits90": 10,
+      "releases": 2,
+      "recoveredAt": "2026-12-18T00:51:10Z",
+      "ageDays": 0,
+      "evolution": {
+        "level": 1,
+        "name": "FOUNDATION",
+        "score": 53,
+        "toNext": 0,
+        "capped": "age",
+        "parts": {
+          "activity": 15,
+          "recency": 20,
+          "maturity": 0,
+          "depth": 8,
+          "release": 10,
+          "reputation": 0
         }
       }
     },
@@ -1292,14 +1377,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-09-28T22:13:31Z",
-      "pushedDays": 79,
+      "pushedDays": 80,
       "createdAt": "2026-09-28T22:11:39Z",
       "importance": 14.6,
       "commits": 4,
       "commits90": 4,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 79,
+      "ageDays": 80,
       "evolution": {
         "level": 2,
         "name": "FRAME",
@@ -1313,46 +1398,6 @@
           "depth": 5,
           "release": 0,
           "reputation": 4
-        }
-      }
-    },
-    {
-      "name": "EmailLift",
-      "url": "https://github.com/SudiptoKumar/EmailLift",
-      "description": "Free email extractor. Paste text, extract clean email lists privately in your browser.",
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "HTML",
-      "color": "#e34c26",
-      "archetype": "house",
-      "state": "building",
-      "workflow": "none",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-17T19:58:08Z",
-      "pushedDays": 0,
-      "createdAt": "2026-12-17T19:18:18Z",
-      "importance": 13,
-      "commits": 5,
-      "commits90": 5,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 0,
-      "evolution": {
-        "level": 1,
-        "name": "FOUNDATION",
-        "score": 33,
-        "toNext": 0,
-        "capped": "age",
-        "parts": {
-          "activity": 8,
-          "recency": 20,
-          "maturity": 0,
-          "depth": 6,
-          "release": 0,
-          "reputation": 0
         }
       }
     },
@@ -1371,10 +1416,10 @@
       "workflow": "none",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-17T11:02:14Z",
+      "pushedAt": "2026-12-18T04:30:11Z",
       "pushedDays": 0,
       "createdAt": "2026-12-17T11:00:08Z",
-      "importance": 8.1,
+      "importance": 8.4,
       "commits": 2,
       "commits90": 2,
       "releases": 0,
@@ -1412,14 +1457,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-16T03:29:06Z",
-      "pushedDays": 1,
+      "pushedDays": 2,
       "createdAt": "2026-12-16T03:26:39Z",
       "importance": 8,
       "commits": 2,
       "commits90": 2,
       "releases": 1,
       "recoveredAt": null,
-      "ageDays": 1,
+      "ageDays": 2,
       "evolution": {
         "level": 2,
         "name": "FRAME",
@@ -1438,10 +1483,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2026-06-12",
-      "count": 0
-    },
     {
       "date": "2026-06-13",
       "count": 0
@@ -2239,7 +2280,11 @@
     },
     {
       "date": "2026-12-17",
-      "count": 13
+      "count": 15
+    },
+    {
+      "date": "2026-12-18",
+      "count": 73
     }
   ],
   "achievements": {
@@ -2438,7 +2483,16 @@
         "icon": "flame",
         "detail": "ScreenPeek",
         "at": "2026-12-17T18:22:22Z",
-        "until": "2026-12-17T23:03:13.169Z"
+        "until": "2026-12-18T06:20:37.683Z"
+      },
+      {
+        "id": "recovery:nexora-catalog-rehearsal",
+        "type": "recovery",
+        "title": "WORKFLOW RECOVERED",
+        "icon": "check",
+        "detail": "nexora-catalog-rehearsal",
+        "at": "2026-12-18T00:51:10Z",
+        "until": "2026-12-20T00:51:10.000Z"
       },
       {
         "id": "recovery:CareerNewsroomBot",
@@ -2446,8 +2500,8 @@
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "CareerNewsroomBot",
-        "at": "2026-12-17T19:43:05Z",
-        "until": "2026-12-19T19:43:05.000Z"
+        "at": "2026-12-18T00:24:37Z",
+        "until": "2026-12-20T00:24:37.000Z"
       },
       {
         "id": "recovery:read.me",
@@ -2457,6 +2511,15 @@
         "detail": "read.me",
         "at": "2026-12-16T17:47:47Z",
         "until": "2026-12-18T17:47:47.000Z"
+      },
+      {
+        "id": "release:nexora-catalog-rehearsal:catalog-2026.12.18.2",
+        "type": "release",
+        "title": "RELEASE DAY",
+        "icon": "rocket",
+        "detail": "nexora-catalog-rehearsal catalog-2026.12.18.2",
+        "at": "2026-12-17T22:43:39Z",
+        "until": "2026-12-19T22:43:39.000Z"
       },
       {
         "id": "release:read.me:v1.0.3",
@@ -2475,15 +2538,6 @@
         "detail": "function-keyboard v1.2.5",
         "at": "2026-12-16T17:28:03Z",
         "until": "2026-12-18T17:28:03.000Z"
-      },
-      {
-        "id": "release:nexora-capture:v1.0.0",
-        "type": "release",
-        "title": "RELEASE DAY",
-        "icon": "rocket",
-        "detail": "nexora-capture v1.0.0",
-        "at": "2026-12-16T03:29:07Z",
-        "until": "2026-12-18T03:29:07.000Z"
       },
       {
         "id": "levelup:31",
@@ -2520,6 +2574,15 @@
         "detail": "LEVEL 30",
         "at": "2026-12-16T08:32:13.238Z",
         "until": "2026-12-18T08:32:13.238Z"
+      },
+      {
+        "id": "expansion:nexora-catalog-rehearsal",
+        "type": "expansion",
+        "title": "KINGDOM EXPANSION",
+        "icon": "crown",
+        "detail": "nexora-catalog-rehearsal",
+        "at": "2026-12-17T22:39:41Z",
+        "until": "2026-12-24T22:39:41.000Z"
       },
       {
         "id": "expansion:EmailLift",
@@ -2567,33 +2630,33 @@
         "until": "2026-12-22T19:52:08.000Z"
       },
       {
-        "id": "harvest:2026-12-17",
+        "id": "harvest:2026-12-18",
         "type": "harvest",
         "title": "HARVEST FESTIVAL",
         "icon": "wheat",
-        "detail": "59 CONTRIBUTIONS",
-        "at": "2026-12-17T12:00:00.000Z",
-        "until": "2026-12-19T04:00:00.000Z"
-      },
-      {
-        "id": "nightstars:2026-12-18",
-        "type": "nightstars",
-        "title": "NIGHT OF THE STARS",
-        "icon": "star",
-        "detail": "THE SKY IS FULL OF STARS",
-        "at": "2026-12-17T22:03:13.169Z",
-        "until": "2026-12-17T23:03:13.169Z"
+        "detail": "73 CONTRIBUTIONS",
+        "at": "2026-12-18T12:00:00.000Z",
+        "until": "2026-12-20T04:00:00.000Z"
       }
     ],
     "recent": [
       {
-        "id": "nightstars:2026-12-18",
-        "type": "nightstars",
-        "title": "NIGHT OF THE STARS",
-        "icon": "star",
-        "detail": "THE SKY IS FULL OF STARS",
-        "at": "2026-12-17T22:03:13.169Z",
-        "until": "2026-12-17T23:03:13.169Z"
+        "id": "harvest:2026-12-18",
+        "type": "harvest",
+        "title": "HARVEST FESTIVAL",
+        "icon": "wheat",
+        "detail": "73 CONTRIBUTIONS",
+        "at": "2026-12-18T12:00:00.000Z",
+        "until": "2026-12-20T04:00:00.000Z"
+      },
+      {
+        "id": "recovery:nexora-catalog-rehearsal",
+        "type": "recovery",
+        "title": "WORKFLOW RECOVERED",
+        "icon": "check",
+        "detail": "nexora-catalog-rehearsal",
+        "at": "2026-12-18T00:51:10Z",
+        "until": "2026-12-20T00:51:10.000Z"
       },
       {
         "id": "recovery:CareerNewsroomBot",
@@ -2601,8 +2664,26 @@
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "CareerNewsroomBot",
-        "at": "2026-12-17T19:43:05Z",
-        "until": "2026-12-19T19:43:05.000Z"
+        "at": "2026-12-18T00:24:37Z",
+        "until": "2026-12-20T00:24:37.000Z"
+      },
+      {
+        "id": "release:nexora-catalog-rehearsal:catalog-2026.12.18.2",
+        "type": "release",
+        "title": "RELEASE DAY",
+        "icon": "rocket",
+        "detail": "nexora-catalog-rehearsal catalog-2026.12.18.2",
+        "at": "2026-12-17T22:43:39Z",
+        "until": "2026-12-19T22:43:39.000Z"
+      },
+      {
+        "id": "expansion:nexora-catalog-rehearsal",
+        "type": "expansion",
+        "title": "KINGDOM EXPANSION",
+        "icon": "crown",
+        "detail": "nexora-catalog-rehearsal",
+        "at": "2026-12-17T22:39:41Z",
+        "until": "2026-12-24T22:39:41.000Z"
       },
       {
         "id": "expansion:EmailLift",
@@ -2612,33 +2693,6 @@
         "detail": "EmailLift",
         "at": "2026-12-17T19:18:18Z",
         "until": "2026-12-24T19:18:18.000Z"
-      },
-      {
-        "id": "emergency:ScreenPeek",
-        "type": "emergency",
-        "title": "WORKFLOW EMERGENCY",
-        "icon": "flame",
-        "detail": "ScreenPeek",
-        "at": "2026-12-17T18:22:22Z",
-        "until": "2026-12-17T23:03:13.169Z"
-      },
-      {
-        "id": "harvest:2026-12-17",
-        "type": "harvest",
-        "title": "HARVEST FESTIVAL",
-        "icon": "wheat",
-        "detail": "59 CONTRIBUTIONS",
-        "at": "2026-12-17T12:00:00.000Z",
-        "until": "2026-12-19T04:00:00.000Z"
-      },
-      {
-        "id": "expansion:Testing-Lab",
-        "type": "expansion",
-        "title": "KINGDOM EXPANSION",
-        "icon": "crown",
-        "detail": "Testing-Lab",
-        "at": "2026-12-17T11:00:08Z",
-        "until": "2026-12-24T11:00:08.000Z"
       }
     ]
   },
@@ -3324,10 +3378,10 @@
       {
         "d": "2026-12-18",
         "l": 31,
-        "x": 25039,
+        "x": 25442,
         "s": 40,
-        "c": 1238,
-        "p": 1722
+        "c": 1294,
+        "p": 1763
       }
     ]
   },
@@ -3344,7 +3398,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-17T22:03:13.169Z"
+    "checkedAt": "2026-12-18T05:20:37.683Z"
   },
   "v": 2,
   "featured": [
@@ -3355,11 +3409,11 @@
     "Sudipto-Portfolio"
   ],
   "power": {
-    "value": 73,
+    "value": 74,
     "parts": {
       "progress": 26.7,
-      "consistency": 2.7,
-      "reliability": 19,
+      "consistency": 3.3,
+      "reliability": 18.8,
       "reach": 10,
       "vitality": 15,
       "gate": 0
@@ -3371,11 +3425,10 @@
       "DANGER",
       "CELEBRATION",
       "HARVEST",
-      "NIGHT",
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 5,
+    "frame": 1,
     "hero": {
       "state": "working",
       "spot": "ci",
@@ -3395,10 +3448,10 @@
       "villager": 8
     },
     "light": {
-      "phase": "night",
-      "windows": true,
-      "torches": true,
-      "moon": true,
+      "phase": "day",
+      "windows": false,
+      "torches": false,
+      "moon": false,
       "accent": "danger",
       "danger": [
         "ScreenPeek"
@@ -3406,7 +3459,8 @@
       "gate": false,
       "repair": [
         "CareerNewsroomBot",
-        "read.me"
+        "read.me",
+        "nexora-catalog-rehearsal"
       ],
       "gold": true
     },
@@ -3415,35 +3469,37 @@
       "rain": 0,
       "lightning": false,
       "snow": true,
-      "aurora": 1,
+      "aurora": 0,
       "sunrise": false,
       "wet": false,
       "frozen": true,
       "season": "winter"
     },
     "behavior": {
-      "home": true,
+      "home": false,
       "returning": false,
       "shelter": false,
-      "patrol": true,
-      "farmersIn": true
+      "patrol": false,
+      "farmersIn": false
     },
     "stages": {
       "fail": {
-        "ScreenPeek": "alarm"
+        "ScreenPeek": "smoke"
       },
       "repair": {
         "CareerNewsroomBot": "firefighter",
-        "read.me": "fade"
+        "read.me": "fade",
+        "nexora-catalog-rehearsal": "firefighter"
       },
       "build": {
         "function-keyboard": "builders",
         "read.me": "builders",
         "EmailLift": "foundation",
+        "nexora-catalog-rehearsal": "foundation",
         "Testing-Lab": "foundation",
         "nexora-capture": "builders"
       },
-      "release": "afterglow",
+      "release": "peak",
       "visitor": null,
       "raid": "idle"
     },
@@ -3452,10 +3508,21 @@
         "id": "emergency:ScreenPeek",
         "type": "emergency",
         "phase": "peak",
-        "ageMinutes": 221,
-        "stage": "alarm",
+        "ageMinutes": 658,
+        "stage": "smoke",
         "where": {
           "repo": "ScreenPeek",
+          "anchor": "ci"
+        }
+      },
+      {
+        "id": "recovery:nexora-catalog-rehearsal",
+        "type": "recovery",
+        "phase": "start",
+        "ageMinutes": 269,
+        "stage": "firefighter",
+        "where": {
+          "repo": "nexora-catalog-rehearsal",
           "anchor": "ci"
         }
       },
@@ -3463,7 +3530,7 @@
         "id": "recovery:CareerNewsroomBot",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 140,
+        "ageMinutes": 296,
         "stage": "firefighter",
         "where": {
           "repo": "CareerNewsroomBot",
@@ -3474,7 +3541,7 @@
         "id": "recovery:read.me",
         "type": "recovery",
         "phase": "aftermath",
-        "ageMinutes": 1695,
+        "ageMinutes": 2133,
         "stage": "fade",
         "where": {
           "repo": "read.me",
@@ -3482,11 +3549,21 @@
         }
       },
       {
+        "id": "release:nexora-catalog-rehearsal:catalog-2026.12.18.2",
+        "type": "release",
+        "phase": "peak",
+        "ageMinutes": 397,
+        "stage": "peak",
+        "where": {
+          "anchor": "castle"
+        }
+      },
+      {
         "id": "release:read.me:v1.0.3",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 1691,
-        "stage": "afterglow",
+        "ageMinutes": 2129,
+        "stage": "peak",
         "where": {
           "anchor": "castle"
         }
@@ -3495,18 +3572,8 @@
         "id": "release:function-keyboard:v1.2.5",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 1715,
-        "stage": "afterglow",
-        "where": {
-          "anchor": "castle"
-        }
-      },
-      {
-        "id": "release:nexora-capture:v1.0.0",
-        "type": "release",
-        "phase": "aftermath",
-        "ageMinutes": 2554,
-        "stage": "afterglow",
+        "ageMinutes": 2153,
+        "stage": "peak",
         "where": {
           "anchor": "castle"
         }
@@ -3515,7 +3582,7 @@
         "id": "levelup:31",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 973,
+        "ageMinutes": 1410,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3525,7 +3592,7 @@
         "id": "quest:recover:2026-12-17",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 973,
+        "ageMinutes": 1410,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3535,7 +3602,7 @@
         "id": "ach:polyglot",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2251,
+        "ageMinutes": 2688,
         "stage": null,
         "where": {
           "anchor": "hall"
@@ -3545,17 +3612,27 @@
         "id": "levelup:30",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2251,
+        "ageMinutes": 2688,
         "stage": null,
         "where": {
           "anchor": "castle"
         }
       },
       {
+        "id": "expansion:nexora-catalog-rehearsal",
+        "type": "expansion",
+        "phase": "start",
+        "ageMinutes": 401,
+        "stage": "foundation",
+        "where": {
+          "repo": "nexora-catalog-rehearsal"
+        }
+      },
+      {
         "id": "expansion:EmailLift",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 165,
+        "ageMinutes": 602,
         "stage": "foundation",
         "where": {
           "repo": "EmailLift"
@@ -3565,7 +3642,7 @@
         "id": "expansion:Testing-Lab",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 663,
+        "ageMinutes": 1100,
         "stage": "foundation",
         "where": {
           "repo": "Testing-Lab"
@@ -3575,7 +3652,7 @@
         "id": "expansion:nexora-capture",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2557,
+        "ageMinutes": 2994,
         "stage": "builders",
         "where": {
           "repo": "nexora-capture"
@@ -3585,7 +3662,7 @@
         "id": "expansion:function-keyboard",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2928,
+        "ageMinutes": 3365,
         "stage": "builders",
         "where": {
           "repo": "function-keyboard"
@@ -3595,29 +3672,21 @@
         "id": "expansion:read.me",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3011,
+        "ageMinutes": 3448,
         "stage": "builders",
         "where": {
           "repo": "read.me"
         }
       },
       {
-        "id": "harvest:2026-12-17",
+        "id": "harvest:2026-12-18",
         "type": "harvest",
-        "phase": "peak",
-        "ageMinutes": 603,
+        "phase": "start",
+        "ageMinutes": 0,
         "stage": null,
         "where": {
           "anchor": "farm"
         }
-      },
-      {
-        "id": "nightstars:2026-12-18",
-        "type": "nightstars",
-        "phase": "start",
-        "ageMinutes": 0,
-        "stage": null,
-        "where": null
       }
     ],
     "fx": [
@@ -3630,11 +3699,10 @@
       "castleLights",
       "banner",
       "confetti",
+      "fireworks",
       "shrineGlow",
       "construction",
-      "harvestFestival",
-      "shootingStars",
-      "confettiGround"
+      "harvestFestival"
     ],
     "labels": {
       "ci": true,
@@ -3657,11 +3725,11 @@
       },
       {
         "kind": "RELEASE",
-        "text": "READ.ME V1.0.3",
+        "text": "NEXORA-CATALOG-RE~",
         "icon": "rocket",
         "tone": "gold"
       }
     ]
   },
-  "contentHash": "dbfa4fb4ce3173e1"
+  "contentHash": "5dbf8369c698c3dd"
 }
