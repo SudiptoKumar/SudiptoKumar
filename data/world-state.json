@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T05:20:37.683Z",
+  "generatedAt": "2026-12-18T05:53:17.994Z",
   "level": 31,
   "xp": 25442,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1245
   },
   "time": {
-    "iso": "2026-12-18T05:20:37.683Z",
+    "iso": "2026-12-18T05:53:17.994Z",
     "tz": "Asia/Dhaka",
-    "hour": 11.33,
+    "hour": 11.88,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-18"
@@ -108,7 +108,7 @@
       "ScreenPeek"
     ],
     "openPRs": 0,
-    "codeKb": 361872
+    "codeKb": 362094
   },
   "xpBreakdown": {
     "base": 5338,
@@ -379,9 +379,9 @@
       "pushedAt": "2026-12-18T00:24:35Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
-      "importance": 689,
+      "importance": 680,
       "commits": 562,
-      "commits90": 444,
+      "commits90": 438,
       "releases": 0,
       "recoveredAt": "2026-12-18T00:24:37Z",
       "ageDays": 91,
@@ -416,12 +416,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-17T22:03:28Z",
+      "pushedAt": "2026-12-18T05:20:50Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 593,
-      "commits": 380,
-      "commits90": 380,
+      "importance": 594.5,
+      "commits": 381,
+      "commits90": 381,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 77,
@@ -579,9 +579,9 @@
       "pushedAt": "2026-12-17T19:11:55Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 423.5,
+      "importance": 422,
       "commits": 457,
-      "commits90": 267,
+      "commits90": 266,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 111,
@@ -619,9 +619,9 @@
       "pushedAt": "2026-12-17T19:35:42Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 420.5,
+      "importance": 419,
       "commits": 405,
-      "commits90": 265,
+      "commits90": 264,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 111,
@@ -659,9 +659,9 @@
       "pushedAt": "2026-12-17T19:42:10Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 416,
+      "importance": 414.5,
       "commits": 406,
-      "commits90": 262,
+      "commits90": 261,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 112,
@@ -699,9 +699,9 @@
       "pushedAt": "2026-12-17T19:06:38Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 416,
+      "importance": 414.5,
       "commits": 393,
-      "commits90": 262,
+      "commits90": 261,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 111,
@@ -739,9 +739,9 @@
       "pushedAt": "2026-12-17T18:57:57Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 411.5,
+      "importance": 410,
       "commits": 354,
-      "commits90": 259,
+      "commits90": 258,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 110,
@@ -1017,7 +1017,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-10-02T05:34:12Z",
-      "pushedDays": 76,
+      "pushedDays": 77,
       "createdAt": "2026-09-28T22:15:20Z",
       "importance": 66.9,
       "commits": 38,
@@ -1419,7 +1419,7 @@
       "pushedAt": "2026-12-18T04:30:11Z",
       "pushedDays": 0,
       "createdAt": "2026-12-17T11:00:08Z",
-      "importance": 8.4,
+      "importance": 8.6,
       "commits": 2,
       "commits90": 2,
       "releases": 0,
@@ -2483,7 +2483,7 @@
         "icon": "flame",
         "detail": "ScreenPeek",
         "at": "2026-12-17T18:22:22Z",
-        "until": "2026-12-18T06:20:37.683Z"
+        "until": "2026-12-18T06:53:17.994Z"
       },
       {
         "id": "recovery:nexora-catalog-rehearsal",
@@ -3398,7 +3398,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-18T05:20:37.683Z"
+    "checkedAt": "2026-12-18T05:53:17.994Z"
   },
   "v": 2,
   "featured": [
@@ -3488,7 +3488,6 @@
       },
       "repair": {
         "CareerNewsroomBot": "firefighter",
-        "read.me": "fade",
         "nexora-catalog-rehearsal": "firefighter"
       },
       "build": {
@@ -3508,7 +3507,7 @@
         "id": "emergency:ScreenPeek",
         "type": "emergency",
         "phase": "peak",
-        "ageMinutes": 658,
+        "ageMinutes": 691,
         "stage": "smoke",
         "where": {
           "repo": "ScreenPeek",
@@ -3519,7 +3518,7 @@
         "id": "recovery:nexora-catalog-rehearsal",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 269,
+        "ageMinutes": 302,
         "stage": "firefighter",
         "where": {
           "repo": "nexora-catalog-rehearsal",
@@ -3530,7 +3529,7 @@
         "id": "recovery:CareerNewsroomBot",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 296,
+        "ageMinutes": 329,
         "stage": "firefighter",
         "where": {
           "repo": "CareerNewsroomBot",
@@ -3538,21 +3537,10 @@
         }
       },
       {
-        "id": "recovery:read.me",
-        "type": "recovery",
-        "phase": "aftermath",
-        "ageMinutes": 2133,
-        "stage": "fade",
-        "where": {
-          "repo": "read.me",
-          "anchor": "ci"
-        }
-      },
-      {
         "id": "release:nexora-catalog-rehearsal:catalog-2026.12.18.2",
         "type": "release",
         "phase": "peak",
-        "ageMinutes": 397,
+        "ageMinutes": 430,
         "stage": "peak",
         "where": {
           "anchor": "castle"
@@ -3562,7 +3550,7 @@
         "id": "release:read.me:v1.0.3",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 2129,
+        "ageMinutes": 2161,
         "stage": "peak",
         "where": {
           "anchor": "castle"
@@ -3572,7 +3560,7 @@
         "id": "release:function-keyboard:v1.2.5",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 2153,
+        "ageMinutes": 2185,
         "stage": "peak",
         "where": {
           "anchor": "castle"
@@ -3582,7 +3570,7 @@
         "id": "levelup:31",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1410,
+        "ageMinutes": 1443,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3592,7 +3580,7 @@
         "id": "quest:recover:2026-12-17",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1410,
+        "ageMinutes": 1443,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3602,7 +3590,7 @@
         "id": "ach:polyglot",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2688,
+        "ageMinutes": 2721,
         "stage": null,
         "where": {
           "anchor": "hall"
@@ -3612,7 +3600,7 @@
         "id": "levelup:30",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2688,
+        "ageMinutes": 2721,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3622,7 +3610,7 @@
         "id": "expansion:nexora-catalog-rehearsal",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 401,
+        "ageMinutes": 434,
         "stage": "foundation",
         "where": {
           "repo": "nexora-catalog-rehearsal"
@@ -3632,7 +3620,7 @@
         "id": "expansion:EmailLift",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 602,
+        "ageMinutes": 635,
         "stage": "foundation",
         "where": {
           "repo": "EmailLift"
@@ -3642,7 +3630,7 @@
         "id": "expansion:Testing-Lab",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 1100,
+        "ageMinutes": 1133,
         "stage": "foundation",
         "where": {
           "repo": "Testing-Lab"
@@ -3652,7 +3640,7 @@
         "id": "expansion:nexora-capture",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2994,
+        "ageMinutes": 3027,
         "stage": "builders",
         "where": {
           "repo": "nexora-capture"
@@ -3662,7 +3650,7 @@
         "id": "expansion:function-keyboard",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3365,
+        "ageMinutes": 3398,
         "stage": "builders",
         "where": {
           "repo": "function-keyboard"
@@ -3672,7 +3660,7 @@
         "id": "expansion:read.me",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3448,
+        "ageMinutes": 3481,
         "stage": "builders",
         "where": {
           "repo": "read.me"
@@ -3731,5 +3719,5 @@
       }
     ]
   },
-  "contentHash": "5dbf8369c698c3dd"
+  "contentHash": "71e488a64674ce76"
 }
