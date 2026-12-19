@@ -2,6 +2,15 @@
   "version": 1,
   "events": [
     {
+      "id": "levelup:33",
+      "type": "milestone",
+      "title": "MILESTONE UNLOCKED",
+      "icon": "trophy",
+      "detail": "LEVEL 33",
+      "at": "2026-12-19T17:02:45.477Z",
+      "until": "2026-12-21T17:02:45.477Z"
+    },
+    {
       "id": "levelup:32",
       "type": "milestone",
       "title": "MILESTONE UNLOCKED",

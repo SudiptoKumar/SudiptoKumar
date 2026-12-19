@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T12:03:10.079Z",
-  "level": 32,
-  "xp": 27998,
+  "generatedAt": "2026-12-19T17:02:45.477Z",
+  "level": 33,
+  "xp": 28098,
   "stars": 40,
   "commits": 1465,
   "issues": 0,
@@ -13,7 +13,7 @@
   "topLanguage": "TypeScript",
   "weather": "aurora",
   "weatherReason": "A release or milestone is being celebrated",
-  "timeOfDay": "evening",
+  "timeOfDay": "night",
   "season": "winter",
   "meta": {
     "demo": false,
@@ -31,10 +31,10 @@
     "kingdomDay": 1246
   },
   "time": {
-    "iso": "2026-12-19T12:03:10.079Z",
+    "iso": "2026-12-19T17:02:45.477Z",
     "tz": "Asia/Dhaka",
-    "hour": 18.05,
-    "phase": "evening",
+    "hour": 23.03,
+    "phase": "night",
     "season": "winter",
     "date": "2026-12-19"
   },
@@ -45,10 +45,10 @@
       "archetype": "paladin",
       "name": "PALADIN"
     },
-    "xpInto": 1648,
-    "xpNeed": 1650,
-    "xpPct": 100,
-    "xpNext": 28000,
+    "xpInto": 98,
+    "xpNeed": 1700,
+    "xpPct": 6,
+    "xpNext": 29700,
     "activity": "high",
     "position": "plaza",
     "sleeping": false,
@@ -97,7 +97,7 @@
     "reviews": 0,
     "issuesOpen": 0,
     "issuesClosed": 4,
-    "releases": 19,
+    "releases": 20,
     "repos": 30,
     "activeRepos": 30,
     "archivedRepos": 0,
@@ -108,7 +108,7 @@
       "ScreenPeek"
     ],
     "openPRs": 0,
-    "codeKb": 440904
+    "codeKb": 446619
   },
   "xpBreakdown": {
     "base": 5428,
@@ -117,7 +117,7 @@
       "pullRequests": 4180,
       "mergedPullRequests": 8220,
       "issuesClosed": 100,
-      "releases": 3400,
+      "releases": 3500,
       "repositories": 6000
     },
     "quests": 200
@@ -282,7 +282,7 @@
     "xp": 200
   },
   "population": {
-    "total": 1880,
+    "total": 1890,
     "npcs": 17,
     "houses": 12
   },
@@ -376,15 +376,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T05:42:35Z",
+      "pushedAt": "2026-12-19T12:03:23Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 620,
-      "commits": 398,
-      "commits90": 398,
+      "importance": 621.5,
+      "commits": 399,
+      "commits90": 399,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 78,
+      "ageDays": 79,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -416,11 +416,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T11:49:27Z",
+      "pushedAt": "2026-12-19T16:54:28Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
       "importance": 596,
-      "commits": 571,
+      "commits": 572,
       "commits90": 382,
       "releases": 0,
       "recoveredAt": null,
@@ -456,12 +456,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T11:35:13Z",
+      "pushedAt": "2026-12-19T16:38:31Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T10:49:10Z",
-      "importance": 525.5,
-      "commits": 346,
-      "commits90": 335,
+      "importance": 506,
+      "commits": 347,
+      "commits90": 322,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 90,
@@ -499,22 +499,22 @@
       "pushedAt": "2026-12-19T07:48:11Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T16:56:23Z",
-      "importance": 501.9,
+      "importance": 500.4,
       "commits": 322,
-      "commits90": 322,
+      "commits90": 321,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 89,
+      "ageDays": 90,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
-        "score": 73,
+        "score": 74,
         "toNext": 0,
         "capped": null,
         "parts": {
           "activity": 30,
           "recency": 20,
-          "maturity": 4,
+          "maturity": 5,
           "depth": 15,
           "release": 0,
           "reputation": 4
@@ -536,12 +536,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T08:22:47Z",
+      "pushedAt": "2026-12-19T14:29:06Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T17:29:46Z",
-      "importance": 433.2,
-      "commits": 428,
-      "commits90": 274,
+      "importance": 431.7,
+      "commits": 429,
+      "commits90": 273,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 111,
@@ -576,15 +576,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T11:38:35Z",
+      "pushedAt": "2026-12-19T16:40:31Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
       "importance": 428,
-      "commits": 466,
+      "commits": 467,
       "commits90": 270,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 112,
+      "ageDays": 113,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -616,11 +616,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T11:51:39Z",
+      "pushedAt": "2026-12-19T16:43:15Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
       "importance": 425,
-      "commits": 414,
+      "commits": 415,
       "commits90": 268,
       "releases": 0,
       "recoveredAt": null,
@@ -656,11 +656,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T11:40:58Z",
+      "pushedAt": "2026-12-19T16:44:52Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T19:08:24Z",
       "importance": 420.5,
-      "commits": 402,
+      "commits": 403,
       "commits90": 265,
       "releases": 0,
       "recoveredAt": null,
@@ -696,11 +696,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T06:11:04Z",
+      "pushedAt": "2026-12-19T13:06:56Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
       "importance": 419,
-      "commits": 414,
+      "commits": 415,
       "commits90": 264,
       "releases": 0,
       "recoveredAt": null,
@@ -736,15 +736,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T11:28:02Z",
+      "pushedAt": "2026-12-19T16:36:18Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
       "importance": 416,
-      "commits": 363,
+      "commits": 364,
       "commits90": 262,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 111,
+      "ageDays": 112,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -776,12 +776,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T07:12:42Z",
+      "pushedAt": "2026-12-19T15:43:42Z",
       "pushedDays": 0,
       "createdAt": "2026-09-21T10:44:06Z",
-      "importance": 378.9,
-      "commits": 242,
-      "commits90": 242,
+      "importance": 380.4,
+      "commits": 243,
+      "commits90": 243,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 89,
@@ -864,7 +864,7 @@
       "commits90": 103,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 81,
+      "ageDays": 82,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -896,7 +896,7 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T07:13:54Z",
+      "pushedAt": "2026-12-19T15:46:00Z",
       "pushedDays": 0,
       "createdAt": "2026-09-22T15:26:48Z",
       "importance": 161.2,
@@ -904,7 +904,7 @@
       "commits90": 96,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 87,
+      "ageDays": 88,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -1064,12 +1064,12 @@
       "commits90": 37,
       "releases": 1,
       "recoveredAt": null,
-      "ageDays": 78,
+      "ageDays": 79,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
-        "score": 70,
-        "toNext": 2,
+        "score": 71,
+        "toNext": 1,
         "capped": null,
         "parts": {
           "activity": 30,
@@ -1176,14 +1176,14 @@
       "workflow": "recovered",
       "recovered": true,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T11:57:54Z",
+      "pushedAt": "2026-12-19T12:22:07Z",
       "pushedDays": 0,
       "createdAt": "2026-12-15T19:52:08Z",
-      "importance": 45,
-      "commits": 20,
-      "commits90": 20,
-      "releases": 5,
-      "recoveredAt": "2026-12-19T11:46:41Z",
+      "importance": 46.5,
+      "commits": 21,
+      "commits90": 21,
+      "releases": 6,
+      "recoveredAt": "2026-12-19T12:21:40Z",
       "ageDays": 3,
       "evolution": {
         "level": 3,
@@ -1344,10 +1344,10 @@
       "commits90": 12,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 0,
+      "ageDays": 1,
       "evolution": {
-        "level": 1,
-        "name": "FOUNDATION",
+        "level": 2,
+        "name": "FRAME",
         "score": 46,
         "toNext": 0,
         "capped": "age",
@@ -2563,7 +2563,7 @@
         "icon": "flame",
         "detail": "ScreenPeek",
         "at": "2026-12-19T06:08:05Z",
-        "until": "2026-12-19T13:03:10.079Z"
+        "until": "2026-12-19T18:02:45.477Z"
       },
       {
         "id": "recovery:read.me",
@@ -2571,8 +2571,8 @@
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "read.me",
-        "at": "2026-12-19T11:46:41Z",
-        "until": "2026-12-21T11:46:41.000Z"
+        "at": "2026-12-19T12:21:40Z",
+        "until": "2026-12-21T12:21:40.000Z"
       },
       {
         "id": "recovery:nexora-catalog-rehearsal",
@@ -2584,13 +2584,13 @@
         "until": "2026-12-20T00:51:10.000Z"
       },
       {
-        "id": "release:read.me:v1.0.4",
+        "id": "release:read.me:v1.0.5",
         "type": "release",
         "title": "RELEASE DAY",
         "icon": "rocket",
-        "detail": "read.me v1.0.4",
-        "at": "2026-12-19T11:52:34Z",
-        "until": "2026-12-21T11:52:34.000Z"
+        "detail": "read.me v1.0.5",
+        "at": "2026-12-19T12:30:18Z",
+        "until": "2026-12-21T12:30:18.000Z"
       },
       {
         "id": "release:nexora-catalog-rehearsal:catalog-2026.12.18.2",
@@ -2600,6 +2600,15 @@
         "detail": "nexora-catalog-rehearsal catalog-2026.12.18.2",
         "at": "2026-12-17T22:43:39Z",
         "until": "2026-12-19T22:43:39.000Z"
+      },
+      {
+        "id": "levelup:33",
+        "type": "milestone",
+        "title": "MILESTONE UNLOCKED",
+        "icon": "trophy",
+        "detail": "LEVEL 33",
+        "at": "2026-12-19T17:02:45.477Z",
+        "until": "2026-12-21T17:02:45.477Z"
       },
       {
         "id": "levelup:32",
@@ -2690,9 +2699,54 @@
         "detail": "215 CONTRIBUTIONS",
         "at": "2026-12-19T12:00:00.000Z",
         "until": "2026-12-21T04:00:00.000Z"
+      },
+      {
+        "id": "nightstars:2026-12-19",
+        "type": "nightstars",
+        "title": "NIGHT OF THE STARS",
+        "icon": "star",
+        "detail": "THE SKY IS FULL OF STARS",
+        "at": "2026-12-19T17:02:45.477Z",
+        "until": "2026-12-19T18:02:45.477Z"
       }
     ],
     "recent": [
+      {
+        "id": "nightstars:2026-12-19",
+        "type": "nightstars",
+        "title": "NIGHT OF THE STARS",
+        "icon": "star",
+        "detail": "THE SKY IS FULL OF STARS",
+        "at": "2026-12-19T17:02:45.477Z",
+        "until": "2026-12-19T18:02:45.477Z"
+      },
+      {
+        "id": "levelup:33",
+        "type": "milestone",
+        "title": "MILESTONE UNLOCKED",
+        "icon": "trophy",
+        "detail": "LEVEL 33",
+        "at": "2026-12-19T17:02:45.477Z",
+        "until": "2026-12-21T17:02:45.477Z"
+      },
+      {
+        "id": "release:read.me:v1.0.5",
+        "type": "release",
+        "title": "RELEASE DAY",
+        "icon": "rocket",
+        "detail": "read.me v1.0.5",
+        "at": "2026-12-19T12:30:18Z",
+        "until": "2026-12-21T12:30:18.000Z"
+      },
+      {
+        "id": "recovery:read.me",
+        "type": "recovery",
+        "title": "WORKFLOW RECOVERED",
+        "icon": "check",
+        "detail": "read.me",
+        "at": "2026-12-19T12:21:40Z",
+        "until": "2026-12-21T12:21:40.000Z"
+      },
       {
         "id": "harvest:2026-12-19",
         "type": "harvest",
@@ -2703,49 +2757,13 @@
         "until": "2026-12-21T04:00:00.000Z"
       },
       {
-        "id": "release:read.me:v1.0.4",
-        "type": "release",
-        "title": "RELEASE DAY",
-        "icon": "rocket",
-        "detail": "read.me v1.0.4",
-        "at": "2026-12-19T11:52:34Z",
-        "until": "2026-12-21T11:52:34.000Z"
-      },
-      {
-        "id": "recovery:read.me",
-        "type": "recovery",
-        "title": "WORKFLOW RECOVERED",
-        "icon": "check",
-        "detail": "read.me",
-        "at": "2026-12-19T11:46:41Z",
-        "until": "2026-12-21T11:46:41.000Z"
-      },
-      {
         "id": "emergency:ScreenPeek",
         "type": "emergency",
         "title": "WORKFLOW EMERGENCY",
         "icon": "flame",
         "detail": "ScreenPeek",
         "at": "2026-12-19T06:08:05Z",
-        "until": "2026-12-19T13:03:10.079Z"
-      },
-      {
-        "id": "levelup:32",
-        "type": "milestone",
-        "title": "MILESTONE UNLOCKED",
-        "icon": "trophy",
-        "detail": "LEVEL 32",
-        "at": "2026-12-18T21:58:11.326Z",
-        "until": "2026-12-20T21:58:11.326Z"
-      },
-      {
-        "id": "expansion:RealContact",
-        "type": "expansion",
-        "title": "KINGDOM EXPANSION",
-        "icon": "crown",
-        "detail": "RealContact",
-        "at": "2026-12-18T17:39:07Z",
-        "until": "2026-12-25T17:39:07.000Z"
+        "until": "2026-12-19T18:02:45.477Z"
       }
     ]
   },
@@ -3438,11 +3456,11 @@
       },
       {
         "d": "2026-12-19",
-        "l": 32,
-        "x": 27998,
+        "l": 33,
+        "x": 28098,
         "s": 40,
         "c": 1465,
-        "p": 1880
+        "p": 1890
       }
     ]
   },
@@ -3459,7 +3477,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-19T12:03:10.079Z"
+    "checkedAt": "2026-12-19T17:02:45.477Z"
   },
   "v": 2,
   "featured": [
@@ -3472,7 +3490,7 @@
   "power": {
     "value": 75,
     "parts": {
-      "progress": 26.9,
+      "progress": 27.2,
       "consistency": 4,
       "reliability": 19.2,
       "reach": 10,
@@ -3486,6 +3504,7 @@
       "DANGER",
       "CELEBRATION",
       "HARVEST",
+      "NIGHT",
       "WORKING",
       "ACTIVE"
     ],
@@ -3509,10 +3528,10 @@
       "villager": 8
     },
     "light": {
-      "phase": "evening",
+      "phase": "night",
       "windows": true,
       "torches": true,
-      "moon": false,
+      "moon": true,
       "accent": "danger",
       "danger": [
         "ScreenPeek"
@@ -3529,38 +3548,37 @@
       "rain": 0,
       "lightning": false,
       "snow": true,
-      "aurora": 0.6,
+      "aurora": 1,
       "sunrise": false,
       "wet": false,
       "frozen": true,
       "season": "winter"
     },
     "behavior": {
-      "home": false,
-      "returning": true,
+      "home": true,
+      "returning": false,
       "shelter": false,
-      "patrol": false,
-      "farmersIn": false
+      "patrol": true,
+      "farmersIn": true
     },
     "stages": {
       "fail": {
-        "ScreenPeek": "alarm"
+        "ScreenPeek": "smoke"
       },
       "repair": {
-        "read.me": "firefighter",
-        "nexora-catalog-rehearsal": "fade"
+        "read.me": "firefighter"
       },
       "build": {
         "function-keyboard": "construction",
         "read.me": "construction",
         "EmailLift": "builders",
-        "DummyContact": "foundation",
+        "DummyContact": "builders",
         "nexora-catalog-rehearsal": "builders",
         "RealContact": "foundation",
         "nexora-capture": "construction",
         "Testing-Lab": "builders"
       },
-      "release": "start",
+      "release": "peak",
       "visitor": null,
       "raid": "idle"
     },
@@ -3569,8 +3587,8 @@
         "id": "emergency:ScreenPeek",
         "type": "emergency",
         "phase": "peak",
-        "ageMinutes": 355,
-        "stage": "alarm",
+        "ageMinutes": 655,
+        "stage": "smoke",
         "where": {
           "repo": "ScreenPeek",
           "anchor": "ci"
@@ -3580,7 +3598,7 @@
         "id": "recovery:read.me",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 16,
+        "ageMinutes": 281,
         "stage": "firefighter",
         "where": {
           "repo": "read.me",
@@ -3588,22 +3606,11 @@
         }
       },
       {
-        "id": "recovery:nexora-catalog-rehearsal",
-        "type": "recovery",
-        "phase": "aftermath",
-        "ageMinutes": 2112,
-        "stage": "fade",
-        "where": {
-          "repo": "nexora-catalog-rehearsal",
-          "anchor": "ci"
-        }
-      },
-      {
-        "id": "release:read.me:v1.0.4",
+        "id": "release:read.me:v1.0.5",
         "type": "release",
-        "phase": "start",
-        "ageMinutes": 11,
-        "stage": "start",
+        "phase": "peak",
+        "ageMinutes": 272,
+        "stage": "peak",
         "where": {
           "anchor": "castle"
         }
@@ -3612,8 +3619,18 @@
         "id": "release:nexora-catalog-rehearsal:catalog-2026.12.18.2",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 2240,
-        "stage": "start",
+        "ageMinutes": 2539,
+        "stage": "peak",
+        "where": {
+          "anchor": "castle"
+        }
+      },
+      {
+        "id": "levelup:33",
+        "type": "milestone",
+        "phase": "start",
+        "ageMinutes": 0,
+        "stage": null,
         "where": {
           "anchor": "castle"
         }
@@ -3622,7 +3639,7 @@
         "id": "levelup:32",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 845,
+        "ageMinutes": 1145,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3632,7 +3649,7 @@
         "id": "expansion:RealContact",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 1104,
+        "ageMinutes": 1404,
         "stage": "foundation",
         "where": {
           "repo": "RealContact"
@@ -3641,9 +3658,9 @@
       {
         "id": "expansion:DummyContact",
         "type": "expansion",
-        "phase": "start",
-        "ageMinutes": 1436,
-        "stage": "foundation",
+        "phase": "peak",
+        "ageMinutes": 1736,
+        "stage": "builders",
         "where": {
           "repo": "DummyContact"
         }
@@ -3652,7 +3669,7 @@
         "id": "expansion:nexora-catalog-rehearsal",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2243,
+        "ageMinutes": 2543,
         "stage": "builders",
         "where": {
           "repo": "nexora-catalog-rehearsal"
@@ -3662,7 +3679,7 @@
         "id": "expansion:EmailLift",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2445,
+        "ageMinutes": 2744,
         "stage": "builders",
         "where": {
           "repo": "EmailLift"
@@ -3672,7 +3689,7 @@
         "id": "expansion:Testing-Lab",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2943,
+        "ageMinutes": 3243,
         "stage": "builders",
         "where": {
           "repo": "Testing-Lab"
@@ -3682,7 +3699,7 @@
         "id": "expansion:nexora-capture",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 4837,
+        "ageMinutes": 5136,
         "stage": "construction",
         "where": {
           "repo": "nexora-capture"
@@ -3692,7 +3709,7 @@
         "id": "expansion:function-keyboard",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 5208,
+        "ageMinutes": 5507,
         "stage": "construction",
         "where": {
           "repo": "function-keyboard"
@@ -3702,7 +3719,7 @@
         "id": "expansion:read.me",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 5291,
+        "ageMinutes": 5591,
         "stage": "construction",
         "where": {
           "repo": "read.me"
@@ -3711,12 +3728,20 @@
       {
         "id": "harvest:2026-12-19",
         "type": "harvest",
-        "phase": "start",
-        "ageMinutes": 3,
+        "phase": "peak",
+        "ageMinutes": 303,
         "stage": null,
         "where": {
           "anchor": "farm"
         }
+      },
+      {
+        "id": "nightstars:2026-12-19",
+        "type": "nightstars",
+        "phase": "start",
+        "ageMinutes": 0,
+        "stage": null,
+        "where": null
       }
     ],
     "fx": [
@@ -3728,10 +3753,12 @@
       "sparkles",
       "castleLights",
       "banner",
+      "confetti",
+      "fireworks",
       "shrineGlow",
       "construction",
       "harvestFestival",
-      "crowdGathering"
+      "shootingStars"
     ],
     "labels": {
       "ci": true,
@@ -3754,11 +3781,11 @@
       },
       {
         "kind": "RELEASE",
-        "text": "READ.ME V1.0.4",
+        "text": "READ.ME V1.0.5",
         "icon": "rocket",
         "tone": "gold"
       }
     ]
   },
-  "contentHash": "d4f4cb956b3ff134"
+  "contentHash": "144d46fe952566a6"
 }
