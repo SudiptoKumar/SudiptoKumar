@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T21:58:11.326Z",
+  "generatedAt": "2026-12-19T05:09:52.659Z",
   "level": 32,
-  "xp": 27122,
+  "xp": 27898,
   "stars": 40,
-  "commits": 1322,
+  "commits": 1465,
   "issues": 0,
-  "pullRequests": 150,
+  "pullRequests": 218,
   "workflowHealth": 96,
-  "streak": 5,
+  "streak": 6,
   "activeRepositories": 30,
   "topLanguage": "TypeScript",
   "weather": "aurora",
   "weatherReason": "A release or milestone is being celebrated",
-  "timeOfDay": "night",
+  "timeOfDay": "day",
   "season": "winter",
   "meta": {
     "demo": false,
@@ -31,10 +31,10 @@
     "kingdomDay": 1246
   },
   "time": {
-    "iso": "2026-12-18T21:58:11.326Z",
+    "iso": "2026-12-19T05:09:52.659Z",
     "tz": "Asia/Dhaka",
-    "hour": 3.97,
-    "phase": "night",
+    "hour": 11.15,
+    "phase": "day",
     "season": "winter",
     "date": "2026-12-19"
   },
@@ -45,25 +45,25 @@
       "archetype": "paladin",
       "name": "PALADIN"
     },
-    "xpInto": 772,
+    "xpInto": 1548,
     "xpNeed": 1650,
-    "xpPct": 47,
+    "xpPct": 94,
     "xpNext": 28000,
     "activity": "high",
     "position": "plaza",
     "sleeping": false,
     "stats": {
-      "codePower": 86,
+      "codePower": 87,
       "reliability": 96,
-      "streak": 5,
+      "streak": 6,
       "reputation": 40
     },
     "streak": {
-      "current": 5,
+      "current": 6,
       "longest": 22,
       "idleDays": 0,
-      "today": 116,
-      "yesterday": 15
+      "today": 215,
+      "yesterday": 116
     },
     "title": "ARCHITECT",
     "roles": [
@@ -91,8 +91,8 @@
   "totals": {
     "stars": 40,
     "forks": 0,
-    "commits": 1322,
-    "prs": 150,
+    "commits": 1465,
+    "prs": 218,
     "mergedPrs": 211,
     "reviews": 0,
     "issuesOpen": 0,
@@ -102,19 +102,19 @@
     "activeRepos": 30,
     "archivedRepos": 0,
     "followers": 2,
-    "yearContrib": 1660,
+    "yearContrib": 1875,
     "workflowHealth": 96,
     "failingRepos": [
       "ScreenPeek"
     ],
     "openPRs": 0,
-    "codeKb": 432084
+    "codeKb": 435658
   },
   "xpBreakdown": {
-    "base": 5338,
-    "streakBonus": 464,
+    "base": 5428,
+    "streakBonus": 470,
     "bonus": {
-      "pullRequests": 3500,
+      "pullRequests": 4180,
       "mergedPullRequests": 8220,
       "issuesClosed": 100,
       "releases": 3300,
@@ -143,9 +143,9 @@
         "title": "HOLD A 30 DAY STREAK",
         "icon": "wheat",
         "state": "ACTIVE",
-        "progress": 5,
+        "progress": 6,
         "target": 30,
-        "pct": 17,
+        "pct": 20,
         "xp": 80,
         "unit": "DAYS",
         "at": null,
@@ -240,9 +240,9 @@
         "title": "HOLD A 30 DAY STREAK",
         "icon": "wheat",
         "state": "ACTIVE",
-        "progress": 5,
+        "progress": 6,
         "target": 30,
-        "pct": 17,
+        "pct": 20,
         "xp": 80,
         "unit": "DAYS",
         "at": null,
@@ -282,7 +282,7 @@
     "xp": 200
   },
   "population": {
-    "total": 1827,
+    "total": 1880,
     "npcs": 17,
     "houses": 12
   },
@@ -376,12 +376,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-18T19:47:35Z",
+      "pushedAt": "2026-12-18T21:58:26Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 615.5,
-      "commits": 395,
-      "commits90": 395,
+      "importance": 617,
+      "commits": 396,
+      "commits90": 396,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 78,
@@ -413,17 +413,17 @@
       "color": "#3572A5",
       "archetype": "tower",
       "state": "building",
-      "workflow": "recovered",
-      "recovered": true,
+      "workflow": "passing",
+      "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-18T21:51:06Z",
+      "pushedAt": "2026-12-19T04:50:11Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
-      "importance": 600.5,
-      "commits": 569,
-      "commits90": 385,
+      "importance": 599,
+      "commits": 570,
+      "commits90": 384,
       "releases": 0,
-      "recoveredAt": "2026-12-18T21:51:09Z",
+      "recoveredAt": null,
       "ageDays": 92,
       "evolution": {
         "level": 5,
@@ -456,12 +456,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-18T21:40:26Z",
+      "pushedAt": "2026-12-19T03:55:19Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T10:49:10Z",
-      "importance": 539,
-      "commits": 344,
-      "commits90": 344,
+      "importance": 540.5,
+      "commits": 345,
+      "commits90": 345,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 89,
@@ -624,7 +624,7 @@
       "commits90": 268,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 111,
+      "ageDays": 112,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -823,7 +823,7 @@
       "commits": 169,
       "commits90": 169,
       "releases": 0,
-      "recoveredAt": "2026-12-18T20:12:08Z",
+      "recoveredAt": "2026-12-19T02:53:46Z",
       "ageDays": 38,
       "evolution": {
         "level": 4,
@@ -1024,7 +1024,7 @@
       "commits90": 44,
       "releases": 2,
       "recoveredAt": null,
-      "ageDays": 80,
+      "ageDays": 81,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -1144,7 +1144,7 @@
       "commits90": 24,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 80,
+      "ageDays": 81,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -1184,7 +1184,7 @@
       "commits90": 17,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 80,
+      "ageDays": 81,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -1228,7 +1228,7 @@
       "evolution": {
         "level": 3,
         "name": "BUILDING",
-        "score": 66,
+        "score": 67,
         "toNext": 0,
         "capped": "age",
         "parts": {
@@ -1304,7 +1304,7 @@
       "commits90": 12,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 80,
+      "ageDays": 81,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -1384,10 +1384,10 @@
       "commits90": 14,
       "releases": 2,
       "recoveredAt": "2026-12-18T00:51:10Z",
-      "ageDays": 0,
+      "ageDays": 1,
       "evolution": {
-        "level": 1,
-        "name": "FOUNDATION",
+        "level": 2,
+        "name": "FRAME",
         "score": 60,
         "toNext": 0,
         "capped": "age",
@@ -1424,7 +1424,7 @@
       "commits90": 8,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 80,
+      "ageDays": 81,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1504,13 +1504,13 @@
       "commits90": 6,
       "releases": 1,
       "recoveredAt": null,
-      "ageDays": 2,
+      "ageDays": 3,
       "evolution": {
-        "level": 2,
-        "name": "FRAME",
+        "level": 3,
+        "name": "BUILDING",
         "score": 40,
-        "toNext": 0,
-        "capped": "age",
+        "toNext": 8,
+        "capped": null,
         "parts": {
           "activity": 9,
           "recency": 20,
@@ -1563,10 +1563,6 @@
     }
   ],
   "calendar": [
-    {
-      "date": "2026-06-13",
-      "count": 0
-    },
     {
       "date": "2026-06-14",
       "count": 0
@@ -2365,6 +2361,10 @@
     {
       "date": "2026-12-18",
       "count": 116
+    },
+    {
+      "date": "2026-12-19",
+      "count": 215
     }
   ],
   "achievements": {
@@ -2563,16 +2563,7 @@
         "icon": "flame",
         "detail": "ScreenPeek",
         "at": "2026-12-18T18:04:52Z",
-        "until": "2026-12-18T22:58:11.326Z"
-      },
-      {
-        "id": "recovery:CareerNewsroomBot",
-        "type": "recovery",
-        "title": "WORKFLOW RECOVERED",
-        "icon": "check",
-        "detail": "CareerNewsroomBot",
-        "at": "2026-12-18T21:51:09Z",
-        "until": "2026-12-20T21:51:09.000Z"
+        "until": "2026-12-19T06:09:52.659Z"
       },
       {
         "id": "recovery:read.me",
@@ -2701,33 +2692,24 @@
         "until": "2026-12-22T19:52:08.000Z"
       },
       {
-        "id": "harvest:2026-12-18",
+        "id": "harvest:2026-12-19",
         "type": "harvest",
         "title": "HARVEST FESTIVAL",
         "icon": "wheat",
-        "detail": "116 CONTRIBUTIONS",
-        "at": "2026-12-18T12:00:00.000Z",
-        "until": "2026-12-20T04:00:00.000Z"
-      },
-      {
-        "id": "nightstars:2026-12-19",
-        "type": "nightstars",
-        "title": "NIGHT OF THE STARS",
-        "icon": "star",
-        "detail": "THE SKY IS FULL OF STARS",
-        "at": "2026-12-18T21:58:11.326Z",
-        "until": "2026-12-18T22:58:11.326Z"
+        "detail": "215 CONTRIBUTIONS",
+        "at": "2026-12-19T12:00:00.000Z",
+        "until": "2026-12-21T04:00:00.000Z"
       }
     ],
     "recent": [
       {
-        "id": "nightstars:2026-12-19",
-        "type": "nightstars",
-        "title": "NIGHT OF THE STARS",
-        "icon": "star",
-        "detail": "THE SKY IS FULL OF STARS",
-        "at": "2026-12-18T21:58:11.326Z",
-        "until": "2026-12-18T22:58:11.326Z"
+        "id": "harvest:2026-12-19",
+        "type": "harvest",
+        "title": "HARVEST FESTIVAL",
+        "icon": "wheat",
+        "detail": "215 CONTRIBUTIONS",
+        "at": "2026-12-19T12:00:00.000Z",
+        "until": "2026-12-21T04:00:00.000Z"
       },
       {
         "id": "levelup:32",
@@ -2737,15 +2719,6 @@
         "detail": "LEVEL 32",
         "at": "2026-12-18T21:58:11.326Z",
         "until": "2026-12-20T21:58:11.326Z"
-      },
-      {
-        "id": "recovery:CareerNewsroomBot",
-        "type": "recovery",
-        "title": "WORKFLOW RECOVERED",
-        "icon": "check",
-        "detail": "CareerNewsroomBot",
-        "at": "2026-12-18T21:51:09Z",
-        "until": "2026-12-20T21:51:09.000Z"
       },
       {
         "id": "recovery:read.me",
@@ -2763,7 +2736,7 @@
         "icon": "flame",
         "detail": "ScreenPeek",
         "at": "2026-12-18T18:04:52Z",
-        "until": "2026-12-18T22:58:11.326Z"
+        "until": "2026-12-19T06:09:52.659Z"
       },
       {
         "id": "expansion:RealContact",
@@ -2773,6 +2746,15 @@
         "detail": "RealContact",
         "at": "2026-12-18T17:39:07Z",
         "until": "2026-12-25T17:39:07.000Z"
+      },
+      {
+        "id": "expansion:DummyContact",
+        "type": "expansion",
+        "title": "KINGDOM EXPANSION",
+        "icon": "crown",
+        "detail": "DummyContact",
+        "at": "2026-12-18T12:06:58Z",
+        "until": "2026-12-25T12:06:58.000Z"
       }
     ]
   },
@@ -3466,10 +3448,10 @@
       {
         "d": "2026-12-19",
         "l": 32,
-        "x": 27122,
+        "x": 27898,
         "s": 40,
-        "c": 1322,
-        "p": 1827
+        "c": 1465,
+        "p": 1880
       }
     ]
   },
@@ -3486,7 +3468,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-18T21:58:11.326Z"
+    "checkedAt": "2026-12-19T05:09:52.659Z"
   },
   "v": 2,
   "featured": [
@@ -3497,10 +3479,10 @@
     "Sudipto-Portfolio"
   ],
   "power": {
-    "value": 74,
+    "value": 75,
     "parts": {
       "progress": 26.9,
-      "consistency": 3.3,
+      "consistency": 4,
       "reliability": 19.2,
       "reach": 10,
       "vitality": 15,
@@ -3513,11 +3495,10 @@
       "DANGER",
       "CELEBRATION",
       "HARVEST",
-      "NIGHT",
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 6,
+    "frame": 5,
     "hero": {
       "state": "working",
       "spot": "ci",
@@ -3537,17 +3518,16 @@
       "villager": 8
     },
     "light": {
-      "phase": "night",
-      "windows": true,
-      "torches": true,
-      "moon": true,
+      "phase": "day",
+      "windows": false,
+      "torches": false,
+      "moon": false,
       "accent": "danger",
       "danger": [
         "ScreenPeek"
       ],
       "gate": false,
       "repair": [
-        "CareerNewsroomBot",
         "read.me",
         "nexora-catalog-rehearsal"
       ],
@@ -3558,26 +3538,25 @@
       "rain": 0,
       "lightning": false,
       "snow": true,
-      "aurora": 1,
+      "aurora": 0,
       "sunrise": false,
       "wet": false,
       "frozen": true,
       "season": "winter"
     },
     "behavior": {
-      "home": true,
+      "home": false,
       "returning": false,
       "shelter": false,
-      "patrol": true,
-      "farmersIn": true
+      "patrol": false,
+      "farmersIn": false
     },
     "stages": {
       "fail": {
-        "ScreenPeek": "alarm"
+        "ScreenPeek": "smoke"
       },
       "repair": {
-        "CareerNewsroomBot": "firefighter",
-        "read.me": "firefighter",
+        "read.me": "repair",
         "nexora-catalog-rehearsal": "fade"
       },
       "build": {
@@ -3585,9 +3564,9 @@
         "read.me": "construction",
         "EmailLift": "builders",
         "DummyContact": "foundation",
-        "nexora-catalog-rehearsal": "foundation",
+        "nexora-catalog-rehearsal": "builders",
         "RealContact": "foundation",
-        "nexora-capture": "builders",
+        "nexora-capture": "construction",
         "Testing-Lab": "builders"
       },
       "release": "afterglow",
@@ -3599,30 +3578,19 @@
         "id": "emergency:ScreenPeek",
         "type": "emergency",
         "phase": "peak",
-        "ageMinutes": 233,
-        "stage": "alarm",
+        "ageMinutes": 665,
+        "stage": "smoke",
         "where": {
           "repo": "ScreenPeek",
           "anchor": "ci"
         }
       },
       {
-        "id": "recovery:CareerNewsroomBot",
-        "type": "recovery",
-        "phase": "start",
-        "ageMinutes": 7,
-        "stage": "firefighter",
-        "where": {
-          "repo": "CareerNewsroomBot",
-          "anchor": "ci"
-        }
-      },
-      {
         "id": "recovery:read.me",
         "type": "recovery",
-        "phase": "start",
-        "ageMinutes": 115,
-        "stage": "firefighter",
+        "phase": "peak",
+        "ageMinutes": 547,
+        "stage": "repair",
         "where": {
           "repo": "read.me",
           "anchor": "ci"
@@ -3632,7 +3600,7 @@
         "id": "recovery:nexora-catalog-rehearsal",
         "type": "recovery",
         "phase": "aftermath",
-        "ageMinutes": 1267,
+        "ageMinutes": 1699,
         "stage": "fade",
         "where": {
           "repo": "nexora-catalog-rehearsal",
@@ -3643,7 +3611,7 @@
         "id": "release:nexora-catalog-rehearsal:catalog-2026.12.18.2",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 1395,
+        "ageMinutes": 1826,
         "stage": "afterglow",
         "where": {
           "anchor": "castle"
@@ -3652,8 +3620,8 @@
       {
         "id": "levelup:32",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 432,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3663,7 +3631,7 @@
         "id": "levelup:31",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2408,
+        "ageMinutes": 2840,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3673,7 +3641,7 @@
         "id": "quest:recover:2026-12-17",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2408,
+        "ageMinutes": 2840,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3683,7 +3651,7 @@
         "id": "expansion:RealContact",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 259,
+        "ageMinutes": 691,
         "stage": "foundation",
         "where": {
           "repo": "RealContact"
@@ -3693,7 +3661,7 @@
         "id": "expansion:DummyContact",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 591,
+        "ageMinutes": 1023,
         "stage": "foundation",
         "where": {
           "repo": "DummyContact"
@@ -3702,9 +3670,9 @@
       {
         "id": "expansion:nexora-catalog-rehearsal",
         "type": "expansion",
-        "phase": "start",
-        "ageMinutes": 1399,
-        "stage": "foundation",
+        "phase": "peak",
+        "ageMinutes": 1830,
+        "stage": "builders",
         "where": {
           "repo": "nexora-catalog-rehearsal"
         }
@@ -3713,7 +3681,7 @@
         "id": "expansion:EmailLift",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 1600,
+        "ageMinutes": 2032,
         "stage": "builders",
         "where": {
           "repo": "EmailLift"
@@ -3723,7 +3691,7 @@
         "id": "expansion:Testing-Lab",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2098,
+        "ageMinutes": 2530,
         "stage": "builders",
         "where": {
           "repo": "Testing-Lab"
@@ -3732,9 +3700,9 @@
       {
         "id": "expansion:nexora-capture",
         "type": "expansion",
-        "phase": "peak",
-        "ageMinutes": 3992,
-        "stage": "builders",
+        "phase": "aftermath",
+        "ageMinutes": 4423,
+        "stage": "construction",
         "where": {
           "repo": "nexora-capture"
         }
@@ -3743,7 +3711,7 @@
         "id": "expansion:function-keyboard",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 4363,
+        "ageMinutes": 4794,
         "stage": "construction",
         "where": {
           "repo": "function-keyboard"
@@ -3753,29 +3721,21 @@
         "id": "expansion:read.me",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 4446,
+        "ageMinutes": 4878,
         "stage": "construction",
         "where": {
           "repo": "read.me"
         }
       },
       {
-        "id": "harvest:2026-12-18",
+        "id": "harvest:2026-12-19",
         "type": "harvest",
-        "phase": "peak",
-        "ageMinutes": 598,
+        "phase": "start",
+        "ageMinutes": 0,
         "stage": null,
         "where": {
           "anchor": "farm"
         }
-      },
-      {
-        "id": "nightstars:2026-12-19",
-        "type": "nightstars",
-        "phase": "start",
-        "ageMinutes": 0,
-        "stage": null,
-        "where": null
       }
     ],
     "fx": [
@@ -3791,7 +3751,6 @@
       "shrineGlow",
       "construction",
       "harvestFestival",
-      "shootingStars",
       "confettiGround"
     ],
     "labels": {
@@ -3821,5 +3780,5 @@
       }
     ]
   },
-  "contentHash": "d6a301cd2a76a08f"
+  "contentHash": "53219d99dbaac51d"
 }
