@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T04:57:51.032Z",
+  "generatedAt": "2026-12-20T05:36:47.352Z",
   "level": 34,
   "xp": 30025,
   "stars": 40,
@@ -11,8 +11,8 @@
   "streak": 7,
   "activeRepositories": 32,
   "topLanguage": "TypeScript",
-  "weather": "aurora",
-  "weatherReason": "A release or milestone is being celebrated",
+  "weather": "storm",
+  "weatherReason": "More than one workflow is failing",
   "timeOfDay": "day",
   "season": "winter",
   "meta": {
@@ -31,9 +31,9 @@
     "kingdomDay": 1247
   },
   "time": {
-    "iso": "2026-12-20T04:57:51.032Z",
+    "iso": "2026-12-20T05:36:47.352Z",
     "tz": "Asia/Dhaka",
-    "hour": 10.95,
+    "hour": 11.6,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-20"
@@ -105,6 +105,7 @@
     "yearContrib": 1979,
     "workflowHealth": 95,
     "failingRepos": [
+      "ScreenPeek",
       "PDF-Viewer"
     ],
     "openPRs": 0,
@@ -376,12 +377,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-19T21:16:44Z",
+      "pushedAt": "2026-12-20T04:58:03Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 624.5,
-      "commits": 401,
-      "commits90": 401,
+      "importance": 626,
+      "commits": 402,
+      "commits90": 402,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 79,
@@ -812,10 +813,10 @@
       "language": "TypeScript",
       "color": "#3178c6",
       "archetype": "house",
-      "state": "building",
-      "workflow": "recovered",
+      "state": "failing",
+      "workflow": "failing",
       "recovered": true,
-      "lastFailAt": null,
+      "lastFailAt": "2026-12-20T05:24:42Z",
       "pushedAt": "2026-12-19T23:53:32Z",
       "pushedDays": 0,
       "createdAt": "2026-11-10T09:12:34Z",
@@ -823,13 +824,13 @@
       "commits": 171,
       "commits90": 171,
       "releases": 0,
-      "recoveredAt": "2026-12-20T00:14:02Z",
+      "recoveredAt": "2026-12-20T00:06:46Z",
       "ageDays": 39,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
-        "score": 67,
-        "toNext": 5,
+        "score": 52,
+        "toNext": 20,
         "capped": null,
         "parts": {
           "activity": 30,
@@ -2644,13 +2645,22 @@
   "events": {
     "active": [
       {
+        "id": "emergency:ScreenPeek",
+        "type": "emergency",
+        "title": "WORKFLOW EMERGENCY",
+        "icon": "flame",
+        "detail": "ScreenPeek",
+        "at": "2026-12-20T05:24:42Z",
+        "until": "2026-12-20T06:36:47.352Z"
+      },
+      {
         "id": "emergency:PDF-Viewer",
         "type": "emergency",
         "title": "WORKFLOW EMERGENCY",
         "icon": "flame",
         "detail": "PDF-Viewer",
         "at": "2026-12-20T02:02:22Z",
-        "until": "2026-12-20T05:57:51.032Z"
+        "until": "2026-12-20T06:36:47.352Z"
       },
       {
         "id": "recovery:Decks",
@@ -2660,15 +2670,6 @@
         "detail": "Decks",
         "at": "2026-12-20T02:55:19Z",
         "until": "2026-12-22T02:55:19.000Z"
-      },
-      {
-        "id": "recovery:ScreenPeek",
-        "type": "recovery",
-        "title": "WORKFLOW RECOVERED",
-        "icon": "check",
-        "detail": "ScreenPeek",
-        "at": "2026-12-20T00:14:02Z",
-        "until": "2026-12-22T00:14:02.000Z"
       },
       {
         "id": "recovery:read.me",
@@ -2844,6 +2845,15 @@
         "until": "2026-12-22T04:00:00.000Z"
       },
       {
+        "id": "emergency:ScreenPeek",
+        "type": "emergency",
+        "title": "WORKFLOW EMERGENCY",
+        "icon": "flame",
+        "detail": "ScreenPeek",
+        "at": "2026-12-20T05:24:42Z",
+        "until": "2026-12-20T06:36:47.352Z"
+      },
+      {
         "id": "levelup:34",
         "type": "milestone",
         "title": "MILESTONE UNLOCKED",
@@ -2878,15 +2888,6 @@
         "detail": "PDF-Viewer v1.0.5",
         "at": "2026-12-20T02:53:30Z",
         "until": "2026-12-22T02:53:30.000Z"
-      },
-      {
-        "id": "emergency:PDF-Viewer",
-        "type": "emergency",
-        "title": "WORKFLOW EMERGENCY",
-        "icon": "flame",
-        "detail": "PDF-Viewer",
-        "at": "2026-12-20T02:02:22Z",
-        "until": "2026-12-20T05:57:51.032Z"
       }
     ]
   },
@@ -3608,7 +3609,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-20T04:57:51.032Z"
+    "checkedAt": "2026-12-20T05:36:47.352Z"
   },
   "v": 2,
   "featured": [
@@ -3633,18 +3634,19 @@
     "mode": "DANGER",
     "modes": [
       "DANGER",
+      "STORM",
       "CELEBRATION",
       "HARVEST",
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 3,
+    "frame": 5,
     "hero": {
       "state": "working",
       "spot": "ci",
       "why": "emergency",
       "label": "FIXING THE CI",
-      "umbrella": false
+      "umbrella": true
     },
     "npcs": {
       "builder": 6,
@@ -3659,45 +3661,45 @@
     },
     "light": {
       "phase": "day",
-      "windows": false,
-      "torches": false,
+      "windows": true,
+      "torches": true,
       "moon": false,
       "accent": "danger",
       "danger": [
+        "ScreenPeek",
         "PDF-Viewer"
       ],
       "gate": false,
       "repair": [
-        "ScreenPeek",
         "read.me",
         "Decks"
       ],
       "gold": true
     },
     "weather": {
-      "kind": "aurora",
-      "rain": 0,
+      "kind": "storm",
+      "rain": 2,
       "lightning": false,
-      "snow": true,
+      "snow": false,
       "aurora": 0,
       "sunrise": false,
-      "wet": false,
+      "wet": true,
       "frozen": true,
       "season": "winter"
     },
     "behavior": {
       "home": false,
       "returning": false,
-      "shelter": false,
+      "shelter": true,
       "patrol": false,
-      "farmersIn": false
+      "farmersIn": true
     },
     "stages": {
       "fail": {
+        "ScreenPeek": "warning",
         "PDF-Viewer": "alarm"
       },
       "repair": {
-        "ScreenPeek": "firefighter",
         "read.me": "repair",
         "Decks": "firefighter"
       },
@@ -3719,10 +3721,21 @@
     },
     "phases": [
       {
+        "id": "emergency:ScreenPeek",
+        "type": "emergency",
+        "phase": "start",
+        "ageMinutes": 12,
+        "stage": "warning",
+        "where": {
+          "repo": "ScreenPeek",
+          "anchor": "ci"
+        }
+      },
+      {
         "id": "emergency:PDF-Viewer",
         "type": "emergency",
         "phase": "peak",
-        "ageMinutes": 175,
+        "ageMinutes": 214,
         "stage": "alarm",
         "where": {
           "repo": "PDF-Viewer",
@@ -3733,7 +3746,7 @@
         "id": "recovery:Decks",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 123,
+        "ageMinutes": 161,
         "stage": "firefighter",
         "where": {
           "repo": "Decks",
@@ -3741,21 +3754,10 @@
         }
       },
       {
-        "id": "recovery:ScreenPeek",
-        "type": "recovery",
-        "phase": "start",
-        "ageMinutes": 284,
-        "stage": "firefighter",
-        "where": {
-          "repo": "ScreenPeek",
-          "anchor": "ci"
-        }
-      },
-      {
         "id": "recovery:read.me",
         "type": "recovery",
         "phase": "peak",
-        "ageMinutes": 996,
+        "ageMinutes": 1035,
         "stage": "repair",
         "where": {
           "repo": "read.me",
@@ -3766,7 +3768,7 @@
         "id": "release:Decks:v1.0.6",
         "type": "release",
         "phase": "peak",
-        "ageMinutes": 121,
+        "ageMinutes": 160,
         "stage": "peak",
         "where": {
           "anchor": "castle"
@@ -3776,7 +3778,7 @@
         "id": "release:PDF-Viewer:v1.0.5",
         "type": "release",
         "phase": "peak",
-        "ageMinutes": 124,
+        "ageMinutes": 163,
         "stage": "peak",
         "where": {
           "anchor": "castle"
@@ -3786,7 +3788,7 @@
         "id": "release:read.me:v1.0.5",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 988,
+        "ageMinutes": 1026,
         "stage": "peak",
         "where": {
           "anchor": "castle"
@@ -3795,8 +3797,8 @@
       {
         "id": "levelup:34",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 39,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3805,8 +3807,8 @@
       {
         "id": "levelup:33",
         "type": "milestone",
-        "phase": "peak",
-        "ageMinutes": 715,
+        "phase": "aftermath",
+        "ageMinutes": 754,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3816,7 +3818,7 @@
         "id": "levelup:32",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1860,
+        "ageMinutes": 1899,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3826,7 +3828,7 @@
         "id": "expansion:Decks",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 228,
+        "ageMinutes": 267,
         "stage": "foundation",
         "where": {
           "repo": "Decks"
@@ -3836,7 +3838,7 @@
         "id": "expansion:PDF-Viewer",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 250,
+        "ageMinutes": 289,
         "stage": "foundation",
         "where": {
           "repo": "PDF-Viewer"
@@ -3846,7 +3848,7 @@
         "id": "expansion:RealContact",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2119,
+        "ageMinutes": 2158,
         "stage": "builders",
         "where": {
           "repo": "RealContact"
@@ -3856,7 +3858,7 @@
         "id": "expansion:DummyContact",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2451,
+        "ageMinutes": 2490,
         "stage": "builders",
         "where": {
           "repo": "DummyContact"
@@ -3866,7 +3868,7 @@
         "id": "expansion:nexora-catalog-rehearsal",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3258,
+        "ageMinutes": 3297,
         "stage": "builders",
         "where": {
           "repo": "nexora-catalog-rehearsal"
@@ -3876,7 +3878,7 @@
         "id": "expansion:EmailLift",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3460,
+        "ageMinutes": 3498,
         "stage": "builders",
         "where": {
           "repo": "EmailLift"
@@ -3886,7 +3888,7 @@
         "id": "expansion:Testing-Lab",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3958,
+        "ageMinutes": 3997,
         "stage": "builders",
         "where": {
           "repo": "Testing-Lab"
@@ -3896,7 +3898,7 @@
         "id": "expansion:nexora-capture",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 5851,
+        "ageMinutes": 5890,
         "stage": "construction",
         "where": {
           "repo": "nexora-capture"
@@ -3906,7 +3908,7 @@
         "id": "expansion:function-keyboard",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 6222,
+        "ageMinutes": 6261,
         "stage": "construction",
         "where": {
           "repo": "function-keyboard"
@@ -3916,7 +3918,7 @@
         "id": "expansion:read.me",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 6306,
+        "ageMinutes": 6345,
         "stage": "construction",
         "where": {
           "repo": "read.me"
@@ -3957,7 +3959,7 @@
     "hud": [
       {
         "kind": "ALERT",
-        "text": "PDF-VIEWER CI DOWN",
+        "text": "SCREENPEEK CI DOWN",
         "icon": "flame",
         "tone": "danger"
       },
@@ -3975,5 +3977,5 @@
       }
     ]
   },
-  "contentHash": "85a7e6128b4d661c"
+  "contentHash": "3baab216f1af3f32"
 }
