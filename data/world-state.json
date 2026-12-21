@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T05:38:29.004Z",
+  "generatedAt": "2026-12-21T06:15:54.248Z",
   "level": 35,
   "xp": 31863,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1248
   },
   "time": {
-    "iso": "2026-12-21T05:38:29.004Z",
+    "iso": "2026-12-21T06:15:54.248Z",
     "tz": "Asia/Dhaka",
-    "hour": 11.63,
+    "hour": 12.25,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-21"
@@ -106,7 +106,7 @@
     "workflowHealth": 95,
     "failingRepos": [],
     "openPRs": 0,
-    "codeKb": 463139
+    "codeKb": 464624
   },
   "xpBreakdown": {
     "base": 5608,
@@ -376,12 +376,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-20T21:35:57Z",
+      "pushedAt": "2026-12-21T05:38:43Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 632,
-      "commits": 406,
-      "commits90": 406,
+      "importance": 633.5,
+      "commits": 407,
+      "commits90": 407,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 80,
@@ -539,9 +539,9 @@
       "pushedAt": "2026-12-20T20:33:46Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 429.5,
+      "importance": 428,
       "commits": 472,
-      "commits90": 271,
+      "commits90": 270,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 114,
@@ -579,9 +579,9 @@
       "pushedAt": "2026-12-20T17:03:11Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 425,
+      "importance": 423.5,
       "commits": 419,
-      "commits90": 268,
+      "commits90": 267,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 114,
@@ -619,9 +619,9 @@
       "pushedAt": "2026-12-20T20:32:47Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 422,
+      "importance": 420.5,
       "commits": 408,
-      "commits90": 266,
+      "commits90": 265,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 114,
@@ -659,9 +659,9 @@
       "pushedAt": "2026-12-20T17:17:20Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 419,
+      "importance": 417.5,
       "commits": 419,
-      "commits90": 264,
+      "commits90": 263,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 115,
@@ -699,9 +699,9 @@
       "pushedAt": "2026-12-20T20:25:42Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 417.5,
+      "importance": 416,
       "commits": 369,
-      "commits90": 263,
+      "commits90": 262,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 113,
@@ -3675,7 +3675,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-21T05:38:29.004Z"
+    "checkedAt": "2026-12-21T06:15:54.248Z"
   },
   "v": 2,
   "featured": [
@@ -3787,7 +3787,7 @@
         "id": "recovery:ScreenPeek",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 237,
+        "ageMinutes": 275,
         "stage": "firefighter",
         "where": {
           "repo": "ScreenPeek",
@@ -3798,7 +3798,7 @@
         "id": "recovery:function-keyboard",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 251,
+        "ageMinutes": 288,
         "stage": "firefighter",
         "where": {
           "repo": "function-keyboard",
@@ -3809,7 +3809,7 @@
         "id": "recovery:Decks",
         "type": "recovery",
         "phase": "aftermath",
-        "ageMinutes": 1603,
+        "ageMinutes": 1641,
         "stage": "fade",
         "where": {
           "repo": "Decks",
@@ -3820,7 +3820,7 @@
         "id": "release:PDF-Viewer:v1.0.6",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 1043,
+        "ageMinutes": 1081,
         "stage": "afterglow",
         "where": {
           "anchor": "castle"
@@ -3830,7 +3830,7 @@
         "id": "release:Decks:v1.0.6",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 1602,
+        "ageMinutes": 1639,
         "stage": "afterglow",
         "where": {
           "anchor": "castle"
@@ -3840,7 +3840,7 @@
         "id": "release:read.me:v1.0.5",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 2468,
+        "ageMinutes": 2506,
         "stage": "afterglow",
         "where": {
           "anchor": "castle"
@@ -3849,8 +3849,8 @@
       {
         "id": "levelup:35",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 37,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3859,8 +3859,8 @@
       {
         "id": "quest:recover:2026-12-21",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 37,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3870,7 +3870,7 @@
         "id": "levelup:34",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1481,
+        "ageMinutes": 1518,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3880,7 +3880,7 @@
         "id": "levelup:33",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2196,
+        "ageMinutes": 2233,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3890,7 +3890,7 @@
         "id": "expansion:NearDrop",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 344,
+        "ageMinutes": 382,
         "stage": "foundation",
         "where": {
           "repo": "NearDrop"
@@ -3900,7 +3900,7 @@
         "id": "expansion:Decks",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 1709,
+        "ageMinutes": 1746,
         "stage": "builders",
         "where": {
           "repo": "Decks"
@@ -3910,7 +3910,7 @@
         "id": "expansion:PDF-Viewer",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 1730,
+        "ageMinutes": 1768,
         "stage": "builders",
         "where": {
           "repo": "PDF-Viewer"
@@ -3920,7 +3920,7 @@
         "id": "expansion:RealContact",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3599,
+        "ageMinutes": 3637,
         "stage": "builders",
         "where": {
           "repo": "RealContact"
@@ -3930,7 +3930,7 @@
         "id": "expansion:DummyContact",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3932,
+        "ageMinutes": 3969,
         "stage": "builders",
         "where": {
           "repo": "DummyContact"
@@ -3940,7 +3940,7 @@
         "id": "expansion:nexora-catalog-rehearsal",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 4739,
+        "ageMinutes": 4776,
         "stage": "construction",
         "where": {
           "repo": "nexora-catalog-rehearsal"
@@ -3950,7 +3950,7 @@
         "id": "expansion:EmailLift",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 4940,
+        "ageMinutes": 4978,
         "stage": "construction",
         "where": {
           "repo": "EmailLift"
@@ -3960,7 +3960,7 @@
         "id": "expansion:Testing-Lab",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 5438,
+        "ageMinutes": 5476,
         "stage": "construction",
         "where": {
           "repo": "Testing-Lab"
@@ -3970,7 +3970,7 @@
         "id": "expansion:nexora-capture",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 7332,
+        "ageMinutes": 7369,
         "stage": "construction",
         "where": {
           "repo": "nexora-capture"
@@ -3980,7 +3980,7 @@
         "id": "expansion:function-keyboard",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 7703,
+        "ageMinutes": 7740,
         "stage": "construction",
         "where": {
           "repo": "function-keyboard"
@@ -3990,7 +3990,7 @@
         "id": "expansion:read.me",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 7786,
+        "ageMinutes": 7824,
         "stage": "construction",
         "where": {
           "repo": "read.me"
@@ -4046,5 +4046,5 @@
       }
     ]
   },
-  "contentHash": "49c957e1055bbd09"
+  "contentHash": "d058d301fcb9798c"
 }
