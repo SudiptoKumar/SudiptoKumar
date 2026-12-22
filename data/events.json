@@ -2,6 +2,15 @@
   "version": 1,
   "events": [
     {
+      "id": "quest:recover:2026-12-22",
+      "type": "milestone",
+      "title": "QUEST COMPLETE",
+      "icon": "trophy",
+      "detail": "THE CI IS FIXED",
+      "at": "2026-12-22T07:00:04.817Z",
+      "until": "2026-12-24T07:00:04.817Z"
+    },
+    {
       "id": "levelup:35",
       "type": "milestone",
       "title": "MILESTONE UNLOCKED",

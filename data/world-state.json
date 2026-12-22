@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T00:33:58.740Z",
+  "generatedAt": "2026-12-22T07:00:04.817Z",
   "level": 35,
-  "xp": 31952,
+  "xp": 31962,
   "stars": 40,
-  "commits": 1715,
+  "commits": 1716,
   "issues": 0,
   "pullRequests": 269,
-  "workflowHealth": 95,
+  "workflowHealth": 96,
   "streak": 9,
   "activeRepositories": 33,
   "topLanguage": "TypeScript",
   "weather": "aurora",
   "weatherReason": "A release or milestone is being celebrated",
-  "timeOfDay": "dawn",
+  "timeOfDay": "day",
   "season": "winter",
   "meta": {
     "demo": false,
@@ -31,10 +31,10 @@
     "kingdomDay": 1249
   },
   "time": {
-    "iso": "2026-12-22T00:33:58.740Z",
+    "iso": "2026-12-22T07:00:04.817Z",
     "tz": "Asia/Dhaka",
-    "hour": 6.55,
-    "phase": "dawn",
+    "hour": 13,
+    "phase": "day",
     "season": "winter",
     "date": "2026-12-22"
   },
@@ -45,7 +45,7 @@
       "archetype": "paladin",
       "name": "PALADIN"
     },
-    "xpInto": 502,
+    "xpInto": 512,
     "xpNeed": 1800,
     "xpPct": 28,
     "xpNext": 33250,
@@ -54,7 +54,7 @@
     "sleeping": false,
     "stats": {
       "codePower": 90,
-      "reliability": 95,
+      "reliability": 96,
       "streak": 9,
       "reputation": 40
     },
@@ -62,7 +62,7 @@
       "current": 9,
       "longest": 22,
       "idleDays": 0,
-      "today": 2,
+      "today": 3,
       "yesterday": 178
     },
     "title": "ARCHITECT",
@@ -86,12 +86,12 @@
     ],
     "state": "working",
     "spot": "ci",
-    "status": "FIXING THE CI"
+    "status": "REPAIRING THE CI"
   },
   "totals": {
     "stars": 40,
     "forks": 0,
-    "commits": 1715,
+    "commits": 1716,
     "prs": 269,
     "mergedPrs": 262,
     "reviews": 0,
@@ -102,16 +102,14 @@
     "activeRepos": 33,
     "archivedRepos": 0,
     "followers": 2,
-    "yearContrib": 2249,
-    "workflowHealth": 95,
-    "failingRepos": [
-      "ScreenPeek"
-    ],
+    "yearContrib": 2250,
+    "workflowHealth": 96,
+    "failingRepos": [],
     "openPRs": 0,
-    "codeKb": 454379
+    "codeKb": 455381
   },
   "xpBreakdown": {
-    "base": 5628,
+    "base": 5638,
     "streakBonus": 494,
     "bonus": {
       "pullRequests": 4690,
@@ -125,17 +123,17 @@
   "quests": {
     "list": [
       {
-        "title": "FIX THE FAILING CI",
-        "progress": 95,
-        "target": 100,
-        "pct": 95,
-        "id": "recover:open",
+        "id": "recover:2026-12-21",
         "track": "recover",
+        "title": "THE CI IS FIXED",
         "icon": "flame",
-        "state": "ACTIVE",
+        "state": "COMPLETE",
+        "progress": 1,
+        "target": 1,
+        "pct": 100,
         "xp": 0,
-        "at": null,
-        "isNew": false
+        "at": "2026-12-21T05:38:29.004Z",
+        "isNew": true
       },
       {
         "id": "streak:30",
@@ -222,19 +220,6 @@
     ],
     "rows": [
       {
-        "title": "FIX THE FAILING CI",
-        "progress": 95,
-        "target": 100,
-        "pct": 95,
-        "id": "recover:open",
-        "track": "recover",
-        "icon": "flame",
-        "state": "ACTIVE",
-        "xp": 0,
-        "at": null,
-        "isNew": false
-      },
-      {
         "id": "streak:30",
         "track": "streak",
         "title": "HOLD A 30 DAY STREAK",
@@ -249,35 +234,50 @@
         "isNew": false
       },
       {
-        "id": "release:month",
-        "track": "release",
-        "title": "SHIP A RELEASE",
-        "icon": "rocket",
+        "id": "stars:50",
+        "track": "stars",
+        "title": "EARN 50 STARS",
+        "icon": "star",
+        "state": "ACTIVE",
+        "progress": 40,
+        "target": 50,
+        "pct": 80,
+        "xp": 100,
+        "unit": "STARS",
+        "at": null,
+        "isNew": false
+      },
+      {
+        "id": "recover:2026-12-21",
+        "track": "recover",
+        "title": "THE CI IS FIXED",
+        "icon": "flame",
         "state": "COMPLETE",
         "progress": 1,
         "target": 1,
         "pct": 100,
         "xp": 0,
-        "at": null,
+        "at": "2026-12-21T05:38:29.004Z",
         "isNew": true
       }
     ],
     "current": {
-      "title": "FIX THE FAILING CI",
-      "progress": 95,
-      "target": 100,
-      "pct": 95,
-      "id": "recover:open",
-      "track": "recover",
-      "icon": "flame",
+      "id": "streak:30",
+      "track": "streak",
+      "title": "HOLD A 30 DAY STREAK",
+      "icon": "wheat",
       "state": "ACTIVE",
-      "xp": 0,
+      "progress": 9,
+      "target": 30,
+      "pct": 30,
+      "xp": 80,
+      "unit": "DAYS",
       "at": null,
       "isNew": false
     },
     "counts": {
-      "active": 3,
-      "complete": 22
+      "active": 2,
+      "complete": 23
     },
     "xp": 200
   },
@@ -376,12 +376,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-21T15:16:32Z",
+      "pushedAt": "2026-12-22T00:34:12Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 636.5,
-      "commits": 409,
-      "commits90": 409,
+      "importance": 638,
+      "commits": 410,
+      "commits90": 410,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 81,
@@ -416,12 +416,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-21T22:30:21Z",
+      "pushedAt": "2026-12-22T06:24:24Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
-      "importance": 588.5,
-      "commits": 580,
-      "commits90": 377,
+      "importance": 590,
+      "commits": 581,
+      "commits90": 378,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 95,
@@ -456,11 +456,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-21T22:28:32Z",
+      "pushedAt": "2026-12-22T05:35:22Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T10:49:10Z",
       "importance": 503,
-      "commits": 356,
+      "commits": 357,
       "commits90": 320,
       "releases": 0,
       "recoveredAt": null,
@@ -496,12 +496,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-21T19:22:14Z",
+      "pushedAt": "2026-12-22T01:45:22Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T17:29:46Z",
-      "importance": 431.8,
-      "commits": 437,
-      "commits90": 273,
+      "importance": 433.4,
+      "commits": 438,
+      "commits90": 274,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 114,
@@ -539,9 +539,9 @@
       "pushedAt": "2026-12-21T23:40:20Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 428,
+      "importance": 426.5,
       "commits": 475,
-      "commits90": 270,
+      "commits90": 269,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 115,
@@ -579,12 +579,12 @@
       "pushedAt": "2026-12-21T23:36:36Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 423.5,
+      "importance": 422,
       "commits": 422,
-      "commits90": 267,
+      "commits90": 266,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 114,
+      "ageDays": 115,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -619,9 +619,9 @@
       "pushedAt": "2026-12-21T23:40:22Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 420.5,
+      "importance": 419,
       "commits": 411,
-      "commits90": 265,
+      "commits90": 264,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 115,
@@ -659,9 +659,9 @@
       "pushedAt": "2026-12-21T23:32:18Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 416,
+      "importance": 414.5,
       "commits": 372,
-      "commits90": 262,
+      "commits90": 261,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 114,
@@ -699,9 +699,9 @@
       "pushedAt": "2026-12-21T17:51:30Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 416,
+      "importance": 414.5,
       "commits": 421,
-      "commits90": 262,
+      "commits90": 261,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 116,
@@ -779,9 +779,9 @@
       "pushedAt": "2026-12-21T20:05:56Z",
       "pushedDays": 0,
       "createdAt": "2026-09-21T10:44:06Z",
-      "importance": 341.5,
+      "importance": 340,
       "commits": 247,
-      "commits90": 217,
+      "commits90": 216,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 91,
@@ -812,10 +812,10 @@
       "language": "TypeScript",
       "color": "#3178c6",
       "archetype": "house",
-      "state": "failing",
-      "workflow": "failing",
+      "state": "building",
+      "workflow": "recovered",
       "recovered": true,
-      "lastFailAt": "2026-12-21T23:52:48Z",
+      "lastFailAt": null,
       "pushedAt": "2026-12-20T07:56:36Z",
       "pushedDays": 1,
       "createdAt": "2026-11-10T09:12:34Z",
@@ -823,13 +823,13 @@
       "commits": 172,
       "commits90": 172,
       "releases": 0,
-      "recoveredAt": "2026-12-21T21:42:26Z",
+      "recoveredAt": "2026-12-22T04:38:36Z",
       "ageDays": 41,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
-        "score": 52,
-        "toNext": 20,
+        "score": 67,
+        "toNext": 5,
         "capped": null,
         "parts": {
           "activity": 30,
@@ -899,9 +899,9 @@
       "pushedAt": "2026-12-21T20:09:59Z",
       "pushedDays": 0,
       "createdAt": "2026-09-22T15:26:48Z",
-      "importance": 140.2,
+      "importance": 138.7,
       "commits": 96,
-      "commits90": 82,
+      "commits90": 81,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 90,
@@ -1017,7 +1017,7 @@
       "recovered": true,
       "lastFailAt": null,
       "pushedAt": "2026-12-21T01:23:10Z",
-      "pushedDays": 0,
+      "pushedDays": 1,
       "createdAt": "2026-12-15T21:15:32Z",
       "importance": 108,
       "commits": 62,
@@ -1136,12 +1136,12 @@
       "workflow": "none",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-21T01:10:37Z",
+      "pushedAt": "2026-12-22T03:52:58Z",
       "pushedDays": 0,
       "createdAt": "2026-12-20T23:54:08Z",
-      "importance": 75.2,
-      "commits": 46,
-      "commits90": 46,
+      "importance": 76.7,
+      "commits": 47,
+      "commits90": 47,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 1,
@@ -1464,7 +1464,7 @@
       "commits90": 18,
       "releases": 7,
       "recoveredAt": null,
-      "ageDays": 1,
+      "ageDays": 2,
       "evolution": {
         "level": 2,
         "name": "FRAME",
@@ -1614,17 +1614,17 @@
       "archetype": "house",
       "state": "building",
       "workflow": "recovered",
-      "recovered": true,
+      "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-20T02:56:31Z",
-      "pushedDays": 1,
+      "pushedDays": 2,
       "createdAt": "2026-12-20T01:09:28Z",
       "importance": 25.2,
       "commits": 12,
       "commits90": 12,
       "releases": 7,
-      "recoveredAt": "2026-12-20T02:55:19Z",
-      "ageDays": 1,
+      "recoveredAt": null,
+      "ageDays": 2,
       "evolution": {
         "level": 2,
         "name": "FRAME",
@@ -1664,7 +1664,7 @@
       "commits90": 6,
       "releases": 1,
       "recoveredAt": null,
-      "ageDays": 5,
+      "ageDays": 6,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -2492,7 +2492,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 2,
+      "count": 3,
       "gold": 1
     }
   ],
@@ -2686,13 +2686,13 @@
   "events": {
     "active": [
       {
-        "id": "emergency:ScreenPeek",
-        "type": "emergency",
-        "title": "WORKFLOW EMERGENCY",
-        "icon": "flame",
+        "id": "recovery:ScreenPeek",
+        "type": "recovery",
+        "title": "WORKFLOW RECOVERED",
+        "icon": "check",
         "detail": "ScreenPeek",
-        "at": "2026-12-21T23:52:48Z",
-        "until": "2026-12-22T01:33:58.740Z"
+        "at": "2026-12-22T04:38:36Z",
+        "until": "2026-12-24T04:38:36.000Z"
       },
       {
         "id": "recovery:function-keyboard",
@@ -2704,15 +2704,6 @@
         "until": "2026-12-23T01:27:40.000Z"
       },
       {
-        "id": "recovery:Decks",
-        "type": "recovery",
-        "title": "WORKFLOW RECOVERED",
-        "icon": "check",
-        "detail": "Decks",
-        "at": "2026-12-20T02:55:19Z",
-        "until": "2026-12-22T02:55:19.000Z"
-      },
-      {
         "id": "release:PDF-Viewer:v1.0.6",
         "type": "release",
         "title": "RELEASE DAY",
@@ -2722,13 +2713,13 @@
         "until": "2026-12-22T12:15:22.000Z"
       },
       {
-        "id": "release:Decks:v1.0.6",
-        "type": "release",
-        "title": "RELEASE DAY",
-        "icon": "rocket",
-        "detail": "Decks v1.0.6",
-        "at": "2026-12-20T02:56:31Z",
-        "until": "2026-12-22T02:56:31.000Z"
+        "id": "quest:recover:2026-12-22",
+        "type": "milestone",
+        "title": "QUEST COMPLETE",
+        "icon": "trophy",
+        "detail": "THE CI IS FIXED",
+        "at": "2026-12-22T07:00:04.817Z",
+        "until": "2026-12-24T07:00:04.817Z"
       },
       {
         "id": "levelup:35",
@@ -2747,15 +2738,6 @@
         "detail": "THE CI IS FIXED",
         "at": "2026-12-21T05:38:29.004Z",
         "until": "2026-12-23T05:38:29.004Z"
-      },
-      {
-        "id": "levelup:34",
-        "type": "milestone",
-        "title": "MILESTONE UNLOCKED",
-        "icon": "trophy",
-        "detail": "LEVEL 34",
-        "at": "2026-12-20T04:57:51.032Z",
-        "until": "2026-12-22T04:57:51.032Z"
       },
       {
         "id": "expansion:NearDrop",
@@ -2877,13 +2859,22 @@
         "until": "2026-12-24T04:00:00.000Z"
       },
       {
-        "id": "emergency:ScreenPeek",
-        "type": "emergency",
-        "title": "WORKFLOW EMERGENCY",
-        "icon": "flame",
+        "id": "quest:recover:2026-12-22",
+        "type": "milestone",
+        "title": "QUEST COMPLETE",
+        "icon": "trophy",
+        "detail": "THE CI IS FIXED",
+        "at": "2026-12-22T07:00:04.817Z",
+        "until": "2026-12-24T07:00:04.817Z"
+      },
+      {
+        "id": "recovery:ScreenPeek",
+        "type": "recovery",
+        "title": "WORKFLOW RECOVERED",
+        "icon": "check",
         "detail": "ScreenPeek",
-        "at": "2026-12-21T23:52:48Z",
-        "until": "2026-12-22T01:33:58.740Z"
+        "at": "2026-12-22T04:38:36Z",
+        "until": "2026-12-24T04:38:36.000Z"
       },
       {
         "id": "quest:recover:2026-12-21",
@@ -2911,15 +2902,6 @@
         "detail": "function-keyboard",
         "at": "2026-12-21T01:27:40Z",
         "until": "2026-12-23T01:27:40.000Z"
-      },
-      {
-        "id": "expansion:NearDrop",
-        "type": "expansion",
-        "title": "KINGDOM EXPANSION",
-        "icon": "crown",
-        "detail": "NearDrop",
-        "at": "2026-12-20T23:54:08Z",
-        "until": "2026-12-27T23:54:08.000Z"
       }
     ]
   },
@@ -3637,9 +3619,9 @@
       {
         "d": "2026-12-22",
         "l": 35,
-        "x": 31952,
+        "x": 31962,
         "s": 40,
-        "c": 1715,
+        "c": 1716,
         "p": 2070
       }
     ]
@@ -3657,7 +3639,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-22T00:33:58.740Z"
+    "checkedAt": "2026-12-22T07:00:04.817Z"
   },
   "v": 2,
   "featured": [
@@ -3672,27 +3654,27 @@
     "parts": {
       "progress": 27.5,
       "consistency": 6,
-      "reliability": 19,
+      "reliability": 19.2,
       "reach": 10,
       "vitality": 15,
       "gate": 0
     }
   },
   "scene": {
-    "mode": "DANGER",
+    "mode": "RECOVERY",
     "modes": [
-      "DANGER",
+      "RECOVERY",
       "CELEBRATION",
       "HARVEST",
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 5,
+    "frame": 3,
     "hero": {
       "state": "working",
       "spot": "ci",
-      "why": "emergency",
-      "label": "FIXING THE CI",
+      "why": "recovery",
+      "label": "REPAIRING THE CI",
       "umbrella": false
     },
     "npcs": {
@@ -3707,18 +3689,16 @@
       "villager": 8
     },
     "light": {
-      "phase": "dawn",
-      "windows": true,
-      "torches": true,
+      "phase": "day",
+      "windows": false,
+      "torches": false,
       "moon": false,
-      "accent": "danger",
-      "danger": [
-        "ScreenPeek"
-      ],
+      "accent": "repair",
+      "danger": [],
       "gate": false,
       "repair": [
-        "function-keyboard",
-        "Decks"
+        "ScreenPeek",
+        "function-keyboard"
       ],
       "gold": true
     },
@@ -3727,7 +3707,7 @@
       "rain": 0,
       "lightning": false,
       "snow": true,
-      "aurora": 0.6,
+      "aurora": 0,
       "sunrise": false,
       "wet": false,
       "frozen": true,
@@ -3741,10 +3721,9 @@
       "farmersIn": false
     },
     "stages": {
-      "fail": {
-        "ScreenPeek": "warning"
-      },
+      "fail": {},
       "repair": {
+        "ScreenPeek": "firefighter",
         "function-keyboard": "fade"
       },
       "build": {
@@ -3766,11 +3745,11 @@
     },
     "phases": [
       {
-        "id": "emergency:ScreenPeek",
-        "type": "emergency",
+        "id": "recovery:ScreenPeek",
+        "type": "recovery",
         "phase": "start",
-        "ageMinutes": 41,
-        "stage": "warning",
+        "ageMinutes": 141,
+        "stage": "firefighter",
         "where": {
           "repo": "ScreenPeek",
           "anchor": "ci"
@@ -3780,7 +3759,7 @@
         "id": "recovery:function-keyboard",
         "type": "recovery",
         "phase": "aftermath",
-        "ageMinutes": 1386,
+        "ageMinutes": 1772,
         "stage": "fade",
         "where": {
           "repo": "function-keyboard",
@@ -3791,27 +3770,27 @@
         "id": "release:PDF-Viewer:v1.0.6",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 2179,
+        "ageMinutes": 2565,
         "stage": "afterglow",
         "where": {
           "anchor": "castle"
         }
       },
       {
-        "id": "release:Decks:v1.0.6",
-        "type": "release",
-        "phase": "aftermath",
-        "ageMinutes": 2737,
-        "stage": "afterglow",
+        "id": "quest:recover:2026-12-22",
+        "type": "milestone",
+        "phase": "start",
+        "ageMinutes": 0,
+        "stage": null,
         "where": {
-          "anchor": "castle"
+          "anchor": "ci"
         }
       },
       {
         "id": "levelup:35",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1135,
+        "ageMinutes": 1522,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3821,27 +3800,17 @@
         "id": "quest:recover:2026-12-21",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1135,
+        "ageMinutes": 1522,
         "stage": null,
         "where": {
           "anchor": "ci"
         }
       },
       {
-        "id": "levelup:34",
-        "type": "milestone",
-        "phase": "aftermath",
-        "ageMinutes": 2616,
-        "stage": null,
-        "where": {
-          "anchor": "castle"
-        }
-      },
-      {
         "id": "expansion:NearDrop",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 1480,
+        "ageMinutes": 1866,
         "stage": "builders",
         "where": {
           "repo": "NearDrop"
@@ -3851,7 +3820,7 @@
         "id": "expansion:Decks",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2845,
+        "ageMinutes": 3231,
         "stage": "builders",
         "where": {
           "repo": "Decks"
@@ -3861,7 +3830,7 @@
         "id": "expansion:PDF-Viewer",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 2866,
+        "ageMinutes": 3252,
         "stage": "builders",
         "where": {
           "repo": "PDF-Viewer"
@@ -3871,7 +3840,7 @@
         "id": "expansion:RealContact",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 4735,
+        "ageMinutes": 5121,
         "stage": "construction",
         "where": {
           "repo": "RealContact"
@@ -3881,7 +3850,7 @@
         "id": "expansion:DummyContact",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 5067,
+        "ageMinutes": 5453,
         "stage": "construction",
         "where": {
           "repo": "DummyContact"
@@ -3891,7 +3860,7 @@
         "id": "expansion:nexora-catalog-rehearsal",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 5874,
+        "ageMinutes": 6260,
         "stage": "construction",
         "where": {
           "repo": "nexora-catalog-rehearsal"
@@ -3901,7 +3870,7 @@
         "id": "expansion:EmailLift",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 6076,
+        "ageMinutes": 6462,
         "stage": "construction",
         "where": {
           "repo": "EmailLift"
@@ -3911,7 +3880,7 @@
         "id": "expansion:Testing-Lab",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 6574,
+        "ageMinutes": 6960,
         "stage": "construction",
         "where": {
           "repo": "Testing-Lab"
@@ -3921,7 +3890,7 @@
         "id": "expansion:nexora-capture",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 8467,
+        "ageMinutes": 8853,
         "stage": "construction",
         "where": {
           "repo": "nexora-capture"
@@ -3931,7 +3900,7 @@
         "id": "expansion:function-keyboard",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 8838,
+        "ageMinutes": 9225,
         "stage": "construction",
         "where": {
           "repo": "function-keyboard"
@@ -3941,7 +3910,7 @@
         "id": "expansion:read.me",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 8922,
+        "ageMinutes": 9308,
         "stage": "construction",
         "where": {
           "repo": "read.me"
@@ -3959,9 +3928,6 @@
       }
     ],
     "fx": [
-      "alarm",
-      "smoke",
-      "fire",
       "firefighter",
       "repair",
       "sparkles",
@@ -3974,18 +3940,12 @@
       "confettiGround"
     ],
     "labels": {
-      "ci": true,
+      "ci": false,
       "issues": 0,
       "raid": false,
-      "event": "emergency"
+      "event": null
     },
     "hud": [
-      {
-        "kind": "ALERT",
-        "text": "SCREENPEEK CI DOWN",
-        "icon": "flame",
-        "tone": "danger"
-      },
       {
         "kind": "REPAIR",
         "text": "CI IS FIXED",
@@ -3997,8 +3957,14 @@
         "text": "PDF-VIEWER V1.0.6",
         "icon": "rocket",
         "tone": "gold"
+      },
+      {
+        "kind": "QUEST",
+        "text": "THE CI IS FIXED",
+        "icon": "trophy",
+        "tone": "gold"
       }
     ]
   },
-  "contentHash": "774cd23205371fa1"
+  "contentHash": "47954bad56b877f3"
 }
