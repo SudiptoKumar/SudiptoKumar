@@ -2,6 +2,15 @@
   "version": 1,
   "events": [
     {
+      "id": "quest:recover:2026-12-23",
+      "type": "milestone",
+      "title": "QUEST COMPLETE",
+      "icon": "trophy",
+      "detail": "THE CI IS FIXED",
+      "at": "2026-12-23T05:58:54.252Z",
+      "until": "2026-12-25T05:58:54.252Z"
+    },
+    {
       "id": "quest:recover:2026-12-22",
       "type": "milestone",
       "title": "QUEST COMPLETE",
