@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T05:58:54.252Z",
+  "generatedAt": "2026-12-23T06:30:06.959Z",
   "level": 35,
   "xp": 32672,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1250
   },
   "time": {
-    "iso": "2026-12-23T05:58:54.252Z",
+    "iso": "2026-12-23T06:30:06.959Z",
     "tz": "Asia/Dhaka",
-    "hour": 11.97,
+    "hour": 12.5,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-23"
@@ -350,12 +350,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-22T23:04:49Z",
+      "pushedAt": "2026-12-23T05:59:09Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 642.5,
-      "commits": 413,
-      "commits90": 413,
+      "importance": 644,
+      "commits": 414,
+      "commits90": 414,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 82,
@@ -393,9 +393,9 @@
       "pushedAt": "2026-12-23T05:43:43Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
-      "importance": 582.5,
+      "importance": 579.5,
       "commits": 584,
-      "commits90": 373,
+      "commits90": 371,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 96,
@@ -496,46 +496,6 @@
       }
     },
     {
-      "name": "EntertainmentNewsBot",
-      "url": "https://github.com/SudiptoKumar/EntertainmentNewsBot",
-      "description": "Entertainment News 🗞️",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-22T21:25:49Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 422,
-      "commits": 425,
-      "commits90": 266,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 116,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 75,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 6,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
       "name": "TelegramForwarder",
       "url": "https://github.com/SudiptoKumar/TelegramForwarder",
       "description": "Post pass though the channel",
@@ -576,6 +536,46 @@
       }
     },
     {
+      "name": "EntertainmentNewsBot",
+      "url": "https://github.com/SudiptoKumar/EntertainmentNewsBot",
+      "description": "Entertainment News 🗞️",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-22T21:25:49Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-29T04:24:35Z",
+      "importance": 420.5,
+      "commits": 425,
+      "commits90": 265,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 116,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 75,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 6,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
       "name": "TheTechNewsroomBot",
       "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
       "description": "Tech News 🗞️",
@@ -593,9 +593,9 @@
       "pushedAt": "2026-12-22T21:39:14Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 419,
+      "importance": 417.5,
       "commits": 414,
-      "commits90": 264,
+      "commits90": 263,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 116,
@@ -633,9 +633,9 @@
       "pushedAt": "2026-12-22T21:37:25Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 414.5,
+      "importance": 413,
       "commits": 375,
-      "commits90": 261,
+      "commits90": 260,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 115,
@@ -673,9 +673,9 @@
       "pushedAt": "2026-12-22T21:43:03Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 411.5,
+      "importance": 410,
       "commits": 424,
-      "commits90": 259,
+      "commits90": 258,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 117,
@@ -3576,13 +3576,13 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-23T05:58:54.252Z"
+    "checkedAt": "2026-12-23T06:30:06.959Z"
   },
   "v": 2,
   "featured": [
     "GamingNewsroomBot",
-    "EntertainmentNewsBot",
     "TelegramForwarder",
+    "EntertainmentNewsBot",
     "DocFlow",
     "function-keyboard"
   ],
@@ -3682,7 +3682,7 @@
         "id": "recovery:ScreenPeek",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 124,
+        "ageMinutes": 155,
         "stage": "firefighter",
         "where": {
           "repo": "ScreenPeek",
@@ -3693,7 +3693,7 @@
         "id": "recovery:EmailLift",
         "type": "recovery",
         "phase": "peak",
-        "ageMinutes": 984,
+        "ageMinutes": 1015,
         "stage": "repair",
         "where": {
           "repo": "EmailLift",
@@ -3703,8 +3703,8 @@
       {
         "id": "quest:recover:2026-12-23",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 31,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3714,7 +3714,7 @@
         "id": "quest:recover:2026-12-22",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1379,
+        "ageMinutes": 1410,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3724,7 +3724,7 @@
         "id": "expansion:NearDrop",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3245,
+        "ageMinutes": 3276,
         "stage": "builders",
         "where": {
           "repo": "NearDrop"
@@ -3734,7 +3734,7 @@
         "id": "expansion:Decks",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 4609,
+        "ageMinutes": 4641,
         "stage": "construction",
         "where": {
           "repo": "Decks"
@@ -3744,7 +3744,7 @@
         "id": "expansion:PDF-Viewer",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 4631,
+        "ageMinutes": 4662,
         "stage": "construction",
         "where": {
           "repo": "PDF-Viewer"
@@ -3754,7 +3754,7 @@
         "id": "expansion:RealContact",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 6500,
+        "ageMinutes": 6531,
         "stage": "construction",
         "where": {
           "repo": "RealContact"
@@ -3764,7 +3764,7 @@
         "id": "expansion:DummyContact",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 6832,
+        "ageMinutes": 6863,
         "stage": "construction",
         "where": {
           "repo": "DummyContact"
@@ -3774,7 +3774,7 @@
         "id": "expansion:nexora-catalog-rehearsal",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 7639,
+        "ageMinutes": 7670,
         "stage": "construction",
         "where": {
           "repo": "nexora-catalog-rehearsal"
@@ -3784,7 +3784,7 @@
         "id": "expansion:EmailLift",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 7841,
+        "ageMinutes": 7872,
         "stage": "construction",
         "where": {
           "repo": "EmailLift"
@@ -3794,7 +3794,7 @@
         "id": "expansion:Testing-Lab",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 8339,
+        "ageMinutes": 8370,
         "stage": "construction",
         "where": {
           "repo": "Testing-Lab"
@@ -3847,5 +3847,5 @@
       }
     ]
   },
-  "contentHash": "f826173aa3412704"
+  "contentHash": "91f3fcf63e32a2ec"
 }
