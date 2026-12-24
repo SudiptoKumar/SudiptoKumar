@@ -2,6 +2,15 @@
   "version": 1,
   "events": [
     {
+      "id": "levelup:36",
+      "type": "milestone",
+      "title": "MILESTONE UNLOCKED",
+      "icon": "trophy",
+      "detail": "LEVEL 36",
+      "at": "2026-12-24T22:52:30.201Z",
+      "until": "2026-12-26T22:52:30.201Z"
+    },
+    {
       "id": "quest:recover:2026-12-23",
       "type": "milestone",
       "title": "QUEST COMPLETE",
