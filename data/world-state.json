@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T05:58:06.694Z",
+  "generatedAt": "2026-12-25T06:55:26.349Z",
   "level": 36,
   "xp": 33369,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1252
   },
   "time": {
-    "iso": "2026-12-25T05:58:06.694Z",
+    "iso": "2026-12-25T06:55:26.349Z",
     "tz": "Asia/Dhaka",
-    "hour": 11.97,
+    "hour": 12.92,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-25"
@@ -123,19 +123,6 @@
   "quests": {
     "list": [
       {
-        "id": "recover:2026-12-23",
-        "track": "recover",
-        "title": "THE CI IS FIXED",
-        "icon": "flame",
-        "state": "COMPLETE",
-        "progress": 1,
-        "target": 1,
-        "pct": 100,
-        "xp": 0,
-        "at": "2026-12-23T05:58:54.252Z",
-        "isNew": true
-      },
-      {
         "id": "streak:30",
         "track": "streak",
         "title": "HOLD A 30 DAY STREAK",
@@ -222,17 +209,18 @@
         "isNew": false
       },
       {
-        "id": "recover:2026-12-23",
-        "track": "recover",
-        "title": "THE CI IS FIXED",
-        "icon": "flame",
-        "state": "COMPLETE",
-        "progress": 1,
-        "target": 1,
-        "pct": 100,
-        "xp": 0,
-        "at": "2026-12-23T05:58:54.252Z",
-        "isNew": true
+        "id": "streak:60",
+        "track": "streak",
+        "title": "HOLD A 60 DAY STREAK",
+        "icon": "wheat",
+        "state": "LOCKED",
+        "progress": 0,
+        "target": 60,
+        "pct": 0,
+        "xp": 100,
+        "unit": "DAYS",
+        "at": null,
+        "isNew": false
       }
     ],
     "current": {
@@ -350,12 +338,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-24T22:52:44Z",
+      "pushedAt": "2026-12-25T05:58:22Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 654.5,
-      "commits": 421,
-      "commits90": 421,
+      "importance": 656,
+      "commits": 422,
+      "commits90": 422,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 84,
@@ -513,9 +501,9 @@
       "pushedAt": "2026-12-24T21:09:31Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 419,
+      "importance": 417.5,
       "commits": 431,
-      "commits90": 264,
+      "commits90": 263,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 118,
@@ -616,46 +604,6 @@
       }
     },
     {
-      "name": "BusinessNewsBot",
-      "url": "https://github.com/SudiptoKumar/BusinessNewsBot",
-      "description": "Business News 🗞️",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-24T21:17:21Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 410,
-      "commits": 430,
-      "commits90": 258,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 119,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 75,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 6,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
       "name": "ScienceNewsroomBot",
       "url": "https://github.com/SudiptoKumar/ScienceNewsroomBot",
       "description": "Science News 🗞️",
@@ -679,6 +627,46 @@
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 117,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 75,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 6,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
+      "name": "BusinessNewsBot",
+      "url": "https://github.com/SudiptoKumar/BusinessNewsBot",
+      "description": "Business News 🗞️",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-24T21:17:21Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-27T10:01:41Z",
+      "importance": 408.5,
+      "commits": 430,
+      "commits90": 257,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 119,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -753,9 +741,9 @@
       "pushedAt": "2026-12-24T17:35:24Z",
       "pushedDays": 0,
       "createdAt": "2026-09-21T10:44:06Z",
-      "importance": 328,
+      "importance": 326.5,
       "commits": 253,
-      "commits90": 208,
+      "commits90": 207,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 94,
@@ -1122,7 +1110,7 @@
       "evolution": {
         "level": 3,
         "name": "BUILDING",
-        "score": 62,
+        "score": 63,
         "toNext": 0,
         "capped": "age",
         "parts": {
@@ -2690,15 +2678,6 @@
         "until": "2026-12-26T22:52:30.201Z"
       },
       {
-        "id": "quest:recover:2026-12-23",
-        "type": "milestone",
-        "title": "QUEST COMPLETE",
-        "icon": "trophy",
-        "detail": "THE CI IS FIXED",
-        "at": "2026-12-23T05:58:54.252Z",
-        "until": "2026-12-25T05:58:54.252Z"
-      },
-      {
         "id": "expansion:NearDrop",
         "type": "expansion",
         "title": "KINGDOM EXPANSION",
@@ -3568,7 +3547,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-25T05:58:06.694Z"
+    "checkedAt": "2026-12-25T06:55:26.349Z"
   },
   "v": 2,
   "featured": [
@@ -3598,7 +3577,7 @@
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 3,
+    "frame": 1,
     "hero": {
       "state": "working",
       "spot": "ci",
@@ -3671,7 +3650,7 @@
         "id": "recovery:ScreenPeek",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 198,
+        "ageMinutes": 255,
         "stage": "firefighter",
         "where": {
           "repo": "ScreenPeek",
@@ -3682,7 +3661,7 @@
         "id": "recovery:EmailLift",
         "type": "recovery",
         "phase": "aftermath",
-        "ageMinutes": 2049,
+        "ageMinutes": 2106,
         "stage": "fade",
         "where": {
           "repo": "EmailLift",
@@ -3693,27 +3672,17 @@
         "id": "levelup:36",
         "type": "milestone",
         "phase": "peak",
-        "ageMinutes": 426,
+        "ageMinutes": 483,
         "stage": null,
         "where": {
           "anchor": "castle"
         }
       },
       {
-        "id": "quest:recover:2026-12-23",
-        "type": "milestone",
-        "phase": "aftermath",
-        "ageMinutes": 2879,
-        "stage": null,
-        "where": {
-          "anchor": "ci"
-        }
-      },
-      {
         "id": "expansion:NearDrop",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 6124,
+        "ageMinutes": 6181,
         "stage": "construction",
         "where": {
           "repo": "NearDrop"
@@ -3723,7 +3692,7 @@
         "id": "expansion:Decks",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 7489,
+        "ageMinutes": 7546,
         "stage": "construction",
         "where": {
           "repo": "Decks"
@@ -3733,7 +3702,7 @@
         "id": "expansion:PDF-Viewer",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 7510,
+        "ageMinutes": 7567,
         "stage": "construction",
         "where": {
           "repo": "PDF-Viewer"
@@ -3743,7 +3712,7 @@
         "id": "expansion:RealContact",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 9379,
+        "ageMinutes": 9436,
         "stage": "construction",
         "where": {
           "repo": "RealContact"
@@ -3753,7 +3722,7 @@
         "id": "expansion:DummyContact",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 9711,
+        "ageMinutes": 9768,
         "stage": "construction",
         "where": {
           "repo": "DummyContact"
@@ -3806,5 +3775,5 @@
       }
     ]
   },
-  "contentHash": "c5001153a90411ea"
+  "contentHash": "5e1075f7df0439d1"
 }
