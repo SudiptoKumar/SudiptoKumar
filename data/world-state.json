@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T13:00:03.955Z",
+  "generatedAt": "2026-12-26T21:48:19.860Z",
   "level": 36,
-  "xp": 33476,
+  "xp": 33676,
   "stars": 40,
-  "commits": 1828,
+  "commits": 1854,
   "issues": 0,
   "pullRequests": 285,
   "workflowHealth": 98,
   "streak": 13,
-  "activeRepositories": 33,
+  "activeRepositories": 34,
   "topLanguage": "TypeScript",
   "weather": "aurora",
   "weatherReason": "A release or milestone is being celebrated",
@@ -28,15 +28,15 @@
     "createdAt": "2023-07-22T03:36:18Z",
     "followers": 2,
     "following": 0,
-    "kingdomDay": 1253
+    "kingdomDay": 1254
   },
   "time": {
-    "iso": "2026-12-26T13:00:03.955Z",
+    "iso": "2026-12-26T21:48:19.860Z",
     "tz": "Asia/Dhaka",
-    "hour": 19,
+    "hour": 3.8,
     "phase": "night",
     "season": "winter",
-    "date": "2026-12-26"
+    "date": "2026-12-27"
   },
   "hero": {
     "class": {
@@ -45,12 +45,12 @@
       "archetype": "paladin",
       "name": "PALADIN"
     },
-    "xpInto": 226,
+    "xpInto": 426,
     "xpNeed": 1850,
-    "xpPct": 12,
+    "xpPct": 23,
     "xpNext": 35100,
     "activity": "high",
-    "position": "castle",
+    "position": "plaza",
     "sleeping": false,
     "stats": {
       "codePower": 96,
@@ -62,7 +62,7 @@
       "current": 13,
       "longest": 22,
       "idleDays": 0,
-      "today": 23,
+      "today": 50,
       "yesterday": 10
     },
     "title": "ARCHITECT",
@@ -91,22 +91,22 @@
   "totals": {
     "stars": 40,
     "forks": 0,
-    "commits": 1828,
+    "commits": 1854,
     "prs": 285,
     "mergedPrs": 278,
     "reviews": 0,
     "issuesOpen": 0,
     "issuesClosed": 4,
-    "releases": 44,
-    "repos": 33,
-    "activeRepos": 33,
+    "releases": 45,
+    "repos": 34,
+    "activeRepos": 34,
     "archivedRepos": 0,
     "followers": 2,
-    "yearContrib": 2410,
+    "yearContrib": 2437,
     "workflowHealth": 98,
     "failingRepos": [],
     "openPRs": 0,
-    "codeKb": 459721
+    "codeKb": 473976
   },
   "xpBreakdown": {
     "base": 6026,
@@ -115,8 +115,8 @@
       "pullRequests": 4850,
       "mergedPullRequests": 9560,
       "issuesClosed": 100,
-      "releases": 5900,
-      "repositories": 6300
+      "releases": 6000,
+      "repositories": 6400
     },
     "quests": 200
   },
@@ -149,6 +149,32 @@
         "unit": "DAYS",
         "at": null,
         "isNew": false
+      },
+      {
+        "id": "release:month",
+        "track": "release",
+        "title": "SHIP A RELEASE",
+        "icon": "rocket",
+        "state": "COMPLETE",
+        "progress": 1,
+        "target": 1,
+        "pct": 100,
+        "xp": 0,
+        "at": null,
+        "isNew": true
+      },
+      {
+        "id": "build:month",
+        "track": "build",
+        "title": "START A NEW PROJECT",
+        "icon": "hammer",
+        "state": "COMPLETE",
+        "progress": 1,
+        "target": 1,
+        "pct": 100,
+        "xp": 0,
+        "at": null,
+        "isNew": true
       },
       {
         "id": "stars:50",
@@ -209,18 +235,17 @@
         "isNew": false
       },
       {
-        "id": "streak:60",
-        "track": "streak",
-        "title": "HOLD A 60 DAY STREAK",
-        "icon": "wheat",
-        "state": "LOCKED",
-        "progress": 0,
-        "target": 60,
-        "pct": 0,
-        "xp": 100,
-        "unit": "DAYS",
+        "id": "release:month",
+        "track": "release",
+        "title": "SHIP A RELEASE",
+        "icon": "rocket",
+        "state": "COMPLETE",
+        "progress": 1,
+        "target": 1,
+        "pct": 100,
+        "xp": 0,
         "at": null,
-        "isNew": false
+        "isNew": true
       }
     ],
     "current": {
@@ -244,7 +269,7 @@
     "xp": 200
   },
   "population": {
-    "total": 2120,
+    "total": 2149,
     "npcs": 18,
     "houses": 12
   },
@@ -268,7 +293,7 @@
     },
     {
       "name": "JavaScript",
-      "pct": 23,
+      "pct": 22,
       "color": "#f1e05a"
     },
     {
@@ -278,12 +303,12 @@
     },
     {
       "name": "Kotlin",
-      "pct": 18,
+      "pct": 17,
       "color": "#A97BFF"
     },
     {
       "name": "Java",
-      "pct": 2,
+      "pct": 3,
       "color": "#b07219"
     },
     {
@@ -338,15 +363,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T06:37:11Z",
+      "pushedAt": "2026-12-26T13:00:17Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 663.5,
-      "commits": 427,
-      "commits90": 427,
+      "importance": 665,
+      "commits": 428,
+      "commits90": 428,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 85,
+      "ageDays": 86,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -378,15 +403,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T09:41:30Z",
+      "pushedAt": "2026-12-26T21:40:39Z",
       "pushedDays": 0,
       "createdAt": "2026-09-17T18:58:59Z",
-      "importance": 482,
-      "commits": 594,
-      "commits90": 306,
+      "importance": 485,
+      "commits": 596,
+      "commits90": 308,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 99,
+      "ageDays": 100,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -418,11 +443,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T09:29:42Z",
+      "pushedAt": "2026-12-26T21:27:37Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T10:49:10Z",
       "importance": 480.5,
-      "commits": 370,
+      "commits": 372,
       "commits90": 305,
       "releases": 0,
       "recoveredAt": null,
@@ -458,11 +483,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T07:03:25Z",
+      "pushedAt": "2026-12-26T19:18:49Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
       "importance": 417.5,
-      "commits": 435,
+      "commits": 437,
       "commits90": 263,
       "releases": 0,
       "recoveredAt": null,
@@ -498,52 +523,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T08:56:03Z",
+      "pushedAt": "2026-12-26T20:16:43Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T17:29:46Z",
-      "importance": 415.6,
-      "commits": 451,
+      "importance": 415.7,
+      "commits": 453,
       "commits90": 262,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 118,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 75,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 6,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
-      "name": "GamingNewsroomBot",
-      "url": "https://github.com/SudiptoKumar/GamingNewsroomBot",
-      "description": "Gaming News 🎮",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-26T07:00:12Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 413,
-      "commits": 487,
-      "commits90": 260,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 119,
@@ -578,15 +563,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T06:59:46Z",
+      "pushedAt": "2026-12-26T18:49:02Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 413,
-      "commits": 424,
-      "commits90": 260,
+      "importance": 414.5,
+      "commits": 426,
+      "commits90": 261,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 119,
+      "ageDays": 120,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -618,11 +603,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T07:12:07Z",
+      "pushedAt": "2026-12-26T19:22:16Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
       "importance": 410,
-      "commits": 434,
+      "commits": 436,
       "commits90": 258,
       "releases": 0,
       "recoveredAt": null,
@@ -658,15 +643,55 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T07:12:01Z",
+      "pushedAt": "2026-12-26T18:44:50Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 408.5,
-      "commits": 385,
-      "commits90": 257,
+      "importance": 410,
+      "commits": 387,
+      "commits90": 258,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 118,
+      "ageDays": 119,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 75,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 6,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
+      "name": "GamingNewsroomBot",
+      "url": "https://github.com/SudiptoKumar/GamingNewsroomBot",
+      "description": "Gaming News 🎮",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-26T19:17:47Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-28T14:21:15Z",
+      "importance": 393.5,
+      "commits": 489,
+      "commits90": 247,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 120,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -698,15 +723,15 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T08:36:52Z",
+      "pushedAt": "2026-12-26T18:50:56Z",
       "pushedDays": 0,
       "createdAt": "2026-09-20T16:56:23Z",
-      "importance": 368.2,
-      "commits": 336,
+      "importance": 368.4,
+      "commits": 337,
       "commits90": 231,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 96,
+      "ageDays": 97,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -738,12 +763,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T07:58:52Z",
+      "pushedAt": "2026-12-26T16:48:44Z",
       "pushedDays": 0,
       "createdAt": "2026-09-21T10:44:06Z",
-      "importance": 328,
-      "commits": 256,
-      "commits90": 208,
+      "importance": 323.5,
+      "commits": 257,
+      "commits90": 205,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 96,
@@ -785,7 +810,7 @@
       "commits": 172,
       "commits90": 172,
       "releases": 0,
-      "recoveredAt": "2026-12-26T07:55:05Z",
+      "recoveredAt": "2026-12-26T19:11:10Z",
       "ageDays": 46,
       "evolution": {
         "level": 4,
@@ -826,7 +851,7 @@
       "commits90": 150,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 88,
+      "ageDays": 89,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -859,7 +884,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-24T20:01:45Z",
-      "pushedDays": 1,
+      "pushedDays": 2,
       "createdAt": "2026-09-28T22:07:51Z",
       "importance": 225.5,
       "commits": 135,
@@ -899,14 +924,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-18T20:23:16Z",
-      "pushedDays": 7,
+      "pushedDays": 8,
       "createdAt": "2026-10-02T21:18:15Z",
       "importance": 130.8,
       "commits": 78,
       "commits90": 78,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 84,
+      "ageDays": 85,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -918,46 +943,6 @@
           "recency": 15,
           "maturity": 4,
           "depth": 14,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
-      "name": "DailyFacts",
-      "url": "https://github.com/SudiptoKumar/DailyFacts",
-      "description": "Facts Only",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "library",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-26T07:59:35Z",
-      "pushedDays": 0,
-      "createdAt": "2026-09-22T15:26:48Z",
-      "importance": 117.7,
-      "commits": 96,
-      "commits90": 67,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 94,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 73,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 5,
-          "depth": 15,
           "release": 0,
           "reputation": 4
         }
@@ -986,7 +971,7 @@
       "commits90": 62,
       "releases": 12,
       "recoveredAt": null,
-      "ageDays": 10,
+      "ageDays": 11,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -1014,19 +999,19 @@
       "language": "TypeScript",
       "color": "#3178c6",
       "archetype": "house",
-      "state": "building",
+      "state": "active",
       "workflow": "recovered",
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-23T19:49:16Z",
-      "pushedDays": 2,
+      "pushedDays": 3,
       "createdAt": "2026-12-17T19:18:18Z",
       "importance": 106.4,
       "commits": 66,
       "commits90": 66,
       "releases": 6,
       "recoveredAt": null,
-      "ageDays": 8,
+      "ageDays": 9,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -1040,6 +1025,46 @@
           "depth": 13,
           "release": 10,
           "reputation": 0
+        }
+      }
+    },
+    {
+      "name": "DailyFacts",
+      "url": "https://github.com/SudiptoKumar/DailyFacts",
+      "description": "Facts Only",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "library",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-26T16:50:19Z",
+      "pushedDays": 0,
+      "createdAt": "2026-09-22T15:26:48Z",
+      "importance": 104.2,
+      "commits": 96,
+      "commits90": 58,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 95,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 73,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 5,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
         }
       }
     },
@@ -1059,7 +1084,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-18T19:54:23Z",
-      "pushedDays": 7,
+      "pushedDays": 8,
       "createdAt": "2026-09-28T22:15:20Z",
       "importance": 81.2,
       "commits": 44,
@@ -1179,14 +1204,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-18T20:00:51Z",
-      "pushedDays": 7,
+      "pushedDays": 8,
       "createdAt": "2026-10-01T13:12:44Z",
       "importance": 61.4,
       "commits": 37,
       "commits90": 37,
       "releases": 1,
       "recoveredAt": null,
-      "ageDays": 85,
+      "ageDays": 86,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -1198,6 +1223,46 @@
           "recency": 15,
           "maturity": 4,
           "depth": 12,
+          "release": 5,
+          "reputation": 0
+        }
+      }
+    },
+    {
+      "name": "CR-Dashboard",
+      "url": "https://github.com/SudiptoKumar/CR-Dashboard",
+      "description": "Class CR - 6th Semester Finance and Banking class routine announcement app. TypeScript + ~",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "archetype": "guild",
+      "state": "building",
+      "workflow": "recovered",
+      "recovered": true,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-26T17:08:47Z",
+      "pushedDays": 0,
+      "createdAt": "2026-12-26T14:01:18Z",
+      "importance": 51.8,
+      "commits": 26,
+      "commits90": 26,
+      "releases": 1,
+      "recoveredAt": "2026-12-26T16:59:36Z",
+      "ageDays": 0,
+      "evolution": {
+        "level": 1,
+        "name": "FOUNDATION",
+        "score": 65,
+        "toNext": 0,
+        "capped": "age",
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 0,
+          "depth": 10,
           "release": 5,
           "reputation": 0
         }
@@ -1259,7 +1324,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-18T19:54:35Z",
-      "pushedDays": 7,
+      "pushedDays": 8,
       "createdAt": "2026-09-28T22:18:56Z",
       "importance": 50.6,
       "commits": 24,
@@ -1306,7 +1371,7 @@
       "commits90": 21,
       "releases": 6,
       "recoveredAt": null,
-      "ageDays": 10,
+      "ageDays": 11,
       "evolution": {
         "level": 4,
         "name": "SPECIALIZED",
@@ -1379,7 +1444,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-20T13:55:21Z",
-      "pushedDays": 5,
+      "pushedDays": 6,
       "createdAt": "2026-12-18T12:06:58Z",
       "importance": 34.5,
       "commits": 13,
@@ -1459,14 +1524,14 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-20T13:56:36Z",
-      "pushedDays": 5,
+      "pushedDays": 6,
       "createdAt": "2026-12-18T17:39:07Z",
       "importance": 27.2,
       "commits": 14,
       "commits90": 14,
       "releases": 0,
       "recoveredAt": null,
-      "ageDays": 7,
+      "ageDays": 8,
       "evolution": {
         "level": 3,
         "name": "BUILDING",
@@ -1499,7 +1564,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-18T19:53:26Z",
-      "pushedDays": 7,
+      "pushedDays": 8,
       "createdAt": "2026-12-17T22:39:41Z",
       "importance": 26.3,
       "commits": 14,
@@ -1539,7 +1604,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-18T19:49:53Z",
-      "pushedDays": 7,
+      "pushedDays": 8,
       "createdAt": "2026-09-28T22:11:39Z",
       "importance": 25.8,
       "commits": 8,
@@ -1619,7 +1684,7 @@
       "recovered": false,
       "lastFailAt": null,
       "pushedAt": "2026-12-18T19:53:12Z",
-      "pushedDays": 7,
+      "pushedDays": 8,
       "createdAt": "2026-12-16T03:26:39Z",
       "importance": 14.2,
       "commits": 6,
@@ -2458,7 +2523,7 @@
     },
     {
       "date": "2026-12-26",
-      "count": 23,
+      "count": 50,
       "gold": 1
     }
   ],
@@ -2657,8 +2722,26 @@
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "ScreenPeek",
-        "at": "2026-12-26T07:55:05Z",
-        "until": "2026-12-28T07:55:05.000Z"
+        "at": "2026-12-26T19:11:10Z",
+        "until": "2026-12-28T19:11:10.000Z"
+      },
+      {
+        "id": "recovery:CR-Dashboard",
+        "type": "recovery",
+        "title": "WORKFLOW RECOVERED",
+        "icon": "check",
+        "detail": "CR-Dashboard",
+        "at": "2026-12-26T16:59:36Z",
+        "until": "2026-12-28T16:59:36.000Z"
+      },
+      {
+        "id": "release:CR-Dashboard:v1.0.10",
+        "type": "release",
+        "title": "RELEASE DAY",
+        "icon": "rocket",
+        "detail": "CR-Dashboard v1.0.10",
+        "at": "2026-12-26T17:08:28Z",
+        "until": "2026-12-28T17:08:28.000Z"
       },
       {
         "id": "levelup:36",
@@ -2668,6 +2751,15 @@
         "detail": "LEVEL 36",
         "at": "2026-12-24T22:52:30.201Z",
         "until": "2026-12-26T22:52:30.201Z"
+      },
+      {
+        "id": "expansion:CR-Dashboard",
+        "type": "expansion",
+        "title": "KINGDOM EXPANSION",
+        "icon": "crown",
+        "detail": "CR-Dashboard",
+        "at": "2026-12-26T14:01:18Z",
+        "until": "2027-01-02T14:01:18.000Z"
       },
       {
         "id": "expansion:NearDrop",
@@ -2701,38 +2793,29 @@
         "type": "harvest",
         "title": "HARVEST FESTIVAL",
         "icon": "wheat",
-        "detail": "23 CONTRIBUTIONS",
+        "detail": "50 CONTRIBUTIONS",
         "at": "2026-12-26T12:00:00.000Z",
         "until": "2026-12-28T04:00:00.000Z"
       },
       {
-        "id": "nightstars:2026-12-26",
+        "id": "nightstars:2026-12-27",
         "type": "nightstars",
         "title": "NIGHT OF THE STARS",
         "icon": "star",
         "detail": "THE SKY IS FULL OF STARS",
-        "at": "2026-12-26T13:00:03.955Z",
-        "until": "2026-12-26T14:00:03.955Z"
+        "at": "2026-12-26T21:48:19.860Z",
+        "until": "2026-12-26T22:48:19.860Z"
       }
     ],
     "recent": [
       {
-        "id": "nightstars:2026-12-26",
+        "id": "nightstars:2026-12-27",
         "type": "nightstars",
         "title": "NIGHT OF THE STARS",
         "icon": "star",
         "detail": "THE SKY IS FULL OF STARS",
-        "at": "2026-12-26T13:00:03.955Z",
-        "until": "2026-12-26T14:00:03.955Z"
-      },
-      {
-        "id": "harvest:2026-12-26",
-        "type": "harvest",
-        "title": "HARVEST FESTIVAL",
-        "icon": "wheat",
-        "detail": "23 CONTRIBUTIONS",
-        "at": "2026-12-26T12:00:00.000Z",
-        "until": "2026-12-28T04:00:00.000Z"
+        "at": "2026-12-26T21:48:19.860Z",
+        "until": "2026-12-26T22:48:19.860Z"
       },
       {
         "id": "recovery:ScreenPeek",
@@ -2740,35 +2823,44 @@
         "title": "WORKFLOW RECOVERED",
         "icon": "check",
         "detail": "ScreenPeek",
-        "at": "2026-12-26T07:55:05Z",
-        "until": "2026-12-28T07:55:05.000Z"
+        "at": "2026-12-26T19:11:10Z",
+        "until": "2026-12-28T19:11:10.000Z"
       },
       {
-        "id": "levelup:36",
-        "type": "milestone",
-        "title": "MILESTONE UNLOCKED",
-        "icon": "trophy",
-        "detail": "LEVEL 36",
-        "at": "2026-12-24T22:52:30.201Z",
-        "until": "2026-12-26T22:52:30.201Z"
+        "id": "release:CR-Dashboard:v1.0.10",
+        "type": "release",
+        "title": "RELEASE DAY",
+        "icon": "rocket",
+        "detail": "CR-Dashboard v1.0.10",
+        "at": "2026-12-26T17:08:28Z",
+        "until": "2026-12-28T17:08:28.000Z"
       },
       {
-        "id": "quest:recover:2026-12-23",
-        "type": "milestone",
-        "title": "QUEST COMPLETE",
-        "icon": "trophy",
-        "detail": "THE CI IS FIXED",
-        "at": "2026-12-23T05:58:54.252Z",
-        "until": "2026-12-25T05:58:54.252Z"
+        "id": "recovery:CR-Dashboard",
+        "type": "recovery",
+        "title": "WORKFLOW RECOVERED",
+        "icon": "check",
+        "detail": "CR-Dashboard",
+        "at": "2026-12-26T16:59:36Z",
+        "until": "2026-12-28T16:59:36.000Z"
       },
       {
-        "id": "quest:recover:2026-12-22",
-        "type": "milestone",
-        "title": "QUEST COMPLETE",
-        "icon": "trophy",
-        "detail": "THE CI IS FIXED",
-        "at": "2026-12-22T07:00:04.817Z",
-        "until": "2026-12-24T07:00:04.817Z"
+        "id": "expansion:CR-Dashboard",
+        "type": "expansion",
+        "title": "KINGDOM EXPANSION",
+        "icon": "crown",
+        "detail": "CR-Dashboard",
+        "at": "2026-12-26T14:01:18Z",
+        "until": "2027-01-02T14:01:18.000Z"
+      },
+      {
+        "id": "harvest:2026-12-26",
+        "type": "harvest",
+        "title": "HARVEST FESTIVAL",
+        "icon": "wheat",
+        "detail": "50 CONTRIBUTIONS",
+        "at": "2026-12-26T12:00:00.000Z",
+        "until": "2026-12-28T04:00:00.000Z"
       }
     ]
   },
@@ -3522,6 +3614,14 @@
         "s": 40,
         "c": 1828,
         "p": 2120
+      },
+      {
+        "d": "2026-12-27",
+        "l": 36,
+        "x": 33676,
+        "s": 40,
+        "c": 1854,
+        "p": 2149
       }
     ]
   },
@@ -3538,14 +3638,14 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-26T13:00:03.955Z"
+    "checkedAt": "2026-12-26T21:48:19.860Z"
   },
   "v": 2,
   "featured": [
     "DocFlow",
     "EntertainmentNewsBot",
     "TelegramForwarder",
-    "GamingNewsroomBot",
+    "TheTechNewsroomBot",
     "EmailLift"
   ],
   "power": {
@@ -3569,7 +3669,7 @@
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 3,
+    "frame": 2,
     "hero": {
       "state": "working",
       "spot": "ci",
@@ -3585,7 +3685,7 @@
       "merchant": 4,
       "librarian": 2,
       "researcher": 2,
-      "messenger": 0,
+      "messenger": 1,
       "villager": 8
     },
     "light": {
@@ -3597,7 +3697,8 @@
       "danger": [],
       "gate": false,
       "repair": [
-        "ScreenPeek"
+        "ScreenPeek",
+        "CR-Dashboard"
       ],
       "gold": true
     },
@@ -3622,14 +3723,16 @@
     "stages": {
       "fail": {},
       "repair": {
-        "ScreenPeek": "firefighter"
+        "ScreenPeek": "firefighter",
+        "CR-Dashboard": "firefighter"
       },
       "build": {
         "NearDrop": "construction",
+        "CR-Dashboard": "foundation",
         "PDF-Viewer": "construction",
         "Decks": "construction"
       },
-      "release": null,
+      "release": "peak",
       "visitor": null,
       "raid": "idle"
     },
@@ -3638,7 +3741,7 @@
         "id": "recovery:ScreenPeek",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 305,
+        "ageMinutes": 157,
         "stage": "firefighter",
         "where": {
           "repo": "ScreenPeek",
@@ -3646,20 +3749,51 @@
         }
       },
       {
+        "id": "recovery:CR-Dashboard",
+        "type": "recovery",
+        "phase": "start",
+        "ageMinutes": 289,
+        "stage": "firefighter",
+        "where": {
+          "repo": "CR-Dashboard",
+          "anchor": "ci"
+        }
+      },
+      {
+        "id": "release:CR-Dashboard:v1.0.10",
+        "type": "release",
+        "phase": "peak",
+        "ageMinutes": 280,
+        "stage": "peak",
+        "where": {
+          "anchor": "castle"
+        }
+      },
+      {
         "id": "levelup:36",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 2288,
+        "ageMinutes": 2816,
         "stage": null,
         "where": {
           "anchor": "castle"
         }
       },
       {
+        "id": "expansion:CR-Dashboard",
+        "type": "expansion",
+        "phase": "start",
+        "ageMinutes": 467,
+        "stage": "foundation",
+        "where": {
+          "repo": "CR-Dashboard"
+        }
+      },
+      {
         "id": "expansion:NearDrop",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 7986,
+        "ageMinutes": 8514,
         "stage": "construction",
         "where": {
           "repo": "NearDrop"
@@ -3669,7 +3803,7 @@
         "id": "expansion:Decks",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 9351,
+        "ageMinutes": 9879,
         "stage": "construction",
         "where": {
           "repo": "Decks"
@@ -3679,7 +3813,7 @@
         "id": "expansion:PDF-Viewer",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 9372,
+        "ageMinutes": 9900,
         "stage": "construction",
         "where": {
           "repo": "PDF-Viewer"
@@ -3689,14 +3823,14 @@
         "id": "harvest:2026-12-26",
         "type": "harvest",
         "phase": "peak",
-        "ageMinutes": 60,
+        "ageMinutes": 588,
         "stage": null,
         "where": {
           "anchor": "farm"
         }
       },
       {
-        "id": "nightstars:2026-12-26",
+        "id": "nightstars:2026-12-27",
         "type": "nightstars",
         "phase": "start",
         "ageMinutes": 0,
@@ -3708,8 +3842,11 @@
       "firefighter",
       "repair",
       "sparkles",
-      "shrineGlow",
+      "castleLights",
+      "banner",
       "confetti",
+      "fireworks",
+      "shrineGlow",
       "construction",
       "harvestFestival",
       "shootingStars"
@@ -3728,18 +3865,18 @@
         "tone": "good"
       },
       {
+        "kind": "RELEASE",
+        "text": "CR-DASHBOARD V1.0~",
+        "icon": "rocket",
+        "tone": "gold"
+      },
+      {
         "kind": "EVENT",
         "text": "LEVEL 36 REACHED",
         "icon": "trophy",
         "tone": "gold"
-      },
-      {
-        "kind": "HARVEST",
-        "text": "23 CONTRIBUTIONS",
-        "icon": "wheat",
-        "tone": "gold"
       }
     ]
   },
-  "contentHash": "892decae5c9eaa9b"
+  "contentHash": "af249104a7d4ac6b"
 }
