@@ -144,15 +144,6 @@
       "detail": "25 STARS",
       "at": "2026-12-03T10:17:55.449Z",
       "until": "2026-12-05T10:17:55.449Z"
-    },
-    {
-      "id": "quest:recover:2026-11-27",
-      "type": "milestone",
-      "title": "QUEST COMPLETE",
-      "icon": "trophy",
-      "detail": "THE CI IS FIXED",
-      "at": "2026-11-27T08:29:51.769Z",
-      "until": "2026-11-29T08:29:51.769Z"
     }
   ],
   "raids": [
