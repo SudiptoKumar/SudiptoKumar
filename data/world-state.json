@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T05:43:00.977Z",
+  "generatedAt": "2026-12-27T06:30:21.919Z",
   "level": 36,
   "xp": 33676,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1254
   },
   "time": {
-    "iso": "2026-12-27T05:43:00.977Z",
+    "iso": "2026-12-27T06:30:21.919Z",
     "tz": "Asia/Dhaka",
-    "hour": 11.72,
+    "hour": 12.5,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-27"
@@ -106,7 +106,7 @@
     "workflowHealth": 98,
     "failingRepos": [],
     "openPRs": 0,
-    "codeKb": 475565
+    "codeKb": 475578
   },
   "xpBreakdown": {
     "base": 6026,
@@ -363,12 +363,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-26T21:48:33Z",
+      "pushedAt": "2026-12-27T05:43:17Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 666.5,
-      "commits": 429,
-      "commits90": 429,
+      "importance": 668,
+      "commits": 430,
+      "commits90": 430,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 86,
@@ -486,49 +486,9 @@
       "pushedAt": "2026-12-26T19:18:49Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 417.5,
+      "importance": 416,
       "commits": 437,
-      "commits90": 263,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 120,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 75,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 6,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
-      "name": "TheTechNewsroomBot",
-      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
-      "description": "Tech News 🗞️",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-26T18:49:02Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 414.5,
-      "commits": 426,
-      "commits90": 261,
+      "commits90": 262,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 120,
@@ -572,6 +532,46 @@
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 119,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 75,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 6,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
+      "name": "TheTechNewsroomBot",
+      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
+      "description": "Tech News 🗞️",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-26T18:49:02Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-28T19:08:24Z",
+      "importance": 413,
+      "commits": 426,
+      "commits90": 260,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 120,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -646,9 +646,9 @@
       "pushedAt": "2026-12-26T18:44:50Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 410,
+      "importance": 408.5,
       "commits": 387,
-      "commits90": 258,
+      "commits90": 257,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 119,
@@ -686,9 +686,9 @@
       "pushedAt": "2026-12-26T19:17:47Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 393.5,
+      "importance": 392,
       "commits": 489,
-      "commits90": 247,
+      "commits90": 246,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 120,
@@ -3593,14 +3593,14 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-27T05:43:00.977Z"
+    "checkedAt": "2026-12-27T06:30:21.919Z"
   },
   "v": 2,
   "featured": [
     "DocFlow",
     "EntertainmentNewsBot",
-    "TheTechNewsroomBot",
     "TelegramForwarder",
+    "TheTechNewsroomBot",
     "EmailLift"
   ],
   "power": {
@@ -3691,7 +3691,7 @@
         "id": "recovery:CR-Dashboard",
         "type": "recovery",
         "phase": "peak",
-        "ageMinutes": 763,
+        "ageMinutes": 811,
         "stage": "repair",
         "where": {
           "repo": "CR-Dashboard",
@@ -3702,7 +3702,7 @@
         "id": "release:CR-Dashboard:v1.0.10",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 755,
+        "ageMinutes": 802,
         "stage": "afterglow",
         "where": {
           "anchor": "castle"
@@ -3712,7 +3712,7 @@
         "id": "expansion:CR-Dashboard",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 942,
+        "ageMinutes": 989,
         "stage": "foundation",
         "where": {
           "repo": "CR-Dashboard"
@@ -3722,7 +3722,7 @@
         "id": "expansion:NearDrop",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 8989,
+        "ageMinutes": 9036,
         "stage": "construction",
         "where": {
           "repo": "NearDrop"
@@ -3776,5 +3776,5 @@
       }
     ]
   },
-  "contentHash": "00b3ead15d7f923f"
+  "contentHash": "dd11281e947c6073"
 }
