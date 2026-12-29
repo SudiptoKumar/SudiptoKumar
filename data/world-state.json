@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T07:04:26.351Z",
+  "generatedAt": "2026-12-29T07:38:39.878Z",
   "level": 37,
   "xp": 35111,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1256
   },
   "time": {
-    "iso": "2026-12-29T07:04:26.351Z",
+    "iso": "2026-12-29T07:38:39.878Z",
     "tz": "Asia/Dhaka",
-    "hour": 13.07,
+    "hour": 13.63,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-29"
@@ -363,12 +363,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-28T22:26:57Z",
+      "pushedAt": "2026-12-29T07:04:44Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 678.5,
-      "commits": 437,
-      "commits90": 437,
+      "importance": 680,
+      "commits": 438,
+      "commits90": 438,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 88,
@@ -963,7 +963,7 @@
       "workflow": "recovered",
       "recovered": true,
       "lastFailAt": null,
-      "pushedAt": "2026-12-29T06:51:41Z",
+      "pushedAt": "2026-12-29T07:24:00Z",
       "pushedDays": 0,
       "createdAt": "2026-12-15T21:15:32Z",
       "importance": 123,
@@ -1349,46 +1349,6 @@
       }
     },
     {
-      "name": "StudyMart",
-      "url": "https://github.com/SudiptoKumar/StudyMart",
-      "description": "A single-owner digital product store.",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "TypeScript",
-      "color": "#3178c6",
-      "archetype": "castle",
-      "state": "active",
-      "workflow": "none",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-21T00:24:53Z",
-      "pushedDays": 8,
-      "createdAt": "2026-09-28T22:00:39Z",
-      "importance": 44.6,
-      "commits": 22,
-      "commits90": 18,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 91,
-      "evolution": {
-        "level": 4,
-        "name": "SPECIALIZED",
-        "score": 61,
-        "toNext": 11,
-        "capped": null,
-        "parts": {
-          "activity": 27,
-          "recency": 15,
-          "maturity": 5,
-          "depth": 10,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
       "name": "LetterShare",
       "url": "https://github.com/SudiptoKumar/LetterShare",
       "description": "A Next.js web application for publishing and reading letters, interacting with authors, s~",
@@ -1585,6 +1545,46 @@
           "depth": 9,
           "release": 10,
           "reputation": 0
+        }
+      }
+    },
+    {
+      "name": "StudyMart",
+      "url": "https://github.com/SudiptoKumar/StudyMart",
+      "description": "A single-owner digital product store.",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "archetype": "castle",
+      "state": "active",
+      "workflow": "none",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-21T00:24:53Z",
+      "pushedDays": 8,
+      "createdAt": "2026-09-28T22:00:39Z",
+      "importance": 34.1,
+      "commits": 22,
+      "commits90": 11,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 91,
+      "evolution": {
+        "level": 4,
+        "name": "SPECIALIZED",
+        "score": 50,
+        "toNext": 22,
+        "capped": null,
+        "parts": {
+          "activity": 17,
+          "recency": 15,
+          "maturity": 5,
+          "depth": 10,
+          "release": 0,
+          "reputation": 4
         }
       }
     },
@@ -3719,7 +3719,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-29T07:04:26.351Z"
+    "checkedAt": "2026-12-29T07:38:39.878Z"
   },
   "v": 2,
   "featured": [
@@ -3820,7 +3820,7 @@
         "id": "recovery:Reader",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 100,
+        "ageMinutes": 134,
         "stage": "firefighter",
         "where": {
           "repo": "Reader",
@@ -3831,7 +3831,7 @@
         "id": "recovery:function-keyboard",
         "type": "recovery",
         "phase": "peak",
-        "ageMinutes": 475,
+        "ageMinutes": 509,
         "stage": "repair",
         "where": {
           "repo": "function-keyboard",
@@ -3841,8 +3841,8 @@
       {
         "id": "levelup:37",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 34,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3851,8 +3851,8 @@
       {
         "id": "quest:recover:2026-12-29",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 34,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3862,7 +3862,7 @@
         "id": "expansion:Reader",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 576,
+        "ageMinutes": 610,
         "stage": "foundation",
         "where": {
           "repo": "Reader"
@@ -3872,7 +3872,7 @@
         "id": "expansion:StudyBuddy",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 1828,
+        "ageMinutes": 1862,
         "stage": "builders",
         "where": {
           "repo": "StudyBuddy"
@@ -3882,7 +3882,7 @@
         "id": "expansion:CR-Dashboard",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3903,
+        "ageMinutes": 3937,
         "stage": "builders",
         "where": {
           "repo": "CR-Dashboard"
@@ -3935,5 +3935,5 @@
       }
     ]
   },
-  "contentHash": "66319d591d0d28eb"
+  "contentHash": "fed90404c5939827"
 }
