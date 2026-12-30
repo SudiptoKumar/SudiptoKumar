@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T06:22:39.549Z",
+  "generatedAt": "2026-12-30T07:13:03.890Z",
   "level": 37,
-  "xp": 36598,
+  "xp": 36748,
   "stars": 40,
-  "commits": 2008,
+  "commits": 2019,
   "issues": 0,
-  "pullRequests": 335,
+  "pullRequests": 340,
   "workflowHealth": 99,
   "streak": 17,
   "activeRepositories": 37,
@@ -31,9 +31,9 @@
     "kingdomDay": 1257
   },
   "time": {
-    "iso": "2026-12-30T06:22:39.549Z",
+    "iso": "2026-12-30T07:13:03.890Z",
     "tz": "Asia/Dhaka",
-    "hour": 12.37,
+    "hour": 13.22,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-30"
@@ -45,9 +45,9 @@
       "archetype": "paladin",
       "name": "PALADIN"
     },
-    "xpInto": 1498,
+    "xpInto": 1648,
     "xpNeed": 1900,
-    "xpPct": 79,
+    "xpPct": 87,
     "xpNext": 37000,
     "activity": "high",
     "position": "plaza",
@@ -62,7 +62,7 @@
       "current": 17,
       "longest": 22,
       "idleDays": 0,
-      "today": 56,
+      "today": 72,
       "yesterday": 132
     },
     "title": "ARCHITECT",
@@ -91,9 +91,9 @@
   "totals": {
     "stars": 40,
     "forks": 0,
-    "commits": 2008,
-    "prs": 335,
-    "mergedPrs": 327,
+    "commits": 2019,
+    "prs": 340,
+    "mergedPrs": 332,
     "reviews": 0,
     "issuesOpen": 0,
     "issuesClosed": 4,
@@ -102,18 +102,18 @@
     "activeRepos": 37,
     "archivedRepos": 0,
     "followers": 2,
-    "yearContrib": 2665,
+    "yearContrib": 2681,
     "workflowHealth": 99,
     "failingRepos": [],
     "openPRs": 4,
-    "codeKb": 682988
+    "codeKb": 689014
   },
   "xpBreakdown": {
     "base": 6306,
     "streakBonus": 602,
     "bonus": {
-      "pullRequests": 5350,
-      "mergedPullRequests": 10540,
+      "pullRequests": 5400,
+      "mergedPullRequests": 10640,
       "issuesClosed": 100,
       "releases": 6800,
       "repositories": 6700
@@ -282,7 +282,7 @@
     "xp": 200
   },
   "population": {
-    "total": 2282,
+    "total": 2286,
     "npcs": 18,
     "houses": 12
   },
@@ -376,12 +376,12 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-29T19:56:59Z",
+      "pushedAt": "2026-12-30T06:22:56Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
-      "importance": 683,
-      "commits": 440,
-      "commits90": 440,
+      "importance": 684.5,
+      "commits": 441,
+      "commits90": 441,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 89,
@@ -522,46 +522,6 @@
       }
     },
     {
-      "name": "TheTechNewsroomBot",
-      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
-      "description": "Tech News 🗞️",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-29T22:49:32Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 413,
-      "commits": 434,
-      "commits90": 260,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 123,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 75,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 6,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
       "name": "TelegramForwarder",
       "url": "https://github.com/SudiptoKumar/TelegramForwarder",
       "description": "Post pass though the channel",
@@ -585,6 +545,46 @@
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 122,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 75,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 6,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
+      "name": "TheTechNewsroomBot",
+      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
+      "description": "Tech News 🗞️",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-29T22:49:32Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-28T19:08:24Z",
+      "importance": 411.5,
+      "commits": 434,
+      "commits90": 259,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 123,
       "evolution": {
         "level": 5,
         "name": "LANDMARK",
@@ -659,9 +659,9 @@
       "pushedAt": "2026-12-29T22:47:06Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 408.5,
+      "importance": 407,
       "commits": 395,
-      "commits90": 257,
+      "commits90": 256,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 122,
@@ -699,9 +699,9 @@
       "pushedAt": "2026-12-29T22:40:19Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 395,
+      "importance": 393.5,
       "commits": 497,
-      "commits90": 248,
+      "commits90": 247,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 123,
@@ -856,12 +856,12 @@
       "workflow": "none",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-30T06:19:29Z",
+      "pushedAt": "2026-12-30T06:24:13Z",
       "pushedDays": 0,
       "createdAt": "2026-09-28T15:28:45Z",
-      "importance": 255.1,
-      "commits": 170,
-      "commits90": 156,
+      "importance": 261.1,
+      "commits": 174,
+      "commits90": 160,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 92,
@@ -936,7 +936,7 @@
       "workflow": "none",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-30T06:06:41Z",
+      "pushedAt": "2026-12-30T06:52:58Z",
       "pushedDays": 0,
       "createdAt": "2026-12-15T21:15:32Z",
       "importance": 175.5,
@@ -1562,6 +1562,46 @@
       }
     },
     {
+      "name": "TipDao",
+      "url": "https://github.com/SudiptoKumar/TipDao",
+      "description": "Creator support for Bangladesh with bKash, Nagad and Rocket",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "archetype": "house",
+      "state": "building",
+      "workflow": "none",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-30T06:54:37Z",
+      "pushedDays": 0,
+      "createdAt": "2026-12-30T03:35:44Z",
+      "importance": 33,
+      "commits": 12,
+      "commits90": 12,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 0,
+      "evolution": {
+        "level": 1,
+        "name": "FOUNDATION",
+        "score": 46,
+        "toNext": 0,
+        "capped": "age",
+        "parts": {
+          "activity": 18,
+          "recency": 20,
+          "maturity": 0,
+          "depth": 8,
+          "release": 0,
+          "reputation": 0
+        }
+      }
+    },
+    {
       "name": "RealContact",
       "url": "https://github.com/SudiptoKumar/RealContact",
       "description": "Find real local business contacts by ZIP code.",
@@ -1717,46 +1757,6 @@
           "maturity": 1,
           "depth": 8,
           "release": 10,
-          "reputation": 0
-        }
-      }
-    },
-    {
-      "name": "TipDao",
-      "url": "https://github.com/SudiptoKumar/TipDao",
-      "description": "Creator support for Bangladesh with bKash, Nagad and Rocket",
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "TypeScript",
-      "color": "#3178c6",
-      "archetype": "house",
-      "state": "building",
-      "workflow": "none",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-30T05:32:47Z",
-      "pushedDays": 0,
-      "createdAt": "2026-12-30T03:35:44Z",
-      "importance": 20.6,
-      "commits": 5,
-      "commits90": 5,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 0,
-      "evolution": {
-        "level": 1,
-        "name": "FOUNDATION",
-        "score": 33,
-        "toNext": 0,
-        "capped": "age",
-        "parts": {
-          "activity": 8,
-          "recency": 20,
-          "maturity": 0,
-          "depth": 6,
-          "release": 0,
           "reputation": 0
         }
       }
@@ -2660,7 +2660,7 @@
     },
     {
       "date": "2026-12-30",
-      "count": 56,
+      "count": 72,
       "gold": 1
     }
   ],
@@ -3788,10 +3788,10 @@
       {
         "d": "2026-12-30",
         "l": 37,
-        "x": 36598,
+        "x": 36748,
         "s": 40,
-        "c": 2008,
-        "p": 2282
+        "c": 2019,
+        "p": 2286
       }
     ]
   },
@@ -3808,14 +3808,14 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-30T06:22:39.549Z"
+    "checkedAt": "2026-12-30T07:13:03.890Z"
   },
   "v": 2,
   "featured": [
     "function-keyboard",
     "DocFlow",
     "EntertainmentNewsBot",
-    "TheTechNewsroomBot",
+    "TelegramForwarder",
     "Sudipto-Portfolio"
   ],
   "power": {
@@ -3910,7 +3910,7 @@
         "id": "recovery:Reader",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 283,
+        "ageMinutes": 333,
         "stage": "firefighter",
         "where": {
           "repo": "Reader",
@@ -3921,7 +3921,7 @@
         "id": "recovery:read.me",
         "type": "recovery",
         "phase": "peak",
-        "ageMinutes": 763,
+        "ageMinutes": 813,
         "stage": "repair",
         "where": {
           "repo": "read.me",
@@ -3932,7 +3932,7 @@
         "id": "release:Reader:v1.4.3",
         "type": "release",
         "phase": "peak",
-        "ageMinutes": 289,
+        "ageMinutes": 339,
         "stage": "peak",
         "where": {
           "anchor": "castle"
@@ -3942,7 +3942,7 @@
         "id": "release:read.me:v1.0.8",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 768,
+        "ageMinutes": 818,
         "stage": "peak",
         "where": {
           "anchor": "castle"
@@ -3952,7 +3952,7 @@
         "id": "levelup:37",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1398,
+        "ageMinutes": 1449,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3962,7 +3962,7 @@
         "id": "quest:recover:2026-12-29",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1398,
+        "ageMinutes": 1449,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3972,7 +3972,7 @@
         "id": "expansion:TipDao",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 167,
+        "ageMinutes": 217,
         "stage": "foundation",
         "where": {
           "repo": "TipDao"
@@ -3982,7 +3982,7 @@
         "id": "expansion:Reader",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 1974,
+        "ageMinutes": 2025,
         "stage": "builders",
         "where": {
           "repo": "Reader"
@@ -3992,7 +3992,7 @@
         "id": "expansion:StudyBuddy",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3226,
+        "ageMinutes": 3277,
         "stage": "builders",
         "where": {
           "repo": "StudyBuddy"
@@ -4002,7 +4002,7 @@
         "id": "expansion:CR-Dashboard",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 5301,
+        "ageMinutes": 5352,
         "stage": "construction",
         "where": {
           "repo": "CR-Dashboard"
@@ -4058,5 +4058,5 @@
       }
     ]
   },
-  "contentHash": "481c439ec22f3eb0"
+  "contentHash": "45d6772af38c2f16"
 }
