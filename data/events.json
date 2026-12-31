@@ -2,6 +2,24 @@
   "version": 1,
   "events": [
     {
+      "id": "levelup:38",
+      "type": "milestone",
+      "title": "MILESTONE UNLOCKED",
+      "icon": "trophy",
+      "detail": "LEVEL 38",
+      "at": "2026-12-31T06:18:28.940Z",
+      "until": "2027-01-02T06:18:28.940Z"
+    },
+    {
+      "id": "quest:recover:2026-12-31",
+      "type": "milestone",
+      "title": "QUEST COMPLETE",
+      "icon": "trophy",
+      "detail": "THE CI IS FIXED",
+      "at": "2026-12-31T06:18:28.940Z",
+      "until": "2027-01-02T06:18:28.940Z"
+    },
+    {
       "id": "levelup:37",
       "type": "milestone",
       "title": "MILESTONE UNLOCKED",
