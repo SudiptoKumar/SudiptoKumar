@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:18:28.940Z",
+  "generatedAt": "2026-12-31T07:17:19.761Z",
   "level": 38,
   "xp": 37162,
   "stars": 40,
@@ -31,9 +31,9 @@
     "kingdomDay": 1258
   },
   "time": {
-    "iso": "2026-12-31T06:18:28.940Z",
+    "iso": "2026-12-31T07:17:19.761Z",
     "tz": "Asia/Dhaka",
-    "hour": 12.3,
+    "hour": 13.28,
     "phase": "day",
     "season": "winter",
     "date": "2026-12-31"
@@ -106,7 +106,7 @@
     "workflowHealth": 99,
     "failingRepos": [],
     "openPRs": 3,
-    "codeKb": 712865
+    "codeKb": 714372
   },
   "xpBreakdown": {
     "base": 6392,
@@ -123,7 +123,7 @@
   "quests": {
     "list": [
       {
-        "id": "recover:2026-12-29",
+        "id": "recover:2026-12-31",
         "track": "recover",
         "title": "THE CI IS FIXED",
         "icon": "flame",
@@ -132,7 +132,7 @@
         "target": 1,
         "pct": 100,
         "xp": 0,
-        "at": "2026-12-29T07:04:26.351Z",
+        "at": "2026-12-31T06:18:28.940Z",
         "isNew": true
       },
       {
@@ -248,7 +248,7 @@
         "isNew": false
       },
       {
-        "id": "recover:2026-12-29",
+        "id": "recover:2026-12-31",
         "track": "recover",
         "title": "THE CI IS FIXED",
         "icon": "flame",
@@ -257,7 +257,7 @@
         "target": 1,
         "pct": 100,
         "xp": 0,
-        "at": "2026-12-29T07:04:26.351Z",
+        "at": "2026-12-31T06:18:28.940Z",
         "isNew": true
       }
     ],
@@ -376,11 +376,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2026-12-30T19:30:08Z",
+      "pushedAt": "2026-12-31T06:18:46Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
       "importance": 657.5,
-      "commits": 443,
+      "commits": 444,
       "commits90": 423,
       "releases": 0,
       "recoveredAt": null,
@@ -499,49 +499,9 @@
       "pushedAt": "2026-12-30T21:54:58Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 416,
+      "importance": 414.5,
       "commits": 448,
-      "commits90": 262,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 124,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 75,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 6,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
-        }
-      }
-    },
-    {
-      "name": "TheTechNewsroomBot",
-      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
-      "description": "Tech News 🗞️",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "Python",
-      "color": "#3572A5",
-      "archetype": "tower",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2026-12-30T21:53:23Z",
-      "pushedDays": 0,
-      "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 413,
-      "commits": 437,
-      "commits90": 260,
+      "commits90": 261,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 124,
@@ -602,6 +562,46 @@
       }
     },
     {
+      "name": "TheTechNewsroomBot",
+      "url": "https://github.com/SudiptoKumar/TheTechNewsroomBot",
+      "description": "Tech News 🗞️",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "Python",
+      "color": "#3572A5",
+      "archetype": "tower",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2026-12-30T21:53:23Z",
+      "pushedDays": 0,
+      "createdAt": "2026-08-28T19:08:24Z",
+      "importance": 411.5,
+      "commits": 437,
+      "commits90": 259,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 124,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 75,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 6,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
       "name": "BusinessNewsBot",
       "url": "https://github.com/SudiptoKumar/BusinessNewsBot",
       "description": "Business News 🗞️",
@@ -619,9 +619,9 @@
       "pushedAt": "2026-12-30T22:03:37Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 408.5,
+      "importance": 407,
       "commits": 447,
-      "commits90": 257,
+      "commits90": 256,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 125,
@@ -659,9 +659,9 @@
       "pushedAt": "2026-12-30T21:47:54Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 408.5,
+      "importance": 407,
       "commits": 398,
-      "commits90": 257,
+      "commits90": 256,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 123,
@@ -699,9 +699,9 @@
       "pushedAt": "2026-12-30T21:49:58Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 396.5,
+      "importance": 395,
       "commits": 500,
-      "commits90": 249,
+      "commits90": 248,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 124,
@@ -2838,24 +2838,6 @@
         "until": "2027-01-02T06:18:28.940Z"
       },
       {
-        "id": "levelup:37",
-        "type": "milestone",
-        "title": "MILESTONE UNLOCKED",
-        "icon": "trophy",
-        "detail": "LEVEL 37",
-        "at": "2026-12-29T07:04:26.351Z",
-        "until": "2026-12-31T07:04:26.351Z"
-      },
-      {
-        "id": "quest:recover:2026-12-29",
-        "type": "milestone",
-        "title": "QUEST COMPLETE",
-        "icon": "trophy",
-        "detail": "THE CI IS FIXED",
-        "at": "2026-12-29T07:04:26.351Z",
-        "until": "2026-12-31T07:04:26.351Z"
-      },
-      {
         "id": "expansion:TipDao",
         "type": "expansion",
         "title": "KINGDOM EXPANSION",
@@ -3764,13 +3746,13 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2026-12-31T06:18:28.940Z"
+    "checkedAt": "2026-12-31T07:17:19.761Z"
   },
   "v": 2,
   "featured": [
     "function-keyboard",
     "EntertainmentNewsBot",
-    "TheTechNewsroomBot",
+    "TelegramForwarder",
     "Sudipto-Portfolio",
     "DailyFacts"
   ],
@@ -3794,7 +3776,7 @@
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 2,
+    "frame": 3,
     "hero": {
       "state": "working",
       "spot": "ci",
@@ -3867,7 +3849,7 @@
         "id": "recovery:ScreenPeek",
         "type": "recovery",
         "phase": "start",
-        "ageMinutes": 152,
+        "ageMinutes": 211,
         "stage": "firefighter",
         "where": {
           "repo": "ScreenPeek",
@@ -3878,7 +3860,7 @@
         "id": "recovery:Reader",
         "type": "recovery",
         "phase": "aftermath",
-        "ageMinutes": 1719,
+        "ageMinutes": 1778,
         "stage": "fade",
         "where": {
           "repo": "Reader",
@@ -3889,7 +3871,7 @@
         "id": "release:Reader:v1.4.3",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 1724,
+        "ageMinutes": 1783,
         "stage": "afterglow",
         "where": {
           "anchor": "castle"
@@ -3899,7 +3881,7 @@
         "id": "release:read.me:v1.0.8",
         "type": "release",
         "phase": "aftermath",
-        "ageMinutes": 2204,
+        "ageMinutes": 2263,
         "stage": "afterglow",
         "where": {
           "anchor": "castle"
@@ -3908,8 +3890,8 @@
       {
         "id": "levelup:38",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
+        "phase": "peak",
+        "ageMinutes": 59,
         "stage": null,
         "where": {
           "anchor": "castle"
@@ -3918,28 +3900,8 @@
       {
         "id": "quest:recover:2026-12-31",
         "type": "milestone",
-        "phase": "start",
-        "ageMinutes": 0,
-        "stage": null,
-        "where": {
-          "anchor": "ci"
-        }
-      },
-      {
-        "id": "levelup:37",
-        "type": "milestone",
-        "phase": "aftermath",
-        "ageMinutes": 2834,
-        "stage": null,
-        "where": {
-          "anchor": "castle"
-        }
-      },
-      {
-        "id": "quest:recover:2026-12-29",
-        "type": "milestone",
-        "phase": "aftermath",
-        "ageMinutes": 2834,
+        "phase": "peak",
+        "ageMinutes": 59,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3949,7 +3911,7 @@
         "id": "expansion:TipDao",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 1603,
+        "ageMinutes": 1662,
         "stage": "builders",
         "where": {
           "repo": "TipDao"
@@ -3959,7 +3921,7 @@
         "id": "expansion:Reader",
         "type": "expansion",
         "phase": "peak",
-        "ageMinutes": 3410,
+        "ageMinutes": 3469,
         "stage": "builders",
         "where": {
           "repo": "Reader"
@@ -3969,7 +3931,7 @@
         "id": "expansion:StudyBuddy",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 4662,
+        "ageMinutes": 4721,
         "stage": "construction",
         "where": {
           "repo": "StudyBuddy"
@@ -3979,7 +3941,7 @@
         "id": "expansion:CR-Dashboard",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 6737,
+        "ageMinutes": 6796,
         "stage": "construction",
         "where": {
           "repo": "CR-Dashboard"
@@ -4035,5 +3997,5 @@
       }
     ]
   },
-  "contentHash": "e7f854b65bf29bf8"
+  "contentHash": "dc8b884033c7c0f8"
 }
