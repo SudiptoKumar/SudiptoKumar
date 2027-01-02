@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T06:09:21.981Z",
+  "generatedAt": "2027-01-02T07:03:20.376Z",
   "level": 38,
-  "xp": 38751,
+  "xp": 38901,
   "stars": 40,
-  "commits": 2126,
+  "commits": 2136,
   "issues": 0,
-  "pullRequests": 394,
+  "pullRequests": 399,
   "workflowHealth": 99,
   "streak": 20,
   "activeRepositories": 36,
@@ -31,9 +31,9 @@
     "kingdomDay": 1260
   },
   "time": {
-    "iso": "2027-01-02T06:09:21.981Z",
+    "iso": "2027-01-02T07:03:20.376Z",
     "tz": "Asia/Dhaka",
-    "hour": 12.15,
+    "hour": 13.05,
     "phase": "day",
     "season": "winter",
     "date": "2027-01-02"
@@ -45,9 +45,9 @@
       "archetype": "paladin",
       "name": "PALADIN"
     },
-    "xpInto": 1751,
+    "xpInto": 1901,
     "xpNeed": 1950,
-    "xpPct": 90,
+    "xpPct": 97,
     "xpNext": 38950,
     "activity": "high",
     "position": "plaza",
@@ -62,7 +62,7 @@
       "current": 20,
       "longest": 22,
       "idleDays": 0,
-      "today": 89,
+      "today": 104,
       "yesterday": 3
     },
     "title": "ARCHITECT",
@@ -91,9 +91,9 @@
   "totals": {
     "stars": 40,
     "forks": 0,
-    "commits": 2126,
-    "prs": 394,
-    "mergedPrs": 387,
+    "commits": 2136,
+    "prs": 399,
+    "mergedPrs": 392,
     "reviews": 0,
     "issuesOpen": 0,
     "issuesClosed": 4,
@@ -102,18 +102,18 @@
     "activeRepos": 36,
     "archivedRepos": 0,
     "followers": 2,
-    "yearContrib": 2851,
+    "yearContrib": 2866,
     "workflowHealth": 99,
     "failingRepos": [],
     "openPRs": 3,
-    "codeKb": 739367
+    "codeKb": 740783
   },
   "xpBreakdown": {
     "base": 6512,
     "streakBonus": 659,
     "bonus": {
-      "pullRequests": 5940,
-      "mergedPullRequests": 11740,
+      "pullRequests": 5990,
+      "mergedPullRequests": 11840,
       "issuesClosed": 100,
       "releases": 7000,
       "repositories": 6600
@@ -123,7 +123,7 @@
   "quests": {
     "list": [
       {
-        "id": "recover:2026-12-31",
+        "id": "recover:2027-01-01",
         "track": "recover",
         "title": "THE CI IS FIXED",
         "icon": "flame",
@@ -132,7 +132,7 @@
         "target": 1,
         "pct": 100,
         "xp": 0,
-        "at": "2026-12-31T06:18:28.940Z",
+        "at": "2027-01-01T06:51:44.581Z",
         "isNew": true
       },
       {
@@ -248,7 +248,7 @@
         "isNew": false
       },
       {
-        "id": "recover:2026-12-31",
+        "id": "recover:2027-01-01",
         "track": "recover",
         "title": "THE CI IS FIXED",
         "icon": "flame",
@@ -257,7 +257,7 @@
         "target": 1,
         "pct": 100,
         "xp": 0,
-        "at": "2026-12-31T06:18:28.940Z",
+        "at": "2027-01-01T06:51:44.581Z",
         "isNew": true
       }
     ],
@@ -282,7 +282,7 @@
     "xp": 200
   },
   "population": {
-    "total": 2316,
+    "total": 2320,
     "npcs": 18,
     "houses": 12
   },
@@ -376,11 +376,11 @@
       "workflow": "passing",
       "recovered": false,
       "lastFailAt": null,
-      "pushedAt": "2027-01-01T19:51:16Z",
+      "pushedAt": "2027-01-02T06:09:38Z",
       "pushedDays": 0,
       "createdAt": "2026-10-01T15:17:58Z",
       "importance": 653,
-      "commits": 449,
+      "commits": 450,
       "commits90": 420,
       "releases": 0,
       "recoveredAt": null,
@@ -499,9 +499,9 @@
       "pushedAt": "2027-01-01T22:39:12Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T04:24:35Z",
-      "importance": 416,
+      "importance": 414.5,
       "commits": 454,
-      "commits90": 262,
+      "commits90": 261,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 126,
@@ -579,9 +579,9 @@
       "pushedAt": "2027-01-01T22:52:44Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T19:08:24Z",
-      "importance": 411.5,
+      "importance": 410,
       "commits": 443,
-      "commits90": 259,
+      "commits90": 258,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 126,
@@ -619,9 +619,9 @@
       "pushedAt": "2027-01-01T22:53:05Z",
       "pushedDays": 0,
       "createdAt": "2026-08-27T10:01:41Z",
-      "importance": 408.5,
+      "importance": 407,
       "commits": 453,
-      "commits90": 257,
+      "commits90": 256,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 127,
@@ -659,9 +659,9 @@
       "pushedAt": "2027-01-01T22:36:16Z",
       "pushedDays": 0,
       "createdAt": "2026-08-29T16:33:20Z",
-      "importance": 407,
+      "importance": 405.5,
       "commits": 404,
-      "commits90": 256,
+      "commits90": 255,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 125,
@@ -699,9 +699,9 @@
       "pushedAt": "2027-01-01T22:44:15Z",
       "pushedDays": 0,
       "createdAt": "2026-08-28T14:21:15Z",
-      "importance": 395,
+      "importance": 393.5,
       "commits": 506,
-      "commits90": 248,
+      "commits90": 247,
       "releases": 0,
       "recoveredAt": null,
       "ageDays": 126,
@@ -922,6 +922,46 @@
       }
     },
     {
+      "name": "LetterShare",
+      "url": "https://github.com/SudiptoKumar/LetterShare",
+      "description": "A Next.js web application for publishing and reading letters, interacting with authors, s~",
+      "stars": 2,
+      "forks": 0,
+      "issues": 0,
+      "prs": 0,
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "archetype": "guild",
+      "state": "building",
+      "workflow": "passing",
+      "recovered": false,
+      "lastFailAt": null,
+      "pushedAt": "2027-01-02T06:51:54Z",
+      "pushedDays": 0,
+      "createdAt": "2026-09-28T22:18:56Z",
+      "importance": 194,
+      "commits": 130,
+      "commits90": 114,
+      "releases": 0,
+      "recoveredAt": null,
+      "ageDays": 95,
+      "evolution": {
+        "level": 5,
+        "name": "LANDMARK",
+        "score": 74,
+        "toNext": 0,
+        "capped": null,
+        "parts": {
+          "activity": 30,
+          "recency": 20,
+          "maturity": 5,
+          "depth": 15,
+          "release": 0,
+          "reputation": 4
+        }
+      }
+    },
+    {
       "name": "function-keyboard",
       "url": "https://github.com/SudiptoKumar/function-keyboard",
       "description": "Function Keyboard — offline Android keyboard with Esc/Ctrl/Alt function row and macros. N~",
@@ -958,46 +998,6 @@
           "depth": 15,
           "release": 10,
           "reputation": 0
-        }
-      }
-    },
-    {
-      "name": "LetterShare",
-      "url": "https://github.com/SudiptoKumar/LetterShare",
-      "description": "A Next.js web application for publishing and reading letters, interacting with authors, s~",
-      "stars": 2,
-      "forks": 0,
-      "issues": 0,
-      "prs": 0,
-      "language": "TypeScript",
-      "color": "#3178c6",
-      "archetype": "guild",
-      "state": "building",
-      "workflow": "passing",
-      "recovered": false,
-      "lastFailAt": null,
-      "pushedAt": "2027-01-02T06:09:00Z",
-      "pushedDays": 0,
-      "createdAt": "2026-09-28T22:18:56Z",
-      "importance": 179,
-      "commits": 120,
-      "commits90": 104,
-      "releases": 0,
-      "recoveredAt": null,
-      "ageDays": 95,
-      "evolution": {
-        "level": 5,
-        "name": "LANDMARK",
-        "score": 74,
-        "toNext": 0,
-        "capped": null,
-        "parts": {
-          "activity": 30,
-          "recency": 20,
-          "maturity": 5,
-          "depth": 15,
-          "release": 0,
-          "reputation": 4
         }
       }
     },
@@ -2623,7 +2623,7 @@
     },
     {
       "date": "2027-01-02",
-      "count": 89,
+      "count": 104,
       "gold": 1
     }
   ],
@@ -2835,24 +2835,6 @@
         "until": "2027-01-03T06:51:44.581Z"
       },
       {
-        "id": "levelup:38",
-        "type": "milestone",
-        "title": "MILESTONE UNLOCKED",
-        "icon": "trophy",
-        "detail": "LEVEL 38",
-        "at": "2026-12-31T06:18:28.940Z",
-        "until": "2027-01-02T06:18:28.940Z"
-      },
-      {
-        "id": "quest:recover:2026-12-31",
-        "type": "milestone",
-        "title": "QUEST COMPLETE",
-        "icon": "trophy",
-        "detail": "THE CI IS FIXED",
-        "at": "2026-12-31T06:18:28.940Z",
-        "until": "2027-01-02T06:18:28.940Z"
-      },
-      {
         "id": "expansion:LetterShare-World-Stamps",
         "type": "expansion",
         "title": "KINGDOM EXPANSION",
@@ -2902,7 +2884,7 @@
         "type": "harvest",
         "title": "HARVEST FESTIVAL",
         "icon": "wheat",
-        "detail": "89 CONTRIBUTIONS",
+        "detail": "104 CONTRIBUTIONS",
         "at": "2027-01-02T12:00:00.000Z",
         "until": "2027-01-04T04:00:00.000Z"
       }
@@ -2913,7 +2895,7 @@
         "type": "harvest",
         "title": "HARVEST FESTIVAL",
         "icon": "wheat",
-        "detail": "89 CONTRIBUTIONS",
+        "detail": "104 CONTRIBUTIONS",
         "at": "2027-01-02T12:00:00.000Z",
         "until": "2027-01-04T04:00:00.000Z"
       },
@@ -3766,10 +3748,10 @@
       {
         "d": "2027-01-02",
         "l": 38,
-        "x": 38751,
+        "x": 38901,
         "s": 40,
-        "c": 2126,
-        "p": 2316
+        "c": 2136,
+        "p": 2320
       }
     ]
   },
@@ -3786,7 +3768,7 @@
       "camp": "ok",
       "status": "ok"
     },
-    "checkedAt": "2027-01-02T06:09:21.981Z"
+    "checkedAt": "2027-01-02T07:03:20.376Z"
   },
   "v": 2,
   "featured": [
@@ -3815,7 +3797,7 @@
       "WORKING",
       "ACTIVE"
     ],
-    "frame": 5,
+    "frame": 4,
     "hero": {
       "state": "celebrating",
       "spot": "castle",
@@ -3882,7 +3864,7 @@
         "id": "release:PDF-Viewer:v1.0.7",
         "type": "release",
         "phase": "peak",
-        "ageMinutes": 378,
+        "ageMinutes": 432,
         "stage": "peak",
         "where": {
           "anchor": "castle"
@@ -3892,27 +3874,7 @@
         "id": "quest:recover:2027-01-01",
         "type": "milestone",
         "phase": "aftermath",
-        "ageMinutes": 1398,
-        "stage": null,
-        "where": {
-          "anchor": "ci"
-        }
-      },
-      {
-        "id": "levelup:38",
-        "type": "milestone",
-        "phase": "aftermath",
-        "ageMinutes": 2871,
-        "stage": null,
-        "where": {
-          "anchor": "castle"
-        }
-      },
-      {
-        "id": "quest:recover:2026-12-31",
-        "type": "milestone",
-        "phase": "aftermath",
-        "ageMinutes": 2871,
+        "ageMinutes": 1452,
         "stage": null,
         "where": {
           "anchor": "ci"
@@ -3922,7 +3884,7 @@
         "id": "expansion:LetterShare-World-Stamps",
         "type": "expansion",
         "phase": "start",
-        "ageMinutes": 1034,
+        "ageMinutes": 1088,
         "stage": "foundation",
         "where": {
           "repo": "LetterShare-World-Stamps"
@@ -3932,7 +3894,7 @@
         "id": "expansion:TipDao",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 4474,
+        "ageMinutes": 4528,
         "stage": "construction",
         "where": {
           "repo": "TipDao"
@@ -3942,7 +3904,7 @@
         "id": "expansion:Reader",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 6281,
+        "ageMinutes": 6335,
         "stage": "construction",
         "where": {
           "repo": "Reader"
@@ -3952,7 +3914,7 @@
         "id": "expansion:StudyBuddy",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 7533,
+        "ageMinutes": 7587,
         "stage": "construction",
         "where": {
           "repo": "StudyBuddy"
@@ -3962,7 +3924,7 @@
         "id": "expansion:CR-Dashboard",
         "type": "expansion",
         "phase": "aftermath",
-        "ageMinutes": 9608,
+        "ageMinutes": 9662,
         "stage": "construction",
         "where": {
           "repo": "CR-Dashboard"
@@ -4010,11 +3972,11 @@
       },
       {
         "kind": "HARVEST",
-        "text": "89 CONTRIBUTIONS",
+        "text": "104 CONTRIBUTIONS",
         "icon": "wheat",
         "tone": "gold"
       }
     ]
   },
-  "contentHash": "86aacc0bf7c5450d"
+  "contentHash": "27fd8394b9763288"
 }
